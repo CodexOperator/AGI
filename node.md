@@ -27,6 +27,7 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 ## §1 Plan
 - done 12-07 13:2xZ (gen 6): deck cut to 15 slides, 'I' voice (owner: presentation I, paper we except the owner's own requests = I/my). Drive presentation folder: 'AGI presentation FINAL' .pptx/.pdf/Google Slides + latex/ (tex, zip, Beamer pdf); v2/v3 trashed. adgrin redeployed. Paper: voice pass as SUGGESTs (owner's requests -> I/my); owner must REJECT the pending 'one of our requests' suggestion in Section 2. Paper figs/links done earlier this gen.
 - done 13:27Z: owner accepted all paper suggestions (0 pending); paper PDF + latex/ (paper.tex, zip) rebuilt from final doc and re-uploaded, old copies trashed. Submission set complete.
+- done 13:30Z: deck videos back to ORIGINAL speed + autoplay on slide open (owner: fades too slow; stills = click-to-play posters); Drive pptx replaced. Submission bundle AGI-final-submission.zip (11.5 MB: Paper/ PDF+LaTeX, Presentation/ pptx+pdf+Beamer) on adgrin.pages.dev and sent to owner (too big for the ~7 MB Drive upload).
 - next: nothing open; after the deadline see §6 BANKED.
 - blocked: nothing.
 
