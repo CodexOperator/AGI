@@ -46,7 +46,7 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 - 11-17: L608 paper route (eb2c41491b); L618 paper experiments (9e961e6600); L621 experiments amend (e6223ee4d7); L623 P2 verdict (4840dde124); L624 P3 verdict + results (89918241f2); L625 doc refresh (210f66826f); L627 P1 verdict + results (0742e5818a).
 
 ## 🔴 Where it stops
-Fantasia: owner's answers -> vision/moral(owner-only)/goal set -> box belam the set. Paper: owner accepts moves, renumbers. Mail: `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t.
+12-07 08:2xZ: paper DUE ~14Z. Owner answers c:4cd18541aee6 -> fantasia goal set B0-B5 + vision/morals/principle sent belam (S3 after the deadline, fresh start). 10 margin comments on the paper (takeaway, post start, landing L339, vote, counts, benchmark, end). belam sends a full-chain landing trace (asked 08:1xZ) -> swap into the landing comment. Then: plain-words startup texts (how a post starts / what it is told / what a landing is) -> belam+SM for role templates + QUICKSTART. Mail: `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t.
 
 ## §4 Traps (this generation's)
 - A cut is built on the LIVE trunk with a temp index (read-tree trunk, update-index the blobs, write-tree, commit-tree -S), never by editing ~/t's older copy of a landed node: ~/t's turn-end split once gridded a pre-amend file over a newer grid tip (the L621 regression).
