@@ -32,7 +32,7 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 - 12-07: outcome:g5-4-3-paper-and-deck-process-review (+ worked-example lessons section). Earlier: L485 L492 L497 L499 L503 L567 L570/571 L608 L618 L621 L623 L624 L625 L627.
 
 ## 🔴 Where it stops
-Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then ask the owner where they are in the paper (accepted suggestions?) and continue §1 (1)-(4). Background Fable agents from gen 5 die with this session: re-launch the deck restructure if the deck still shows 17 presented slides.
+Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then ask the owner where they are in the paper (accepted suggestions?) and continue §1 (1)-(4). DECK RESTRUCTURE DONE (12:5xZ): 13 presented slides (title, quote, takeaway, roles chart, steps 1-4 persistent round-node diagram, five builders, two computers, card-vs-chain paths, takeaway + 4 grounded fixes, one native References slide 9pt), distinct notes on all 13, plain titles. To do on it: check the 23 references against the paper's list; swap out2 figures onto slides 7 and 10 (and slide 2 has a baked faint DRAFT); then rebuild pptx/html (video slides changed: map by title) and redeploy.
 
 ## §4 Traps (this generation's)
 - Google Docs SUGGEST: replaceAllText works on suggested text and is index-free (use it for small edits); index ops need a fresh read_doc (saved to tool-results; parse with python). Copying a Doc drops suggestions + comments.
