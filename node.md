@@ -68,13 +68,15 @@ Presentation (rubric: organization, delivery, content):
 | Definitions to the end | moved whole, as a reference section before the References, as Doc suggestions; the theory paragraphs moved from Background into the Introduction so Background stays concrete; numbering left to the owner | suggested 12-07 |
 | A concrete example; a landing shown; how a post starts | a season-3 run on the owner's game project (fantasia), one task traced from goal to landing, with how each post is started and briefed | asked 12-07 (belam, the team) |
 | A different task than self-improvement | the same fantasia run, then a season-4 prototype on the same goals for comparison (future work only, not this paper) | asked 12-07 |
-| The vote claim | needs a measure of disagreement or later reverts, not the 3-0 share alone | open |
+| The vote claim | needs a measure of disagreement or later reverts, not the 3-0 share alone; suggested the result's title say only what was measured | comment 12-07 |
+| How a post starts; a landing shown; the end tightened; one takeaway | 10 margin comments for the owner to reword: a step-by-step start of a post, a real landing (L339; a full-chain trace asked of belam), the vote, an experiment-count mismatch, the benchmark as future work, cuts at the end, and the owner's takeaway (an honest record of how work came to be must be the easiest path, or agents route around it; Byzantine generals as the old form of the question) | comments 12-07 |
 
 ## Lessons for the next report
 1. Start from one worked example, then generalise; the review asked for the example in both the deck and the paper.
 2. Define a term where it is first used; keep a glossary as reference only.
 3. Count before drafting: no number goes into a draft before its definition and its second count.
 4. Anonymize as a gate before anything leaves the box.
+5. A record of how work came to be is only used if it is the easiest path; the card won because it was handed over and the chain was not (the owner's takeaway, 12-07).
 
 <!-- THOUGHT:BEGIN — authored, not derived; carried across regenerating scans. The reasoning behind THIS version. -->
 First version, written by meme-master at the owner's ask (12-07) for a report on how the paper and the deck were made, readable in the graph. An outcome under goal:g5.4.3 (a goal-chain outcome), not a [report] node: a [report] is a pointer to one artifact by sha and carries no findings, while this is the process review across both artifacts. The reviews are paraphrased and unnamed (the graph never names a person, a course or a college); no paper text is quoted.
