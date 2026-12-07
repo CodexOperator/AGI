@@ -71,6 +71,15 @@ Presentation (rubric: organization, delivery, content):
 | The vote claim | needs a measure of disagreement or later reverts, not the 3-0 share alone; suggested the result's title say only what was measured | comment 12-07 |
 | How a post starts; a landing shown; the end tightened; one takeaway | 10 margin comments for the owner to reword: a step-by-step start of a post, a real landing (L339; a full-chain trace asked of belam), the vote, an experiment-count mismatch, the benchmark as future work, cuts at the end, and the owner's takeaway (an honest record of how work came to be must be the easiest path, or agents route around it; Byzantine generals as the old form of the question) | comments 12-07 |
 
+## The worked example (12-07): one landing outside the system
+The owner's game project, goal:b-room (a starter room that keeps its frame rate while the camera turns), 08:19 -> 08:40:58Z, landed as fantasia 6d42f83. A simplified setup for demonstration: one builder, one blind reviewer, the Prime moving steps by hand, no council. In the paper as a suggested Background paragraph; a comment ties it to Result 3.
+What it taught (knowledge, for the next run):
+1. Check a bar for feasibility before work starts: frames arrive in 16.67 ms steps, so "under 33 ms" asked for 60 fps. The reviewer caught it after two rounds; a pre-check costs one line.
+2. A brief that is the chain and nothing else (no card, no role, no history) was enough for a fresh agent to build, test and measure: the paper's takeaway, observed once.
+3. A reviewer that runs its own test before reading the builder's claims found 3 defects the builder missed and a second, independent number (500 ms).
+4. A disproof that names the cause is progress: the verdict's new idea (pixel fill, not objects) was confirmed in the next round.
+Open: a control arm (5 fresh attempts from the unchanged brief, no review) to separate the checkpoints' effect from repeated tries (asked of belam 08:5xZ).
+
 ## Lessons for the next report
 1. Start from one worked example, then generalise; the review asked for the example in both the deck and the paper.
 2. Define a term where it is first used; keep a glossary as reference only.
