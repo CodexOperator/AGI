@@ -24,7 +24,7 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 - BUILDS (scratchpad of session 7e938da2): paper/ (build.sh <read_doc JSON> <out>; figmap.json current), deck2/ (spec.json + notes.json -> build_pptx2.py [autoplay] + gen_beamer.py), rebuild_all.sh (pull out4 -> deck, rebuild pptx/Beamer/bundle/site), site/, bundle/. Viz: session 6d0f84da scratchpad viz/ (paperfig.py V2/V3 scenes; v4/ motion scenes; out2/out3/out4).
 
 ## §1 Plan
-- done: everything the owner asked today; submission set in Drive; 14:41Z speaker notes removed from pptx + Google Slides (Beamer \\note{} source unchanged, hidden in its PDF).
+- done: everything the owner asked today; submission set in Drive; 14:41-14:45Z speaker notes removed everywhere: pptx, FINAL Google Slides, owner's v1.0 Slides (44 notes cleared; Slides version history keeps them), Beamer source (gen_beamer note()=''), README; Drive latex/ + adgrin updated.
 - next: nothing open. If the owner asks: re-export Google Slides/PDF after any pptx change (Drive upload converts pptx -> Slides; export PDF via download_file_content).
 - blocked: nothing.
 
