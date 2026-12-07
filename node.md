@@ -25,15 +25,15 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 - BUILDS: scratchpad/final/ — doc2tex.py + build.sh (Doc JSON -> LaTeX -> PDF via tectonic, figmap.json maps captions->PNGs); final/deck/ (pptx with 5 embedded mp4s + html). HTML + pptx LIVE at https://adgrin.pages.dev (+ /AGI-final-presentation.pptx); deploy: `cd final/deck/html && npx --yes wrangler@3 pages deploy . --project-name adgrin --branch main --commit-dirty=true` (oauth in ~/.config/.wrangler; never print tokens). Grep html for names before deploy.
 
 ## §1 Plan
-- done 12-07 12:3xZ (gen 6): owner accepted all paper suggestions. Doc figures swapped to V2 (13, EDIT mode, verified by re-read). Deck: slide 2 clean, step-3 + two-computers V2 charts, 23 refs match the paper. Uploaded: paper folder -> PDF + latex/ (paper.tex, figs/ x13, AGI-paper-latex.zip); presentation folder -> PDF + PPTX (13 presented slides, notes kept, cut slides stripped). Build: this session's scratchpad paper/ (figmap.json -> out2) + deck/.
-- next: (a) owner answer: Beamer LaTeX version of the deck? (b) doc caption 'Animated version' links still point to OLD-style mp4s on Drive (out2 mp4s exist); (c) adgrin.pages.dev still the pre-restructure deck: rebuild + redeploy.
+- done 12-07 12:5xZ (gen 6): paper doc figs: 2.1/2.2/2.7(mail) = vertical V3 (viz/out3, scenes *V3), def figs moved up (8.2->2.3, 8.1->2.9, 8.3->4.4), all 'Animated version' links -> new mp4s (figures folder). Paper PDF + latex/ (tex, figs, zip) re-uploaded. Deck v2 = simple bullets (<=7 words), spec deck2/spec.json -> build_pptx2.py (pptx with 8 embedded mp4s) + gen_beamer.py (Beamer, notes in \note). Presentation folder: v2 pptx/pdf, Google Slides 'v2 (bullets)', latex/ (tex, zip, Beamer pdf). Owner's v1 Slides untouched. adgrin.pages.dev = front page with downloads + Drive folder links. My superseded v1 exports trashed.
+- next: owner review of v2 wording/figures; nothing else open.
 - blocked: nothing.
 
 ## §2 Landed
 - 12-07: outcome:g5-4-3-paper-and-deck-process-review (+ worked-example lessons section). Earlier: L485 L492 L497 L499 L503 L567 L570/571 L608 L618 L621 L623 L624 L625 L627.
 
 ## 🔴 Where it stops
-Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then §1 next (a)-(c). Deck has 13 presented slides (owner remembered 10: steps 1-4 are four slides).
+Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then ask the owner for review notes on the v2 deck + paper. Build dirs: session 7e938da2 scratchpad paper/ deck2/ site/.
 
 ## §4 Traps (this generation's)
 - Google Docs SUGGEST: replaceAllText works on suggested text and is index-free (use it for small edits); index ops need a fresh read_doc (saved to tool-results; parse with python). Copying a Doc drops suggestions + comments.
