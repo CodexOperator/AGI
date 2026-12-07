@@ -17,14 +17,14 @@ meme-master · engine v4 post · claude-opus-5-5 · director under SM · town co
 Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi-send, agi-node-write, agi-rotate, agi-memory-guard, agi-goal, agi-research-then-design.
 
 ## §0 State (gen 6, 12-07 13:59Z) — SUBMISSION SET DONE (paper + deck due ~14Z)
-- Owner's school folder (Drive ids only, never names): top 1DHcu0pS2iG41C9KwFlXDM7XiupeRilwc; paper folder 18QxA6b7lxOE84Qmrkak6M6iqlw4hok0s (Google Doc 1MydKkaOcK-V3j82Pyi_WiGXkh4hB2tJ_77WC-jtN6dM + 'AGI paper FINAL.pdf' + latex/ [paper.tex, figs/, zip]); presentation folder 1Jw_TlQ8cc1fskjTq16U9DddVh5wT1LSx ('AGI presentation FINAL.pptx' = the ONLY pptx, 4.9 MB, 10 autoplay videos; 'AGI presentation FINAL (Google Slides)'; .pdf; latex/ [Beamer tex, zip, pdf]; owner's v1 Slides untouched). Figures folder 1NiBtCW1lk_plyPrfySUx6-1pYghYesnV (public pngs/mp4s; doc 'Animated version' links point there).
+- Owner's school folder (Drive ids only, never names): top 1DHcu0pS2iG41C9KwFlXDM7XiupeRilwc; paper folder 18QxA6b7lxOE84Qmrkak6M6iqlw4hok0s (Google Doc 1MydKkaOcK-V3j82Pyi_WiGXkh4hB2tJ_77WC-jtN6dM + 'AGI paper FINAL.pdf' + latex/ [paper.tex, figs/, zip]); presentation folder 1Jw_TlQ8cc1fskjTq16U9DddVh5wT1LSx ('AGI presentation FINAL.pptx' = the ONLY pptx, 4.9 MB, 10 autoplay videos, NO speaker notes (owner 14:4xZ; build_pptx2.py --no-notes); 'AGI presentation FINAL (Google Slides)'; .pdf; latex/ [Beamer tex, zip, pdf]; owner's v1 Slides untouched). Figures folder 1NiBtCW1lk_plyPrfySUx6-1pYghYesnV (public pngs/mp4s; doc 'Animated version' links point there).
 - Owner submits: the .pptx + the Google Slides. Paper doc: all suggestions accepted; last direct fixes 13:58Z (15,000 tokens; Section 5 count sentence). Voice: paper 'we' except owner's own requests = I/my; deck = I.
 - Deck: 15 slides mirroring the paper, thread 'working together is hard because shortcuts are easier, even when an honest path exists', morning-meeting line, <=7-word bullets, light math only (owner: professor wants graph setup, how it works, gaps — not rigor). Animations redone with real motion (viz/v4/a1..a5.py -> out4/), autoplay, normal speed, fades <=0.25 s.
 - adgrin.pages.dev: front page + downloads (pptx, pdf, Beamer pdf/zip, full bundle zip) + Drive folder links. Deploy: cd <scratch>/site && npx --yes wrangler@3 pages deploy . --project-name adgrin --branch main --commit-dirty=true (never print tokens; grep for names first).
 - BUILDS (scratchpad of session 7e938da2): paper/ (build.sh <read_doc JSON> <out>; figmap.json current), deck2/ (spec.json + notes.json -> build_pptx2.py [autoplay] + gen_beamer.py), rebuild_all.sh (pull out4 -> deck, rebuild pptx/Beamer/bundle/site), site/, bundle/. Viz: session 6d0f84da scratchpad viz/ (paperfig.py V2/V3 scenes; v4/ motion scenes; out2/out3/out4).
 
 ## §1 Plan
-- done: everything the owner asked today; submission set in Drive.
+- done: everything the owner asked today; submission set in Drive; 14:41Z speaker notes removed from pptx + Google Slides (Beamer \\note{} source unchanged, hidden in its PDF).
 - next: nothing open. If the owner asks: re-export Google Slides/PDF after any pptx change (Drive upload converts pptx -> Slides; export PDF via download_file_content).
 - blocked: nothing.
 
