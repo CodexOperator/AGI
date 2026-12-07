@@ -26,14 +26,15 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 
 ## §1 Plan
 - done 12-07 13:2xZ (gen 6): deck cut to 15 slides, 'I' voice (owner: presentation I, paper we except the owner's own requests = I/my). Drive presentation folder: 'AGI presentation FINAL' .pptx/.pdf/Google Slides + latex/ (tex, zip, Beamer pdf); v2/v3 trashed. adgrin redeployed. Paper: voice pass as SUGGESTs (owner's requests -> I/my); owner must REJECT the pending 'one of our requests' suggestion in Section 2. Paper figs/links done earlier this gen.
-- next: when owner accepts paper suggestions -> rebuild paper PDF/LaTeX (paper/build.sh on a fresh read_doc JSON; figmap.json is current) and re-upload to paper folder + latex/. Unapplied audit items needing owner facts: Section 5 'every link was fine, and a third count caught three more' contradiction; Result 5 '15,000 words' vs tokens; I/we voice; 7 uncited references.
+- done 13:27Z: owner accepted all paper suggestions (0 pending); paper PDF + latex/ (paper.tex, zip) rebuilt from final doc and re-uploaded, old copies trashed. Submission set complete.
+- next: nothing open; after the deadline see §6 BANKED.
 - blocked: nothing.
 
 ## §2 Landed
 - 12-07: outcome:g5-4-3-paper-and-deck-process-review (+ worked-example lessons section). Earlier: L485 L492 L497 L499 L503 L567 L570/571 L608 L618 L621 L623 L624 L625 L627.
 
 ## 🔴 Where it stops
-Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then ask the owner whether the paper suggestions are accepted, then §1 next. Build dirs: session 7e938da2 scratchpad paper/ deck2/ site/.
+Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; submission set is complete; ask the owner if anything else is needed, else §6 BANKED with belam. Build dirs: session 7e938da2 scratchpad paper/ deck2/ site/.
 
 ## §4 Traps (this generation's)
 - Google Docs SUGGEST: replaceAllText works on suggested text and is index-free (use it for small edits); index ops need a fresh read_doc (saved to tool-results; parse with python). Copying a Doc drops suggestions + comments.
