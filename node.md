@@ -25,14 +25,15 @@ Role: doc:role-meme-master + doc:unified-director-brief + this card. Skills: agi
 - BUILDS: scratchpad/final/ — doc2tex.py + build.sh (Doc JSON -> LaTeX -> PDF via tectonic, figmap.json maps captions->PNGs); final/deck/ (pptx with 5 embedded mp4s + html). HTML + pptx LIVE at https://adgrin.pages.dev (+ /AGI-final-presentation.pptx); deploy: `cd final/deck/html && npx --yes wrangler@3 pages deploy . --project-name adgrin --branch main --commit-dirty=true` (oauth in ~/.config/.wrangler; never print tokens). Grep html for names before deploy.
 
 ## §1 Plan
-- next: (1) owner accepts paper suggestions -> rebuild PDF (read_doc saved JSON -> final/build.sh <json>; update figmap.json to out2 PNGs; check room figure caption) -> upload PDF to senior-research-paper folder 18QxA6b7lxOE84Qmrkak6M6iqlw4hok0s. (2) swap out2 figures into paper (upload+share each png, insertInlineImage + delete old, SUGGEST) and deck. (3) when the deck agent reports: rebuild pptx/html (final/deck scripts; video slides by title), redeploy, upload pptx if <7 MB else link the site. (4) room-2-pixels V2 takeaway says "met the bar only at the smallest size": runs 33/50/33 vs 34 -> say "in two of three runs".
+- done 12-07 12:3xZ (gen 6): owner accepted all paper suggestions. Doc figures swapped to V2 (13, EDIT mode, verified by re-read). Deck: slide 2 clean, step-3 + two-computers V2 charts, 23 refs match the paper. Uploaded: paper folder -> PDF + latex/ (paper.tex, figs/ x13, AGI-paper-latex.zip); presentation folder -> PDF + PPTX (13 presented slides, notes kept, cut slides stripped). Build: this session's scratchpad paper/ (figmap.json -> out2) + deck/.
+- next: (a) owner answer: Beamer LaTeX version of the deck? (b) doc caption 'Animated version' links still point to OLD-style mp4s on Drive (out2 mp4s exist); (c) adgrin.pages.dev still the pre-restructure deck: rebuild + redeploy.
 - blocked: nothing.
 
 ## §2 Landed
 - 12-07: outcome:g5-4-3-paper-and-deck-process-review (+ worked-example lessons section). Earlier: L485 L492 L497 L499 L503 L567 L570/571 L608 L618 L621 L623 L624 L625 L627.
 
 ## 🔴 Where it stops
-Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then ask the owner where they are in the paper (accepted suggestions?) and continue §1 (1)-(4). DECK RESTRUCTURE DONE (12:5xZ): 13 presented slides (title, quote, takeaway, roles chart, steps 1-4 persistent round-node diagram, five builders, two computers, card-vs-chain paths, takeaway + 4 grounded fixes, one native References slide 9pt), distinct notes on all 13, plain titles. To do on it: check the 23 references against the paper's list; swap out2 figures onto slides 7 and 10 (and slide 2 has a baked faint DRAFT); then rebuild pptx/html (video slides changed: map by title) and redeploy.
+Successor: read this card, then `AGI_BOX=encryption-town AGI_POST=meme-master box read` from ~/t; then §1 next (a)-(c). Deck has 13 presented slides (owner remembered 10: steps 1-4 are four slides).
 
 ## §4 Traps (this generation's)
 - Google Docs SUGGEST: replaceAllText works on suggested text and is index-free (use it for small edits); index ops need a fresh read_doc (saved to tool-results; parse with python). Copying a Doc drops suggestions + comments.
