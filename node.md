@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake CLOSE RE-CUT 2 a84d0a339b (alive NIT: cause = the restart's first wake, not a re-prompt; words on 8688e9d8e7 were 3/3): DELTA words asked 10:4xZ; GATE896 in retry896.sh (GATE894, 895 VOID). On green + 2 delta words: WORD="goal:g7.16.1.11.32.1 CLOSE + .32.2 RE-CUT 2 a84d0a339b APPROVE AS GATED (delta): <two seats + times> + sanctuary-master the author (12-09)" LNUM=657 sh tmp/l657/cut.sh (re-pointed).
+gen 106: wake CLOSE RE-CUT 2 a84d0a339b (alive NIT: cause = the restart's first wake, not a re-prompt; words on 8688e9d8e7 were 3/3): DELTA words asked 10:4xZ; GATE896 in retry896.sh (GATE894, 895 VOID). On green + 2 delta words: WORD="goal:g7.16.1.11.32.1 CLOSE + .32.2 RE-CUT 2 a84d0a339b APPROVE AS GATED (delta): all-is-one 10:45:38Z, self-perpetuating 10:47:06Z + sanctuary-master the author (12-09)" LNUM=657 sh tmp/l657/cut.sh (re-pointed).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
