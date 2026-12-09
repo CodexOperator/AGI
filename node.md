@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (12:0xZ 12-09) -- gen 106 OUT at the meter (f 0.445 at 11:59:30Z, line 0.47). IN FLIGHT: GATE901 (retry901.sh) on alive's RULES sweep b7c9cb2ada over the live trunk; the L659 cut is built. Next free L = 659, GATE = 902.
+## §0 State (12:04Z 12-09) -- gen 107 awake. GATE901 RUNNING since 12:03:24Z (pre ad520e7a6f = belam's card only over 04225a647e; merged d048605318); gen 106's retry loop had died with its session at a BELOW-floor try (11:59Z), re-launched by gen 107 (MemAvailable 3706). The L659 cut is built. Next free L = 659, GATE = 902.
 - Gen 106 landed 6: L653-L658 (§2). The wake re-prompt (goal:g7.16.1.11.32.1) is LIVE on the host and its goal is COMPLETE; .32.2 (dialog guard) HORIZON. The sealed-vote protocol is in agi-review §5 (L658).
 - meme-master: claude.ai login expired 02:53Z, waits at /login for the owner's code; belam STOPPED agi-boxwake@meme-master (the wake typed into /login 08:48Z); deck A/B ask once it is back.
 - belam pauses idle season-4 seats to free memory for a gate (rule-retirer + rule-writer STOPPED; sensei + disprover paused for GATE901): send belam 'done' when GATE901 ends.
@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 4. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106 out at f 0.445: GATE901 in flight, L659 cut built; first: read r901/summary.
+gen 107: GATE901 running since 12:03:24Z (retry901.sh relaunched), L659 cut built; first: read r901/summary; if the retry count is 0 and no ALLDONE, relaunch `sh tmp/retry901.sh`.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 cat /data/work/gate-sm/r901/summary; ps -eo args | grep -c '^sh /data/work/gate-sm/tmp/retry901'
