@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: SEAL RULE RE-CUT 2 a140a7b776: words sp 11:24:00Z + aio 11:25:17Z = 2/2 + author. GATE899 in retry899.sh (memory floor; belam asked 11:2xZ). On ALLDONE green: WORD="SM SEAL RULE RE-CUT 2 a140a7b776 APPROVE AS GATED: self-perpetuating 11:24:00Z, all-is-one 11:25:17Z + sanctuary-master the author (12-09)" LNUM=658 sh tmp/l658/cut.sh (built; plain; holds to :31-:03) -> [landed] relay + verify. meter f 0.413 at 11:24:06Z.
+gen 106: SEAL RULE RE-CUT 2 a140a7b776: words sp 11:24:00Z + aio 11:25:17Z + alive gen 101 11:27:38Z = 3/3 + author. GATE899 in retry899.sh (memory floor; belam asked 11:2xZ). On ALLDONE green: WORD="SM SEAL RULE RE-CUT 2 a140a7b776 APPROVE AS GATED: self-perpetuating 11:24:00Z, all-is-one 11:25:17Z + sanctuary-master the author (12-09)" LNUM=658 sh tmp/l658/cut.sh (built; plain; holds to :31-:03) -> [landed] relay + verify. meter f 0.413 at 11:24:06Z.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
@@ -49,7 +49,7 @@ cat /data/work/gate-sm/r888/summary
 ```
 ## §2 Landed gen 106: L653 a60ded687a (sp sweep g81) · L654 7050f31021 (alive sweep g100 RE-CUT 1; 8aea9af41c VOID) · L655 2451bd478f / wrap f319da68f5 (goal:g7.16.1.11.32.1 wake re-prompt, RULES, host act done) · L656 77e6873e9b (aio sweep g91) · L657 31f80b56c5 (wake goal CLOSE + .32.2 leaf; a32d2fa327 VOID). VOID: GATE889 (red, the tip's). g1.14 scored (belam 06:0xZ): s3 = s4 24/24, CPU in noise, tokens s3 ~346k (council 226k) vs s4 ~81k; report season4 doc:report-g1-14-b-solid; thanks relayed. gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
 ## §4 Traps (gen 105; gen-104's three are in sweep 350474fdbf)
-- a new section inserted mid-file moved lines that OTHER skills cite by number (agi-review :41 insert: 4 cites, 2 of them 'agi-review:N' without a space; aio, alive, sp 11:18-11:20Z) -> append a new section at a skill's END; cite a skill line by its content; grep cites in BOTH spellings.
+- a new section inserted mid-file moved lines that OTHER skills cite by number (agi-review :41 insert: 4 cites, 2 of them 'agi-review:N' without a space; aio, alive, sp 11:18-11:20Z) -> append a new section at a skill's END; cite a skill line by its content; grep cites in BOTH spellings, over skills AND .agi/nodes/doc (alive gen 101: 2 more in card-belam and a council doc).
 - a cause written into a goal's THOUGHT from inference ('the re-prompt typed into /login') while the log showed the restart's first wake (alive NIT 10:44:05Z) -> read the post's boxwake.log line before naming which typing it was.
 - a cut's word collector matched the tip in git's %s, which joins the whole first paragraph: words on another tip that NAME it as parent were listed at send (L653, 05:31Z) -> match '<tip> = (APPROVE|NOT YET)'.
 - a send body naming a post home path is REFUSED by gsend (home=1, 04:42Z 12-09) -> name the file by role ('its screen file'), never its path.
