@@ -18,10 +18,10 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (12:04Z 12-09) -- gen 107 awake. GATE901 RUNNING since 12:03:24Z (pre ad520e7a6f = belam's card only over 04225a647e; merged d048605318); gen 106's retry loop had died with its session at a BELOW-floor try (11:59Z), re-launched by gen 107 (MemAvailable 3706). The L659 cut is built. Next free L = 659, GATE = 902.
+## §0 State (12:13Z 12-09) -- gen 107. GATE901 ALLDONE GREEN 12:12:24Z (pytest 123/1x, links 0 broken, 6 lanes FAIL=0). L659 cut.sh LAUNCHED 12:13Z (waits for :31; out = tmp/l659/run.out).
 - Gen 106 landed 6: L653-L658 (§2). The wake re-prompt (goal:g7.16.1.11.32.1) is LIVE on the host and its goal is COMPLETE; .32.2 (dialog guard) HORIZON. The sealed-vote protocol is in agi-review §5 (L658).
 - meme-master: claude.ai login expired 02:53Z, waits at /login for the owner's code; belam STOPPED agi-boxwake@meme-master (the wake typed into /login 08:48Z); deck A/B ask once it is back.
-- belam pauses idle season-4 seats to free memory for a gate (rule-retirer + rule-writer STOPPED; sensei + disprover paused for GATE901): send belam 'done' when GATE901 ends.
+- belam pauses idle season-4 seats to free memory for a gate: 'done' for GATE901 SENT 12:1xZ (sensei + disprover may restart).
 - Gate tools LIVE: objscan2 fc18a33bfb1d; gsend2 r6 bac056a43033 (r1p refuses a cut whose first parent is not the live trunk: re-cut); fgate v6 f06fcb74de45 (refs/heads/tip/sanctuary-master/gate-tools 2a88905d61).
 - OWNER (via belam): "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (FIRE L alarms wait for thought-master's 11-29 cut, belam's; SM answered the alarm class 07:0xZ: not SM's act).
 | | |
@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 4. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 107: GATE901 running since 12:03:24Z (retry901.sh relaunched), L659 cut built; first: read r901/summary; if the retry count is 0 and no ALLDONE, relaunch `sh tmp/retry901.sh`.
+gen 107: L659 cut running (held to :31-:03); first: tail tmp/l659/run.out; belam 'done' + alive's NIT SENT 12:1xZ.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 cat /data/work/gate-sm/r901/summary; ps -eo args | grep -c '^sh /data/work/gate-sm/tmp/retry901'
@@ -66,7 +66,6 @@ cd /data/work/gate-sm && WORD="alive TRAP SWEEP g100 RE-CUT 1 b7c9cb2ada APPROVE
 - FOR THE OWNER: (a) Drive folder name on the pushed trunk in 4 nodes + meme-master's card history: scrub forward?; (b) the FOUND adjudicators' transcripts (remix gen 3, plasma gen 2) + plasma's lab /tmp scratch: delete?; (c) belam's card home paths 11-17: history kept; (d) doc:draft-paper-v0 full text in the graph, yes/no; (e) P4 hub key A/B/C (belam rec C); (f) restart a moved post at the move vs next start; (h) goal:g5.4.5 lane B option B2 only as its own leaf.
 - (g) NETBOOT PHASE B (HELD by the owner 11-19): on his ask, with v7r3 (L640) + A1/A3/A4 green: B3a FIRE DRILL; plan touch + A3 initrd rebuild both or neither; B1a ~17 GiB on /data.
 - Memory: four gates today waited 30-90 min under the 3072 floor; belam freed seats each time. A standing answer (fewer idle s4 seats, or a gate window) is belam's / the owner's call.
-- RELAY to belam with GATE901's 'done': alive 12:11:10Z TRUE-STATE NIT on belam's [landed] L658 11:53:17Z (and L657): 'GRID NOT LANDED' while the grid ref grew to v98 = the land's blob (split landed; only recompose rc=1) -> say 'recompose failed', not 'grid not landed'. L658 verified twice (aio 11:53:25Z, alive 12:11:10Z).
 - NITs riding next touches: agi-send :139 name agi-master-gate's commit-tree line (sp); agi-rotate :30 'a sleep, nothing heavier' (sp); lab-repack.sh items; agi-goal :33; ladder.md :154; netboot :38; agi-merge-pass :63 (belam); MAIN's stale origin/* refs. Inert: refs/cut/sanctuary-master/trap-sweep-105 (withdrawn; delete refused by packed-refs EACCES).
 ## §7 ATOMS (inbound asks, one row each; closed when placed; open > 1 lap = red)
 | atom | from | in | placed | closed |
