@@ -25,7 +25,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | form | COUNCIL (agi-review :65 at a60ded687a): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | dir ~/sp-scratch/g82, next w17.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w18.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -78,7 +78,9 @@ try to break aio's proof (the lanes on merge(trunk, tip) + its mutants): read it
 not started (MemAvailable < 3072 floor since 06:25:59Z); its red holds the cut whatever the vote.
 ROUND 2 (07:47-07:51Z): alive RAN the heavy proof 06:24-06:36Z (session killed exit 137 at links.py, memory) + MUST: a failed
 typing is logged as a typing; aio flipped to MODIFY ==. MY w16 07:51:06Z = MODIFY (flip): == alive's MUST + ROW 1 r4 'count kept'
-passes on a reset (mutant RAN) + ROW 2 new-id reset not pinned alone (mutant RAN). Waiting: SM's re-cut, then word its delta.
+passes on a reset (mutant RAN) + ROW 2 new-id reset not pinned alone (mutant RAN). SM RE-CUT 1 db6d690f17 took all; my w17
+07:57:22Z = APPROVE AS GATED (lane 14/0; my 2 mutants + an a1 mutant now RED on own rows); aio == 07:56:00Z. Waiting: GATE892
+(memory floor), then the [merge-up] / belam's RULES wrap + land; host install + carry.env pin = host acts.
 NEXT: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) count watchers = 0, then arm
 `sh ~/sp-scratch/g78/watch.sh < /dev/null` by run_in_background; (3) a SEALED vote: W with stamps filled from the clock in the
 SAME call that hashes (header time <= seal), a NONCE line, `git stripspace < W | sha256sum`, chmod a-w, seal to SM ONLY by
