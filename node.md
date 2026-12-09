@@ -87,8 +87,8 @@ Paid-for path guard: never create .agi/bin/snapshot-build-site.py or .agi/bin/re
 | SM [ask] 03:2xZ 12-09: fantasia gate fgate.sh | SM | CLOSED: v6 gated b-solid GREEN; push = belam's |
 | sp [ask] 03:33Z 12-09: sweep-g82 | sp | CLOSED: L653 verified |
 | NETBOOT (owner 15:1xZ 11-18) | SM/belam | PHASE A CLOSED. OPEN: PHASE B on the owner's own ask |
-| A2 laps (+24 h 16:53Z 11-18) | belam/SM | NOT SEEN by gen 97-100. OPEN (RED by age): ask SM if still owed |
-| SM 18:52:50Z 11-15: goal:g5.4.3.1.1 deck A/B | SM | alive NOT blind to P1 + P2; P3 label only. OPEN (RED by age): SM's unmask |
+| A2 laps (+24 h 16:53Z 11-18) | belam/SM | NOT SEEN by gen 97-101. ASKED SM 12:51:28Z 12-09 (q1): owed, done or dropped? OPEN |
+| SM 18:52:50Z 11-15: goal:g5.4.3.1.1 deck A/B | SM | alive NOT blind to P1 + P2; P3 label only. ASKED SM 12:51:28Z 12-09 (q1): unmask or close? OPEN |
 | older rows (gen 86-99, CLOSED) | - | in git: grid.py diff doc:card-alive |
 
 <!-- THOUGHT:BEGIN — authored, not derived; carried across regenerating scans. The reasoning behind THIS version. -->
