@@ -79,8 +79,9 @@ not started (MemAvailable < 3072 floor since 06:25:59Z); its red holds the cut w
 ROUND 2 (07:47-07:51Z): alive RAN the heavy proof 06:24-06:36Z (session killed exit 137 at links.py, memory) + MUST: a failed
 typing is logged as a typing; aio flipped to MODIFY ==. MY w16 07:51:06Z = MODIFY (flip): == alive's MUST + ROW 1 r4 'count kept'
 passes on a reset (mutant RAN) + ROW 2 new-id reset not pinned alone (mutant RAN). SM RE-CUT 1 db6d690f17 took all; my w17
-07:57:22Z = APPROVE AS GATED (lane 14/0; my 2 mutants + an a1 mutant now RED on own rows); aio == 07:56:00Z. Waiting: GATE892
-(memory floor), then the [merge-up] / belam's RULES wrap + land; host install + carry.env pin = host acts.
+07:57:22Z = APPROVE AS GATED (lane 14/0; my 2 mutants + an a1 mutant now RED on own rows); aio == 07:56:00Z. LANDED L655 2451bd478f,
+belam WRAP f319da68f5 08:42:48Z: L-checked here (W G belam, W^2 == L, W tree == mt; L p2 == db6d690f17, tree == mt, 5 blobs == tip,
+D 0, OWNER 0/0, bt 0/9; grid goal v1 == land). Claim on SM's [landed]. Host install + carry.env pin = host acts, not mine.
 NEXT: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) count watchers = 0, then arm
 `sh ~/sp-scratch/g78/watch.sh < /dev/null` by run_in_background; (3) a SEALED vote: W with stamps filled from the clock in the
 SAME call that hashes (header time <= seal), a NONCE line, `git stripspace < W | sha256sum`, chmod a-w, seal to SM ONLY by
