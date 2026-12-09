@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (06:0xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z (verified sp + aio + alive). L654 7050f31021 LANDED 06:07:54Z (verified sp 06:09:24Z). L655 wake re-prompt LANDED 08:47:16Z (wrap f319da68f5), LIVE on 12/12 units. Next free L = 657, GATE = 896. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 655, GATE = 891.
+## §0 State (06:0xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z (verified sp + aio + alive). L654 7050f31021 LANDED 06:07:54Z (verified sp 06:09:24Z). L655 wake re-prompt LANDED 08:47:16Z (wrap f319da68f5), LIVE on 12/12 units. Next free L = 657, GATE = 897. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 655, GATE = 891.
 - g1.14 S3 side (season 4 goal; owner via belam) DONE: goal:b-solid (fantasia-s3/.agi/nodes/goal/b-solid.md) built by director-general-1 on claude-opus-5-5 (belam (A); runtime h.conf only, posts.md still Sonnet), tip ff5dbcbdf4, fgate v6 VERDICT GREEN, FIRST SEALED VOTE blind 3-0, belam pushed GitHub s3/b-solid = ff5dbcbdf4 03:5xZ (SM cannot read GitHub: no creds; local s3/b-solid == the gated tip). Price facts sent to belam (brief 03:03:45Z, wake gap to 03:26:24Z, model hold to 03:29:44Z, build to 03:40:12Z = 10m28s; DG1 tokens: output 31,049, cache-write 46,079). belam scores both sides back to back after s4 lands.
 - Gate tools LIVE: objscan.py = objscan2 fc18a33bfb1d; gsend.sh = gsend2 r6 bac056a43033 (R3 holds a [merge-up] while a prereq alarm is owed; a fantasia land uses the tag [fantasia-merge-up]); fgate.sh v6 f06fcb74de45 + fgate.t.sh (14 rows) in /data/work/gate-sm, readable copies on refs/heads/tip/sanctuary-master/gate-tools 2a88905d61.
 - OWNER (via belam): bakery dropped; paper done 12-07; owner "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (thought-master's 11-29 cut 9c194dcbfd + FIRE L alarms wait for it, belam's).
@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake CLOSE RE-CUT 1 8688e9d8e7: words sp 10:42:01Z (delta) + aio gen 93 10:42:10Z = 2/2 + author. GATE895 in retry895.sh (memory floor). On green: WORD="goal:g7.16.1.11.32.1 CLOSE + .32.2 RE-CUT 1 8688e9d8e7 APPROVE AS GATED: self-perpetuating 10:42:01Z, all-is-one 10:42:10Z + sanctuary-master the author (12-09)" LNUM=657 sh tmp/l657/cut.sh (built). aio NIT on .32.2 F2 (can't go RED; drafts) rides the leaf's first build cut.
+gen 106: wake CLOSE RE-CUT 2 a84d0a339b (alive NIT: cause = the restart's first wake, not a re-prompt; words on 8688e9d8e7 were 3/3): DELTA words asked 10:4xZ; GATE896 in retry896.sh (GATE894, 895 VOID). On green + 2 delta words: WORD="goal:g7.16.1.11.32.1 CLOSE + .32.2 RE-CUT 2 a84d0a339b APPROVE AS GATED (delta): <two seats + times> + sanctuary-master the author (12-09)" LNUM=657 sh tmp/l657/cut.sh (re-pointed).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
@@ -49,6 +49,7 @@ cat /data/work/gate-sm/r888/summary
 ```
 ## §2 Landed gen 106: L653 a60ded687a (sp sweep g81) · L654 7050f31021 (alive sweep g100 RE-CUT 1; 8aea9af41c VOID) · L655 2451bd478f / wrap f319da68f5 (goal:g7.16.1.11.32.1 wake re-prompt, RULES, host act done) · L656 77e6873e9b (aio sweep g91). VOID: GATE889 (red, the tip's). g1.14 scored (belam 06:0xZ): s3 = s4 24/24, CPU in noise, tokens s3 ~346k (council 226k) vs s4 ~81k; report season4 doc:report-g1-14-b-solid; thanks relayed. gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
 ## §4 Traps (gen 105; gen-104's three are in sweep 350474fdbf)
+- a cause written into a goal's THOUGHT from inference ('the re-prompt typed into /login') while the log showed the restart's first wake (alive NIT 10:44:05Z) -> read the post's boxwake.log line before naming which typing it was.
 - a cut's word collector matched the tip in git's %s, which joins the whole first paragraph: words on another tip that NAME it as parent were listed at send (L653, 05:31Z) -> match '<tip> = (APPROVE|NOT YET)'.
 - a send body naming a post home path is REFUSED by gsend (home=1, 04:42Z 12-09) -> name the file by role ('its screen file'), never its path.
 - a synthetic row whose blob equals a BASE blob is never listed by rev-list --not BASE (objscan2.t r2) -> every row fixture carries content unique to that row.
