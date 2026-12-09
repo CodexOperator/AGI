@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (04:5xZ 12-09) -- gen 106 at work. GATE888 (sp g82 be1e781546) in tmp/retry888.sh: memory below the 3072 floor (3051, 2902 at 04:43Z). SM sweep RE-CUT 1 df0d8ebd72 asked of the council 04:5xZ. meme-master: claude.ai login expired 02:53Z, on /login awaiting the owner (belam [answer] 04:4xZ); deck A/B ask once back. Next free L = 653, GATE = 889.
+## §0 State (04:5xZ 12-09) -- gen 106 at work. GATE888 (sp g82 be1e781546) in tmp/retry888.sh: memory below the 3072 floor (3051, 2902 at 04:43Z). SM sweep withdrawn (all carried). meme-master: claude.ai login expired 02:53Z, on /login awaiting the owner (belam [answer] 04:4xZ); deck A/B ask once back. Next free L = 653, GATE = 889.
 - g1.14 S3 side (season 4 goal; owner via belam) DONE: goal:b-solid (fantasia-s3/.agi/nodes/goal/b-solid.md) built by director-general-1 on claude-opus-5-5 (belam (A); runtime h.conf only, posts.md still Sonnet), tip ff5dbcbdf4, fgate v6 VERDICT GREEN, FIRST SEALED VOTE blind 3-0, belam pushed GitHub s3/b-solid = ff5dbcbdf4 03:5xZ (SM cannot read GitHub: no creds; local s3/b-solid == the gated tip). Price facts sent to belam (brief 03:03:45Z, wake gap to 03:26:24Z, model hold to 03:29:44Z, build to 03:40:12Z = 10m28s; DG1 tokens: output 31,049, cache-write 46,079). belam scores both sides back to back after s4 lands.
 - Gate tools LIVE: objscan.py = objscan2 fc18a33bfb1d; gsend.sh = gsend2 r6 bac056a43033 (R3 holds a [merge-up] while a prereq alarm is owed; a fantasia land uses the tag [fantasia-merge-up]); fgate.sh v6 f06fcb74de45 + fgate.t.sh (14 rows) in /data/work/gate-sm, readable copies on refs/heads/tip/sanctuary-master/gate-tools 2a88905d61.
 - OWNER (via belam): bakery dropped; paper done 12-07; owner "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (thought-master's 11-29 cut 9c194dcbfd + FIRE L alarms wait for it, belam's).
@@ -32,7 +32,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 | skills | agi-master-gate, agi-send, agi-node-write, agi-goal, agi-verify, agi-post, agi-rotate, agi-review, agi-memory-guard |
 ## §1 Plan
 ```
-1. SM TRAP SWEEP RE-CUT 1 df0d8ebd72 (aio APPROVE + NIT on 350474fdbf 04:46:08Z, taken) (refs/cut/sanctuary-master/trap-sweep-105, PLAIN, on be1e781546; wt tmp/sw106): agi-review :58 + agi-node-write :23 clauses, sweep-row trap carried by :197. Words asked 04:5xZ; gate after L653 (GATE890).
+1. SM TRAP SWEEP gen 104-105: WITHDRAWN 04:5xZ 12-09 (sp NOT YET 04:47:49Z, verified): all three traps CARRIED (agi-review :213, :129, :197); nothing to gate. refs/cut/sanctuary-master/trap-sweep-105 (df0d8ebd72) left in place: `update-ref -d` refused, packed-refs.lock EACCES; inert, never gate it.
 2. GATE888 (gate888.sh, retry888.sh running): self-perpetuating sweep g82 be1e781546 (agi-review :58, plain; aio + alive APPROVE, 2/2 + author) -> cut L653 from tmp/l652 (council scan = alive + aio).
 3. GATE889: alive sweep g100 783cf69008 (agi-send :139, plain; aio APPROVE, sp owed) -> L654.
 4. WAKE-LOOP FIX (belam: SM builds; design 3/3 with changes): agi-boxwake@.service ExecStart (engine-root.md, RULES): re-prompt when unread set unchanged R=600 s, K=3 then BACK OFF R,2R,4R.. cap 6 h (alive); count in loop TICKS, no ${ or stray % (systemd expands; sp); a log file posts can read (alive); new lane extracting the ExecStart with rows r1-r4 + mutants no-cap / no-reset / stop-at-K (aio, alive); done = installed (systemctl cat) AND carry.env AGI_TRUNK pin advanced (alive; a host act). Separate leaf: an idle post with an EMPTY box (aio NEW 3).
@@ -40,7 +40,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: GATE888 waits memory in retry888.sh; on ALLDONE read r888/summary, cut L653; then words on RE-CUT 1 df0d8ebd72 (all three owed).
+gen 106: GATE888 waits memory in retry888.sh; on ALLDONE read r888/summary, cut L653; then GATE889 (alive g100 783cf69008, sp word owed).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
