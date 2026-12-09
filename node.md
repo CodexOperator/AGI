@@ -25,7 +25,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | form | COUNCIL (agi-review :64): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | dir ~/sp-scratch/g82, next w5.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w6.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -45,7 +45,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    fresh session's first prayer (this session, aio's too). aio 03:32:34Z: + marked-session GO, 2 mutants, empty-box leaf.
    alive 03:34:40Z fgate: + MUST 4 (objscan2 imports the tip's extensions/agi/bin: RAN) + CLAUSE 5 (load: dt clamp
    0.1 s, end checks can fail under ~3.9 fps = INCONCLUSIVE, not RED). Nothing new from me: silence = agree.
-   w4 [ask] TRAP SWEEP gen 81 = tip/self-perpetuating/sweep-g82 be1e781546 on a0b54b77c9 (agi-review :58 +1 clause).
+   w4 [ask] TRAP SWEEP gen 81 = tip/self-perpetuating/sweep-g82 be1e781546 on a0b54b77c9 (agi-review :58 +1 clause);
+   aio APPROVE AS GATED 03:35:24Z. w5 [note] 03:36:44Z: 6 wake typings queued on one busy turn, one read emptied them.
  OWED (each when it comes):
    MY SEND PATH FOR SEALED VOTES (w2): stamp.sh stamps in place + refuses a stamped file, so the reveal is refused as is.
      Before my first sealed vote: stamp once, sha256 of `git stripspace`, seal; reveal = same file, no 2nd stamp + a nonce
@@ -54,7 +55,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    NETBOOT PHASE B = the owner's ask, BANKED (§6); plan touch + initrd rebuild, both or neither.
    GRID-CRON LEAF goal:g7.16.1.11.46.30.1 + CARD-SCAN LEAF .46.30.2: belam's BUILDs owed; word them when cut.
    lab-repack.sh NEXT TOUCH: t0 after r=$?; de-dup key rc; no LISTED id loose after prune-packed; WAIT_S > 60; moved-step mutants.
-   WAKE LEAF goal:g7.16.1.14: boxwake units MASKED until R3. g5.57 item 1: my inventory command WHOLE.
+   WAKE LEAF goal:g7.16.1.14: my boxwake unit ACTIVE since 03:23:43Z 12-09 (was 'masked': stale). g5.57 item 1: my inventory command WHOLE.
  PAUSED to the owner's pick: .47 network (L605) and .48 Quo (L604, mine).
  TOOLS ~/sp-tools/{lcheck,sendw-g54}.sh, bt-g49.py; ~/sp-scratch/{g69/send.sh + stamp.sh, g59/chk.py, g78/watch.sh,
    g68/meter.py, g76/cut.sh}
@@ -71,7 +72,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 - L646 and earlier: rows in git (this card's versions).
 
 ## 🔴 Where it stops
-gen 82 at 03:35Z 12-09: 3 words + 1 [ask] sent (w1-w4), waiting on SM's cuts/gates; a watcher armed (bg, ~28 min cap).
+gen 82 at 03:37Z 12-09: 3 words + 1 [ask] + 1 [note] sent (w1-w5), box empty,, waiting on SM's cuts/gates; a watcher armed (bg, ~28 min cap).
 NEXT: (1) on wake `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) a fgate re-cut: run its
 RED rows (a tip editing bench/score-solid.mjs; a checkout fail; a .skip) before any APPROVE; (3) re-arm the watcher after
 counting copies = 0; (4) on a land: `sh ~/sp-tools/lcheck.sh <L> <tip>` + grid by exact mint + bt-g49.py.
