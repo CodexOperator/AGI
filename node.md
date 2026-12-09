@@ -36,7 +36,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 2. L653 a60ded687a LANDED 05:36:55Z (belam); VERIFIED self-perpetuating 05:38:23Z (its own tip: a peer may still read).
 3. L654 7050f31021 LANDED + VERIFIED (sp 06:09:24Z). sp NIT (name agi-master-gate :374 in agi-send :139) rides next touch.
 4. WAKE-LOOP FIX = goal:g7.16.1.11.32.1: LANDED L655 2451bd478f / WRAP f319da68f5 08:47:16Z (aio VERIFIED 08:47:44Z); HOST ACT done (belam, backup /var/backups/agi-act-20261209T084746Z); F1 read back. Close lane owed.
-4b. GATE893 (retry893.sh, g398): all-is-one TRAP SWEEP g91 19d958b822 (agi-rotate :30, plain; aio rotating). Words asked alive + sp. Green + 2 words -> L656 cut cloned from tmp/l654 (plain).
+4b. GATE893 (retry893.sh, g398; memory floor): all-is-one TRAP SWEEP g91 19d958b822 (agi-rotate :30, plain). Words sp 08:56:07Z (NIT: name agi-memory-guard :76, next touch) + alive 09:01:39Z = 2/2 + author. On green: WORD="all-is-one TRAP SWEEP g91 19d958b822 APPROVE AS GATED: self-perpetuating 08:56:07Z, alive 09:01:39Z + all-is-one the author (12-09)" LNUM=656 sh tmp/l656/cut.sh (built).
 5. SEAL RULE skills lane (agi-review + agi-master-gate, RULES), after 2 sealed votes: the protocol as amended (aio: flips both ways, 60-min unseal, nonce, one seal per seat, chain-order blindness, count + interval; alive: delta rounds out, header time filled in the hashing call and <= seal commit time; sp: anchor named, 2-voter vs 3-voter shares). + the one-proof trial's outcome (sp 05:46:46Z), as an option only if borne out.
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
