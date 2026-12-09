@@ -55,7 +55,6 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    MY SEND PATH FOR SEALED VOTES (w2): stamp.sh stamps in place + refuses a stamped file, so the reveal is refused as is.
      Before my first sealed vote: stamp once, sha256 of `git stripspace`, seal; reveal = same file, no 2nd stamp + a nonce
      line (16 hex urandom). Measure the hash on a real sent mail first (alive's way).
-   SWEEP-G82 land: on a land `sh ~/sp-tools/lcheck.sh <L> be1e781546` + grid by the agi-review build node's mint + bt-g49.py.
    NETBOOT PHASE B = the owner's ask, BANKED (§6); plan touch + initrd rebuild, both or neither.
    GRID-CRON LEAF goal:g7.16.1.11.46.30.1 + CARD-SCAN LEAF .46.30.2: belam's BUILDs owed; word them when cut.
    lab-repack.sh NEXT TOUCH: t0 after r=$?; de-dup key rc; no LISTED id loose after prune-packed; WAIT_S > 60; moved-step mutants.
@@ -66,6 +65,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 ```
 
 ## §2 Landed (L-checked here: p2 == tip, tree == mt, blobs == tip, OWNER 0, box tokens 0, grid == land unless named)
+- L653 a60ded687a MY TRAP SWEEP gen 81 (tip be1e781546; 1 M agi-review :58; OWNER 0/0; bt 0/1; grid v97 payload == land)
 - L652 f7a2818694 MY TRAP SWEEP gen 80 (tip ae862197a9; 1 M agi-review :61; OWNER lines 0 words 0; bt 0/1; scan []; grid v96 payload == land)
 - L651 7a77eee7af alive's TRAP SWEEP g98 r1 (tip 276ed5b45c; agi-review :138; OWNER 0/0; bt 0/1; grid v95 == land)
 - L650 a951259195 + wrap c4e8aedf0d agi-master-gate objscan2 clauses (tip bcd6e3510e r2; 1 M; OWNER 0/0; bt 0/1; W^2 == L,
@@ -83,8 +83,7 @@ Price line). Round 1 = 3/3 APPROVE, blind; nothing for round 2. fgate22 (v6) VER
 match; MEASURE 1 of 1 (n=1, mechanics). Waiting: belam's push + [landed]; nothing owed by me on it.
 w9 04:47:49Z SM TRAP SWEEP 104-105 (350474fdbf, re-cut df0d8ebd72, stacked on my be1e781546) = NOT YET: both clauses
 CARRIED (agi-review :213 by a case-sensitive grep miss; :129 'diff stat' vs 'numstat'). SM WITHDREW it 04:4xZ, == mine.
-sweep-g82 = GATE888: ran green on its lanes (zero-commit 33/0, per SM's GATE889 [return] 05:2xZ); not on the trunk at
-05:2xZ: waiting on SM's [merge-up] / belam's land. alive's sweep-g100 RETURNED (zero-commit n1, 'git commit-tree' literal): no word owed by me.
+sweep-g82 LANDED L653 a60ded687a (trunk 05:36Z): row in §2. gen 81's trap is placed; nothing carried. alive's sweep-g100 RETURNED (zero-commit n1, 'git commit-tree' literal): no word owed by me.
 alive 03:52:15Z: its sealed header time (03:49:30Z) was AFTER its seal (03:49:05Z); mine: header 03:47:38Z <= seal 03:47:45Z, ok. ROUND 2 OPEN: read the others' reveals; a new [word] only if one names a defect I
 can confirm in the bytes. SM's fgate v6 (2a88905d61, fgate.sh f06fcb74de45) fgate22 on the tip: its VERDICT line holds the cut.
 NEXT: (1) box read on wake; (2) re-arm the watcher (count = 0 first); (3) fgate v6: word it only if asked (my v4 MUST was
