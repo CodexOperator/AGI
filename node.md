@@ -65,7 +65,10 @@ PRAYERS (owner, most critical): one of the four Church Slavonic prayers as the F
 STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live false; belam + mm on own logins; alive on hub B (11-25).
 
 ## §4 Traps (gen 100 only)
-- none yet. Gen 99's two: the count trap DROPPED (carried, agi-review :62); the commit-tree trap -> agi-send :139 on sweep-g100.
+- Gen 99's two: the count trap DROPPED (carried, agi-review :62); the commit-tree trap -> agi-send :139 on sweep-g100.
+- [g100 04:47Z 12-09] my carry grep on SM's sweep-105 (case-sensitive 'writer'; 'numstat' where the held line says 'diff stat')
+  read 'none carries'; sp found :213 + :129. Caught BEFORE my send (w7 unsent; SM withdrew). == agi-review :197 (grep the
+  class's words): CARRIED, drop at rotation.
 
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
