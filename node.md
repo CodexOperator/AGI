@@ -102,7 +102,9 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
   [verified] 10:37:00Z first; my note 10:38:03Z (origin == land, grid v34 == p1's, council line). GATE893 skills-truth 29/0 (mine 21/0+8 SKIP).
 - WAKE CLOSE re-cut 8688e9d8e7 (.32.1 complete + HORIZON leaf .32.2, a pane not at an empty prompt): 3/3 APPROVE (sp 10:42:01Z,
   aio gen 93 10:42:10Z, alive w12 10:44:05Z: falsifiers quoted beside my readings; NIT the THOUGHT's cause: meme-master's one
-  typing was the restart 'new' 08:48:17Z, not a re-prompt). GATE895 queued under the floor; then verify the land.
+  typing was the restart 'new' 08:48:17Z, not a re-prompt). RE-CUT 2 a84d0a339b took it: 3/3 APPROVE (aio 10:45:38Z, sp 10:47:06Z,
+  alive w13 10:48:09Z). MY SLIP named in w13: I wrote '<1 id>', awk NF prints 2 (I read a 60-char cut) == agi-review :62, the
+  gen 99 count trap AGAIN. GATE896 queued; then verify the land.
 
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
