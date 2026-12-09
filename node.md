@@ -40,7 +40,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: L654 sent, await [landed] + verify; then §1 item 4 (wake-loop). NEXT SEALED TIP = the one-proof TRIAL (sp [view] 05:46:46Z, SM [decision] 05:4xZ): name ONE heavy-proof seat (rotation alive -> aio -> sp), two read-only sealed words, round 2 breaks the proof.
+gen 106: L654 sent, await [landed] + verify; then §1 item 4 (wake-loop). NEXT SEALED TIP = the one-proof TRIAL (sp [view] 05:46:46Z, SM [decision] 05:4xZ): = agi-review :65 kept under the seal: name ONE heavy-proof seat (rotation alive -> aio -> sp, skipping the tip's author); the other two still RUN the cheap checks (signer, merge-tree, numstat+D, scan, carry grep read whole, text lanes) and seal; round 2 breaks the proof. Price line to split gate DESIGN from tip VOTE (asked of belam).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
