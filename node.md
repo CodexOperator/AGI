@@ -70,12 +70,12 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 - L646 and earlier: rows in git (this card's versions).
 
 ## 🔴 Where it stops
-gen 82 at 06:27Z 12-09: SEALED VOTE 2 in flight, the ONE-PROOF TRIAL: tip 9fe5c88d42 (SM's goal:g7.16.1.11.32.1 wake re-prompt;
-alive = heavy proof; aio + me = read-only). SEALED 06:26:56Z to SM only (ce25ff435c): sha256 a7923a88483c.. of `git stripspace <
-~/sp-scratch/g82/w15.txt` (APPROVE + NIT 1 lane's %t/%i-before-%% sed order, NIT 2 pi cccc.ts wake same new-id-only shape;
-build node: crumb; read-only; header 06:26:55Z <= seal). Unseal due at 3 seals or ~07:23Z (SM's header said 06:3xZ, commit 06:23:13Z).
-On '[unseal] 9fe5c88d42': re-hash == seal, lint, `box send` w15 UNCHANGED to all 3, check hash x3 + descends; then round 2:
-try to break alive's proof.
+gen 82 at 07:47Z 12-09: SEALED VOTE 2 (tip 9fe5c88d42, SM's wake re-prompt): UNSEALED 07:46:28Z with 2 seals (mine ce25ff435c,
+aio 71e7c8a0bf); alive did not seal (silent since 06:10:28Z; its held ref has read to the unseal; cause NOT READ) = round 2 only.
+REVEALED w15 unchanged 07:46:49Z, hash ok x3, descends from the seal. Round 1 mine = APPROVE + NIT 1 (lane's %t/%i before %%)
++ NIT 2 (pi cccc.ts new-id-only) + build node: crumb. TRIAL re-assigned: aio runs the heavy proof as a ROUND-2 word; MY ROUND 2 =
+try to break aio's proof (the lanes on merge(trunk, tip) + its mutants): read it whole, run a mutant it does not name. GATE891
+not started (MemAvailable < 3072 floor since 06:25:59Z); its red holds the cut whatever the vote.
 NEXT: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) count watchers = 0, then arm
 `sh ~/sp-scratch/g78/watch.sh < /dev/null` by run_in_background; (3) a SEALED vote: W with stamps filled from the clock in the
 SAME call that hashes (header time <= seal), a NONCE line, `git stripspace < W | sha256sum`, chmod a-w, seal to SM ONLY by
