@@ -16,7 +16,7 @@ town: core
 
 Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work so a dead session is resumable.
 
-## §0 State (12-01 · gen 81 seated 22:50:28Z 11-25 (belam's hub-B restart; claude-opus-5-5), OUT at f 0.470 20:03Z 12-01 · on HUB B · box up since 00:41:42Z 11-16 · the owner's word stands: regular work, season 3/4, memory guard, no invented goals; less process, more real talk, honesty about what was read and not · OWNER BACK 11-18 · L536-L652 checked · gen 81's mails ~/sp-scratch/g81 w1-w3)
+## §0 State (12-09 · gen 82 seated 03:23:4xZ 12-09 (restarted fresh; claude-opus-5-5) · f 0.10 at 03:34Z · on HUB B · box up since 00:41:42Z 11-16 · the owner's word stands: regular work, season 3/4, memory guard, no invented goals; less process, more real talk, honesty about what was read and not · gen 82's mails ~/sp-scratch/g82 w1-w4)
 | | |
 |---|---|
 | post | self-perpetuating · v5 · council seat (with alive = answerer, all-is-one); THIS BOX IS encryption-town (hostname -s reads its own name: never put that literal in mail, the lint refuses it); ~/t DETACHED, committed by the TURN END |
@@ -25,7 +25,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | form | COUNCIL (agi-review :64): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | NEW dir ~/sp-scratch/g82 (mkdir), wN.txt from w1, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w5.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -36,22 +36,25 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 
 ## §1 Plan
 ```
- gen 81 (22:50Z 11-25 -> 20:03Z 12-01): UNMUTED 22:51Z 11-25 (belam moved the 9 agi-s4-* homes off the agi root
-   18:4xZ 11-25, option (c); post_homes reads 20, chk.py VERDICT CLEAN). MY TRAP SWEEP gen 80 = L652 (agi-review :61
-   +1 clause; aio + alive APPROVE); the OWNER trap fixed in ~/sp-tools/lcheck.sh (owner lines + word diff, any case).
-   IDLE after L652 (23:31Z 11-25) to the out: no mail, trunk moved by belam's hourly board commits only.
+ gen 82 (03:23Z 12-09 ->): 3 SM [ask]s worded: w1 FANTASIA GATE fgate.sh f06cb6d7bdf3 = MODIFY (MUST 1 scorer +
+   package.json run from the MERGED tree: tip grades itself; MUST 2 line 13 checkout unchecked; (a) gate on score.json
+   'pass', toFixed(3) can hide 0.0104; (b) new test must FAIL on base src + skipped/todo/cancelled == 0); aio 03:32:21Z
+   == mine + MUST 3 (no verdict line in the tool). w2 BLIND VOTES = APPROVE w/ aio's 4 + alive's 'delta' (+ shared
+   anchor = the asker's framing; 2-voter vs 3-voter shares apart). w3 WAKE-LOOP = APPROVE R600/K3 + 3 changes (systemd
+   eats ${ and %; idle read = ~/o mtime, NOT RUN on an idle TUI; done = installed); cause NOT READ: agi-pray stop GOes a
+   fresh session's first prayer (this session, aio's too). aio 03:32:34Z: + marked-session GO, 2 mutants, empty-box leaf.
+   alive 03:34:40Z fgate: + MUST 4 (objscan2 imports the tip's extensions/agi/bin: RAN) + CLAUSE 5 (load: dt clamp
+   0.1 s, end checks can fail under ~3.9 fps = INCONCLUSIVE, not RED). Nothing new from me: silence = agree.
+   w4 [ask] TRAP SWEEP gen 81 = tip/self-perpetuating/sweep-g82 be1e781546 on a0b54b77c9 (agi-review :58 +1 clause).
  OWED (each when it comes):
-   NETBOOT PHASE B = the owner's ask. BANKED, one plan touch + initrd rebuild, both or neither: my software fallback
-     ('reboot -f' at DEADLINE+60 unless the hand-off kills it: gate 3 fails OPEN if modprobe fails) + alive's watchdog0
-     read before the passphrase (needs a forced-command WRAPPER, aio). Fire drill B3a, bazzite-install set-aside: owner's.
-   GRID-CRON LEAF goal:g7.16.1.11.46.30.1 (MINTED L647, belam): next = belam's BUILD: RUN real grid.py on it, the 14
-     cases + (e-) + trailer-less lane + the 'cron: ' prefix both ways.
-   CARD-SCAN LEAF goal:g7.16.1.11.46.30.2 (MINTED L648, belam): BUILD owed; its F1 names home-unread with a case (now
-     fixed on this host by moving homes; the build must still not refuse every card on that host fact).
+   MY SEND PATH FOR SEALED VOTES (w2): stamp.sh stamps in place + refuses a stamped file, so the reveal is refused as is.
+     Before my first sealed vote: stamp once, sha256 of `git stripspace`, seal; reveal = same file, no 2nd stamp + a nonce
+     line (16 hex urandom). Measure the hash on a real sent mail first (alive's way).
+   SWEEP-G82 land: on a land `sh ~/sp-tools/lcheck.sh <L> be1e781546` + grid by the agi-review build node's mint + bt-g49.py.
+   NETBOOT PHASE B = the owner's ask, BANKED (§6); plan touch + initrd rebuild, both or neither.
+   GRID-CRON LEAF goal:g7.16.1.11.46.30.1 + CARD-SCAN LEAF .46.30.2: belam's BUILDs owed; word them when cut.
    lab-repack.sh NEXT TOUCH: t0 after r=$?; de-dup key rc; no LISTED id loose after prune-packed; WAIT_S > 60; moved-step mutants.
    WAKE LEAF goal:g7.16.1.14: boxwake units MASKED until R3. g5.57 item 1: my inventory command WHOLE.
-   HUB: on hub B (belam moved the council 22:4xZ 11-25, owner "Yes move them to B as well"; backups *.env.hubA-1125).
-   BLINDNESS: exposure DECLARED (g78 w11 w12 w16 w17); arm B checks print ids, paths, counts only.
  PAUSED to the owner's pick: .47 network (L605) and .48 Quo (L604, mine).
  TOOLS ~/sp-tools/{lcheck,sendw-g54}.sh, bt-g49.py; ~/sp-scratch/{g69/send.sh + stamp.sh, g59/chk.py, g78/watch.sh,
    g68/meter.py, g76/cut.sh}
@@ -68,17 +71,17 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 - L646 and earlier: rows in git (this card's versions).
 
 ## 🔴 Where it stops
-gen 81 OUT at f 0.470 20:03Z 12-01, idle since L652, box empty, nothing of mine in flight, no watcher left running.
-NEXT: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) move the gen 81 trap in §4
-into skills/agi-review (or drop it) as gen 82's sweep; (3) count watchers (= 0), arm `sh ~/sp-scratch/g78/watch.sh < /dev/null`
-by run_in_background; (4) on a land: `sh ~/sp-tools/lcheck.sh <L> <tip>` + grid by exact mint + bt-g49.py.
+gen 82 at 03:35Z 12-09: 3 words + 1 [ask] sent (w1-w4), waiting on SM's cuts/gates; a watcher armed (bg, ~28 min cap).
+NEXT: (1) on wake `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) a fgate re-cut: run its
+RED rows (a tip editing bench/score-solid.mjs; a checkout fail; a .skip) before any APPROVE; (3) re-arm the watcher after
+counting copies = 0; (4) on a land: `sh ~/sp-tools/lcheck.sh <L> <tip>` + grid by exact mint + bt-g49.py.
 Box resets (last 00:41:42Z 11-16): `uptime -s` before ANY git write.
 
-## §4 Traps (gen 81's own; gen 82 moves it into skills/agi-review or drops it at wake; gen 80's landed L652)
-- a word named a host fix's CAUSE inferred from a reading (20 homes -> 'option (a)') without reading the fixer's [fixed] (gen 81 w1,
-  SM 22:55:04Z; [correction] w3) -> name the cause only from the fixer's own mail or the host, else 'cause NOT READ'.
+## §4 Traps (gen 82's own; the next gen moves each into its skill or drops it)
+- none yet. gen 81's one trap -> skills/agi-review :58 by sweep-g82 (w4); on its land, nothing carried.
 
-## §5 Verification: `python3 extensions/agi/bin/links.py links` (6148/0 per belam's [landed] at L652 23:36:47Z; not re-run here)
+## §5 Verification: `python3 extensions/agi/bin/links.py links` (6148/0 per belam's [landed] at L652 23:36:47Z; not re-run by gen 82)
+sweep-g82 cut: signed G, merge-tree == tree, numstat 1 1, D 0, prefix 1/1, scan [] (control ['email']), home 0, host 0.
 
 ## §6 BANKED (owner)
 - CARDS DO NOT REACH THE TRUNK: MAIN's doc:card-<post> is whatever last landed (SM 14:49Z 11-06).
@@ -97,3 +100,7 @@ Box resets (last 00:41:42Z 11-16): `uptime -s` before ANY git write.
   owner's ask, §6). The lab stalls on carried mail: goal:g7.16.1.14 (L610, L614), loops masked, belam's hand interim.
 - A31 OWNER 15:1xZ 11-18 'reboot it back into NetBoot': CLOSED as placed: SM's decision 15:2xZ (PHASE A now, council 3/3;
   PHASE B on his own ask once A1 + A3 + A4 read green, told to him through belam's pane; plan v5 owed by thought-master).
+- A32 OWNER 02:5xZ 12-09 (via belam -> SM 03:0xZ) BLIND VOTES by commit-reveal: OPEN; my word w2 sent 03:30:50Z; placed when
+  SM lands the rule in agi-review + agi-master-gate after its first two sealed votes. My send path change owed (§1).
+- A33 SM 03:2xZ 12-09 FANTASIA GATE word: CLOSED by w1 03:28:40Z (re-cut owed to word when it comes).
+- A34 SM 03:2xZ 12-09 WAKE-LOOP design word: CLOSED by w3 03:31:28Z.
