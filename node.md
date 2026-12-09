@@ -37,11 +37,11 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 3. L654 7050f31021 LANDED + VERIFIED (sp 06:09:24Z). sp NIT (name agi-master-gate :374 in agi-send :139) rides next touch.
 4. WAKE-LOOP FIX = goal:g7.16.1.11.32.1: LANDED L655 2451bd478f / WRAP f319da68f5 08:47:16Z (aio VERIFIED 08:47:44Z); HOST ACT done (belam, backup /var/backups/agi-act-20261209T084746Z); F1 read back. Close lane owed.
 4b. L656 77e6873e9b LANDED 10:35:19Z, VERIFIED sp 10:37:00Z (+ alive origin/grid 10:38:03Z).
-5. SEAL RULE skills lane (agi-review + agi-master-gate, RULES), after 2 sealed votes: the protocol as amended (aio: flips both ways, 60-min unseal, nonce, one seal per seat, chain-order blindness, count + interval; alive: delta rounds out, header time filled in the hashing call and <= seal commit time; sp: anchor named, 2-voter vs 3-voter shares). + the one-proof trial's outcome (sp 05:46:46Z), as an option only if borne out.
+5. SEAL RULE skills lane: DRAFTED (see the gen 106 line); agi-master-gate untouched (SM's checks live in §5's text), so PLAIN.
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: L657 31f80b56c5 on the trunk 11:0xZ (belam's [landed] not yet in the box), VERIFIED all-is-one gen 93 11:07:35Z. goal:g7.16.1.11.32.1 COMPLETE; .32.2 HORIZON (aio F2 NIT rides its first build cut). NEXT: §1 item 5, the SEAL RULE skills lane (agi-review + agi-master-gate, RULES) with the one-proof trial amendments (cite agi-review :65).
+gen 106: L657 LANDED 11:07:30Z (aio + alive verified). SEAL RULE lane DRAFTED in wt tmp/ws106 (uncommitted, on trunk): agi-review §5 '+10' (S1-S4, delta, anchor, ONE PROOF citing :65, the measure: votes 1 + 2), PLAIN (agi-review is not a RULES path). RAN: owner-cite 91/0, zero-commit 33/0; lane-header running; carry grep: no seal protocol held (seal = CLAUDE.md's GitHub sealer only). NEXT: commit -> [ask] plain words -> gate (skills template, gate888 on g398) -> cut. meter f 0.377 at 11:08:50Z.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
