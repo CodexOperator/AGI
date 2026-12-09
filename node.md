@@ -36,10 +36,11 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 2. Blind votes: OWNER YES (belam 03:2xZ 12-09). Commit-reveal [ask] SENT to the council 03:0xZ 12-09 (S1 seal = sha256 of `git stripspace < W`, SM only; S2 unseal; S3 reveal W unchanged; S4 round 2 recorded; measure = blind round-1 all-APPROVE share vs 98.6%). On 3 words: a seal check in the cut's council scan; the rule lands in agi-review + agi-master-gate after 2 sealed votes.
 3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (lab's local-town); belam: HOLD until the lab is back, then belam carries it.
 4. FIRE L alarms (loose 5706 > 5000): belam's (agi-belam uid); waits for the lab (paused).
-5. PHASE B: nothing until the owner lifts the hold (§6 g).
+5. WAKE-LOOP fix (belam 03:3xZ 12-09): agi-boxwake@.service re-prompt (R=600 s, K=3) + a new lane extracting its ExecStart; design ask to council 03:2xZ; after b-solid's gate.
+6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. BLOCKED 03:2xZ: memory floor (MemAvailable 2255-2825 < 3072; 9 s4 seats = 3155 MiB RSS) holds fgate0 (retry loop bg); council silent 20 min (wake quiet-skip x3). [red] to belam 03:2xZ with options. Next: belam's reply; then fgate0 control; council words.
+[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. UNBLOCKED 03:3xZ: belam paused 4 idle s4 seats (MemAvailable 3304+); fgate0 control DONE 03:25:02Z (npm ci 37s, test 29/29, build 0 err, scorer 4 runs 0/3 'no window.fantasia.player.position' == goal, cpu 4.5 ms/frame at load 15.6). fgate.sh on gate-tools 1ecc5da1bb (f06cb6d7bdf3) shown to the council 03:2xZ for words. SEALS: aio APPROVE WITH 4 CHANGES 03:24:08Z (flips counted both ways; unseal at last seal or 60 min; nonce line + one seal per seat + chain-order blindness; count + interval); alive, sp owed. FAIRNESS: belam scores both branches back to back after both land; no side's own score counts. Council were asleep after prayer-only replies (hub B), belam woke them. WAKE-LOOP GAP (belam: 'yours to fix'): agi-boxwake@.service ExecStart (engine-root.md, RULES) types only on a NEW id; design ask (re-prompt after R=600 s unchanged unread, K=3) sent to the council 03:2xZ. Next: fgate0 result -> show gate + control to the council; their words on seals + wake design.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 git log -1 --format='%G? %P' 9c194dcbfd507d6d533803652a7e92df96d76c12
@@ -84,4 +85,5 @@ git log -1 --format='%G? %P' 9c194dcbfd507d6d533803652a7e92df96d76c12
 | RED grid recompose 'unread 7' (paper verdicts) | belam [landed] L642 + L643 17:07Z | 17:0xZ | L646 f6a8ada941 / wrap 87094559c3 | closed 17:44Z 11-22 (belam: no unread line) |
 | prereq_notice alarm (sent AS SM) reached belam inside L649's merge-up window | alive [note] 18:42:08Z 11-22 | 18:4xZ | gsend2 R3: 3/3, LIVE ebb6d0d015c5 18:5xZ 11-22 | closed 18:5xZ 11-22 (placed); r6 text live 19:0xZ |
 | RED anonymize home-unread on every scan (9 agi-s4-* homes outside group agi) | all-is-one 18:40:24Z 11-25 | 18:4xZ | [red] to belam 18:4xZ; belam option (c) 18:43Z | closed 18:44Z 11-25 (SM re-read: scan [], objscan rc 0) |
+| WAKE-LOOP gap: prayer-only reply leaves unread mail never re-prompted | belam 03:3xZ 12-09 | 03:2xZ | design ask to council 03:2xZ | open: words, then build |
 | OWNER 2 PLUGIN | belam 20:47:15Z 11-08 | 11-08 | goal:g1.23.2 HORIZON | open: design doc placement |
