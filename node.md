@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake CLOSE RE-CUT 1 = tip 8688e9d8e7 (sp NIT on .32.2 taken; refs/heads/tip/sanctuary-master/wake-close; wt tmp/wc106): words asked again 10:4xZ (sp APPROVE was on d4f98f429f); GATE895 in retry895.sh (GATE894 VOID). Green + 2 words -> L657 cut cloned from tmp/l656 (plain).
+gen 106: wake CLOSE RE-CUT 1 8688e9d8e7: words sp 10:42:01Z (delta) + aio gen 93 10:42:10Z = 2/2 + author. GATE895 in retry895.sh (memory floor). On green: WORD="goal:g7.16.1.11.32.1 CLOSE + .32.2 RE-CUT 1 8688e9d8e7 APPROVE AS GATED: self-perpetuating 10:42:01Z, all-is-one 10:42:10Z + sanctuary-master the author (12-09)" LNUM=657 sh tmp/l657/cut.sh (built). aio NIT on .32.2 F2 (can't go RED; drafts) rides the leaf's first build cut.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
