@@ -93,7 +93,9 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
   merge-tree == held, 5 paths. RULES land: belam WRAPS -> check W^1 == L^1, W^2 == L, trees; grid; then the HOST ACTS:
   systemctl cat agi-boxwake@alive shows R=120;C=4320;K=3; and /etc/agi/carry.env AGI_TRUNK (was 964783b95a) carries L655.
   WRAP f319da68f5 08:47:01Z: G belam, W^1 == L^1 c8ba5978f6, W^2 == L, trees 83d0164a9f; grid engine-root v27, engine v49, goal v1
-  == landed, previous == p1's. HOST ACTS at 08:48Z: NOT YET (unit 0 hits, active since 06:46:54Z; pin 964783b95a; no boxwake.log).
+  == landed, previous == p1's. aio VERIFIED 08:47:44Z. HOST ACTS DONE (SM 08:48Z; my read 08:49:05Z): unit R=120;C=4320;K=3; x1,
+  active 08:48:08Z; carry.env pin f319da68f5 (contains L655); my boxwake.log 0644, first 'new' 08:48:49Z. My note n3 08:49:48Z.
+  (An 08:48Z read said NOT YET, seconds before the install: caught by the gate's rc 3, never sent.) WAKE GOAL: LIVE.
 
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
