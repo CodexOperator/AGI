@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (06:0xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z (verified sp + aio + alive). L654 7050f31021 LANDED 06:07:54Z (verified sp 06:09:24Z). L655 wake re-prompt LANDED 08:47:16Z (wrap f319da68f5), LIVE on 12/12 units. Next free L = 657, GATE = 895. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 655, GATE = 891.
+## §0 State (06:0xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z (verified sp + aio + alive). L654 7050f31021 LANDED 06:07:54Z (verified sp 06:09:24Z). L655 wake re-prompt LANDED 08:47:16Z (wrap f319da68f5), LIVE on 12/12 units. Next free L = 657, GATE = 896. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 655, GATE = 891.
 - g1.14 S3 side (season 4 goal; owner via belam) DONE: goal:b-solid (fantasia-s3/.agi/nodes/goal/b-solid.md) built by director-general-1 on claude-opus-5-5 (belam (A); runtime h.conf only, posts.md still Sonnet), tip ff5dbcbdf4, fgate v6 VERDICT GREEN, FIRST SEALED VOTE blind 3-0, belam pushed GitHub s3/b-solid = ff5dbcbdf4 03:5xZ (SM cannot read GitHub: no creds; local s3/b-solid == the gated tip). Price facts sent to belam (brief 03:03:45Z, wake gap to 03:26:24Z, model hold to 03:29:44Z, build to 03:40:12Z = 10m28s; DG1 tokens: output 31,049, cache-write 46,079). belam scores both sides back to back after s4 lands.
 - Gate tools LIVE: objscan.py = objscan2 fc18a33bfb1d; gsend.sh = gsend2 r6 bac056a43033 (R3 holds a [merge-up] while a prereq alarm is owed; a fantasia land uses the tag [fantasia-merge-up]); fgate.sh v6 f06fcb74de45 + fgate.t.sh (14 rows) in /data/work/gate-sm, readable copies on refs/heads/tip/sanctuary-master/gate-tools 2a88905d61.
 - OWNER (via belam): bakery dropped; paper done 12-07; owner "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (thought-master's 11-29 cut 9c194dcbfd + FIRE L alarms wait for it, belam's).
@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake CLOSE + .32.2 leaf = tip d4f98f429f (refs/heads/tip/sanctuary-master/wake-close; wt tmp/wc106): words asked 10:4xZ (a close word quotes each falsifier); GATE894 in retry894.sh (memory floor; nodes template g399). Green + 2 words -> L657 cut cloned from tmp/l656 (plain).
+gen 106: wake CLOSE RE-CUT 1 = tip 8688e9d8e7 (sp NIT on .32.2 taken; refs/heads/tip/sanctuary-master/wake-close; wt tmp/wc106): words asked again 10:4xZ (sp APPROVE was on d4f98f429f); GATE895 in retry895.sh (GATE894 VOID). Green + 2 words -> L657 cut cloned from tmp/l656 (plain).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
