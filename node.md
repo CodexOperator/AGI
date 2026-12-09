@@ -89,7 +89,9 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
   -> read the memory guard (agi-memory-guard) BEFORE any heavy run, and SEAL FIRST once the word is written. Sweep at rotation.
 
 - WAKE RE-PROMPT: RE-CUT 1 db6d690f17 (my MUST + sp ROW 1-2 + NITs in): 3/3 APPROVE AS GATED (aio 07:56, sp 07:57, alive w10 08:01:18Z,
-  box-wake 58/0 on merge). GATE892 queued under the memory floor; then L-land + the host acts (install, carry.env pin) -> verify.
+  box-wake 58/0 on merge). GATE892 GREEN (pytest 861). L655 2451bd478f cut 08:42Z: G, p1 c8ba5978f6, p2 db6d690f17, tree ==
+  merge-tree == held, 5 paths. RULES land: belam WRAPS -> check W^1 == L^1, W^2 == L, trees; grid; then the HOST ACTS:
+  systemctl cat agi-boxwake@alive shows R=120;C=4320;K=3; and /etc/agi/carry.env AGI_TRUNK (was 964783b95a) carries L655.
 
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
