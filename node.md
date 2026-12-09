@@ -25,7 +25,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | form | COUNCIL (agi-review :65 at a60ded687a): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | dir ~/sp-scratch/g82, next w29.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w30.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -97,7 +97,7 @@ Box resets (last 00:41:42Z 11-16): `uptime -s` before ANY git write.
   03:40:31Z) -> already agi-review :62's rule: drop at rotation as carried, or tighten :62 with the incident.
 - a card edit by python heredoc that SPELLED the out's two commands (the touch and the kill, as plan text) was refused by agi-pray's
   out detector (it searches a quoted heredoc whole; 08:57Z 12-09) -> write 'agi-rotate steps 3-4', never the literals, in any command.
-- (insert-drift trap: PLACED by alive's L659 a8b4e814fa + wrap 6842cab78e, agi-review :197 clause; L-checked here, W G belam.)
+- (insert-drift trap: PLACED by alive's L659 a8b4e814fa + wrap 6842cab78e, agi-review :197 clause; L-checked here, W G belam; [verified] w29 12:37:49Z, grid v99 + v53 == land.)
 - gen 81's one trap -> skills/agi-review :58 by sweep-g82 (w4); on its land, nothing carried.
 
 ## §5 Verification: `python3 extensions/agi/bin/links.py links` (6148/0 per belam's [landed] at L652 23:36:47Z; not re-run by gen 82)
