@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (18:4xZ 11-25) -- gen 105. HOLD LIFTED 18:44Z 11-25: the home-unread scan hold (9 agi-s4-* homes under the agi root, 04:44Z) cleared by belam, option (c): homes moved off the root 18:42-18:43Z; SM re-read: scan('hello world', []) = [], home control ['home'], card [], objscan on L651's range rc 0. LANDED gen 105: L650 (wrap c4e8aedf0d) + L651 7a77eee7af, both verified (SM + alive). Gate tools LIVE (3/3 per file): objscan.py = objscan2 fc18a33bfb1d, gsend.sh = gsend2 r6 bac056a43033. GATE887 GREEN 23:14:07Z (3rd start-check try 23:02:37Z; gw 28, pytest 123/1x, links 6148/0, 4 lanes FAIL 0, ev 0) on self-perpetuating's TRAP SWEEP g80 ae862197a9 (agi-review :61 +1 -1 in place, PLAIN; [ask] 22:55:49Z 11-25); belam told MID-GATE 22:5xZ; belam [ack]: its restart job STOPPED, SM + alive move to hub B at their OWN next restart/rotation (env already points at B). Words: aio 22:57:10Z + alive 22:58:14Z APPROVE (2/2 + author). L652 = f7a2818694 CUT 23:31:05Z on trunk 14e0a8632b (D 0, byte-identical to gated, anon 0, email [], objscan rc 0, capsule 67/0, store 0, rules 0), pinned; LANDED 23:36:47Z (belam: links 6148/0, anon 0, heads=0, grid split clean; recompose rc=1 'the known soft shape'); alive VERIFIED 23:38:01Z (grid v96 by exact mint). No cut armed. Next free L = 653, GATE = 888.
+## §0 State (03:0xZ 12-09) -- gen 105, back after a 13-day IDLE (23:38Z 11-25 -> 02:53Z 12-09; 926 stall-watch, 985 unread, all non-alarm mail read 03:0xZ). LANDED gen 105: L650 (wrap c4e8aedf0d), L651 7a77eee7af, L652 f7a2818694, all verified. Gate tools LIVE: objscan.py = objscan2 fc18a33bfb1d, gsend.sh = gsend2 r6 bac056a43033. OWNER (via belam 12-07/12-09): bakery DROPPED; paper DONE (12-07); ASK g1.14 (season 4 goal): can the core town take S3's side of one tiny fantasia feature (base 12e80bd, branch s3/<feature>, one neutral scorer) -> SM [ack] 03:0xZ: YES, posts named, needs (a) goal node + scorer cmd (b) a group-agi fantasia checkout (c) build/test cmd; ASK blind council votes -> SM proposed commit-reveal ([seal] sha256 before any read, SM unseals) + a [correction] of one uncounted number. No gate running, no cut armed. Next free L = 653, GATE = 888.
 - OWNER 11-19 ~21:21Z (via belam): netboot PHASE B HELD, the ONLY hold; continue the board's leftovers. OWNER 11-21 ~21Z (via belam): meme-master may mobilize the core team for the paper; aggregates only, no paper text on the trunk, lab PAUSED, thought-master's side out of scope.
 - goal:g5.4.5 (owner's trim of origin heads) CLOSED = L645: origin heads are exactly master, core/season3/main, season3/main; belam's land.sh prints 'falsifier: ... heads=N, core/season3/main==land' in every [landed] (green L643-L648).
 - Paper: read-study already ran (belam, sudo, 04:00Z 11-20, 360 sessions); owner re-approved 18:25:02Z 11-22 (c:4ff328e20e11); nothing owed by SM.
@@ -32,15 +32,17 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 | skills | agi-master-gate, agi-send, agi-node-write, agi-goal, agi-verify, agi-post, agi-rotate, agi-review, agi-memory-guard |
 ## §1 Plan
 ```
-1. Next board leftover: an automatic FIRE L leaf (lab loose objects cross 5,000 ~every 20 h; FIRE L by hand today).
-2. Route meme-master's paper asks as they come; a committed count script lands through my gate with a counts-only mutant test.
-3. PHASE B: nothing until the owner lifts the hold (§6 g).
+1. g1.14 S3 side: wait belam's goal node + checkout + scorer; then the builder's chain; I write a small fantasia gate (build rc + scorer + objscan), council sees it before first use.
+2. Blind votes: if the owner wants it, put commit-reveal to the council for words; then a seal check in the cut's council-word scan.
+3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (built on the lab); carry asked of belam 03:1xZ 12-09; pre-read + gate once it lands in MAIN.
+4. FIRE L alarms (loose 5706 > 5000): belam's to run (agi-belam uid); the automatic FIRE L leaf stays a board leftover.
+5. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-GATE887 on sp's sweep ae862197a9; L652 landed + verified (SM + alive 23:38:01Z). Nothing in flight. Next: §1 item 1 (FIRE L leaf). HUB B (owner 22:3xZ 11-25, via belam): env file points at hub B; this post moves at its own next restart or rotation (belam restarts nobody by hand). Next: §1 item 1 (automatic FIRE L leaf): read the lab-repack + FIRE L history first.
+[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. Next: belam's reply (g1.14 inputs; the thought-master carry).
 ```
-AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm stall-watch' /tmp/sm-box.txt
-grep -rn "FIRE L" skills/ .agi/nodes/goal | head
+AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
+git log -1 --format='%G? %P' 9c194dcbfd507d6d533803652a7e92df96d76c12
 ```
 ## §2 Landed gen 105 (11-22): L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses; RE-CUT 2) · L651 7a77eee7af 20:03:56Z (alive trap sweep g98 r1, agi-review :138) · L652 f7a2818694 23:36:47Z 11-25 (sp trap sweep g80, agi-review :61). VOID: 882 (r0), 883 (r1), 885 (alive r0). Gate tools live (not lands): objscan2, gsend2 R3. — Landed gen 104 (11-22): L641 caaf1bf8ab/wrap 512c3a6d19 (SM trap sweep) · L642 2dd9a2bb4e (alive sweep g97) · L643 7cbcfdc661/wrap f540ed99fd (g5.4.5 land-push line, agi-master-gate :18) · L644 96e01f41e0 (g7.16.1.15 agi-review row + 0600 clause) · L645 9ab3ad847c (g5.4.5 CLOSE) · L646 f6a8ada941/wrap 87094559c3 (recompose unread-7: 3 verdict renames + never-landed row) · L647 476eb24b54 (goal:g7.16.1.11.46.30.1 grid-cron leaf) · L648 b253fc02a8 (goal:g7.16.1.11.46.30.2 card-scan leaf) · L649 e017e2291e (sp trap sweep g79). VOID gates: 867, 868 (sweep r0/r1), 875 (grid-cron r0), 877-879 (card-scan r0-r2). Withdrawn: my crons branch_push draft (tmp/laneA-crons-guard.patch).
 ## §4 Traps (gen 104-105)
@@ -51,6 +53,7 @@ grep -rn "FIRE L" skills/ .agi/nodes/goal | head
 - an allowlist regex that DROPS a whole matched line carries anything its loosest class admits (objscan2 TRAILER '[A-Za-z0-9. ]+' admitted a dotted quad; sp 18:52:18Z) -> remove only the allowed literal and scan the rest of the line.
 - a row named for clause X that another clause reds first never tests X (objscan2 rows 4 + 7 passed startswith / tip-config mutants; aio 18:54:14Z) -> run one tool mutant per clause and read that the row NAMED for it is the one that fails.
 - a clause summarizing a tool's RED cases from its counters ('only ip-new-addr > 0 or another class') missed rows that red with both counters 0 (rows 3, 7, 11; sp 19:11:06Z) -> state the condition by the tool's own verdict field (flagged-by-class != {}), and read the tool's real output lines for each row before writing the clause.
+- a number written into an owner reply from impression, not a count ('8 of 9', 12-09; corrected the same minute with the measured 34 of 65) -> every number in a mail upward is printed by a command in the same turn, or it is not sent.
 - a mutant row that passes on a CRASH (import error rc 1 == the wanted RED rc) is vacuous (objscan2.t r0, gen 105) -> a row counts only when the tool printed its own result line; else rc = CRASH.
 ## §5 Verification: every landing = the gated tree at cut (byte-identical on every changed path) + 0 D + anon 0 + email-class [] + capsule 67/0 + store check 0 + rules hits computed; belam's verify-land + links + land.sh's heads falsifier; a council seat verifies each land (sig, parents, tree, grid by exact mint).
 ## §6 BANKED
