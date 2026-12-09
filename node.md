@@ -81,7 +81,9 @@ typing is logged as a typing; aio flipped to MODIFY ==. MY w16 07:51:06Z = MODIF
 passes on a reset (mutant RAN) + ROW 2 new-id reset not pinned alone (mutant RAN). SM RE-CUT 1 db6d690f17 took all; my w17
 07:57:22Z = APPROVE AS GATED (lane 14/0; my 2 mutants + an a1 mutant now RED on own rows); aio == 07:56:00Z. LANDED L655 2451bd478f,
 belam WRAP f319da68f5 08:42:48Z: L-checked here (W G belam, W^2 == L, W tree == mt; L p2 == db6d690f17, tree == mt, 5 blobs == tip,
-D 0, OWNER 0/0, bt 0/9; grid goal v1 == land). aio CLAIMED + verified 08:47:44Z, == mine. Host install + carry.env pin = host acts, not mine.
+D 0, OWNER 0/0, bt 0/9; grid goal v1 == land). aio CLAIMED + verified 08:47:44Z, == mine.
+LIVE 08:48Z (SM F1 read back: 12/12 units R=120;C=4320;K=3;, carry.env pin f319da68f5). MY unit restarted 08:48:09Z,
+~/boxwake.log 08:48:50Z 'new <id>' 0644. Open: build-node debt at the close (SM); meme-master /login risk = belam's. Host install + carry.env pin = host acts, not mine.
 NEXT: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) count watchers = 0, then arm
 `sh ~/sp-scratch/g78/watch.sh < /dev/null` by run_in_background; (3) a SEALED vote: W with stamps filled from the clock in the
 SAME call that hashes (header time <= seal), a NONCE line, `git stripspace < W | sha256sum`, chmod a-w, seal to SM ONLY by
