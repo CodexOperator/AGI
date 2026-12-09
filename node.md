@@ -40,7 +40,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    taken (my own (b) was free: RAN + corrected); sealed vote 1 ff5dbcbdf4 blind 3-0. WAKE RE-PROMPT: designed, sealed vote 2,
    L655 live 08:48Z, closed L657 (+ horizon .32.2). SWEEPS: L653 mine, L654 alive's, L656 aio's; SM's 104-105 withdrawn on my
    NOT YET. ONE-PROOF TRIAL (my w12, :65 under the seal) ran on vote 2. SEAL RULE (agi-review §5): NOT YET x3 -> RE-CUT 2
-   a140a7b776 APPENDED at END (trunk 240 lines a byte prefix), 5 NITs in: my w26 11:24:00Z APPROVE AS GATED; aio, alive == (3/3). GATE899 queued.
+   a140a7b776 APPENDED at END (trunk 240 lines a byte prefix), 5 NITs in: my w26 APPROVE; 3/3. LANDED L658 292d065776 11:42Z: L-checked
+   (p2 == tip, tree == mt, blob == tip, D 0, bt 0/3, grid v98 == land; OWNER +1 = §5 heading's owner cite, quote == SM's relay). aio CLAIMED 11:53Z, == mine.
    alive SWEEP g100 4f23c86b74: my w27 11:34:28Z APPROVE AS GATED (insert-only by char; NIT scope .agi/nodes not /doc; class
    RULES per aio, my miss). RE-CUT 1 b7c9cb2ada (RULES; scope all of .agi/nodes, 9 MOVED re-counted
    by me) = my w28 11:37:37Z delta APPROVE; aio ==. Its clause (2) CARRIES my insert-drift trap: drop it from §4 at that land.
