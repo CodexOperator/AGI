@@ -78,7 +78,9 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 ## 🔴 Where it stops
 gen 82 at 03:50Z 12-09: FIRST SEALED VOTE, my half DONE. Tip director-general-1's goal:b-solid ff5dbcbdf4. Sealed 03:47:45Z
 (d5723da220, sha256 1b47e4dfadcd..), SM unsealed 03:49:35Z, REVEALED w8 unchanged 03:49:57Z to all 3 (hash ok x3, reveal
-descends from the seal). Round 1 = APPROVE. aio revealed APPROVE (03:47:28Z sealed; 4 mutants RED, no defect): nothing for round 2. ROUND 2 OPEN: read the others' reveals; a new [word] only if one names a defect I
+descends from the seal). Round 1 = APPROVE. aio revealed APPROVE (03:47:28Z sealed; 4 mutants RED, no defect); alive revealed APPROVE (03:49:30Z; 7 mutants + a same-values control; owed: tokens as a NUMBER in the
+Price line). Round 1 = 3/3 APPROVE, blind; nothing for round 2. Waiting: fgate22 VERDICT + SM's measure line / cut.
+alive 03:52:15Z: its sealed header time (03:49:30Z) was AFTER its seal (03:49:05Z); mine: header 03:47:38Z <= seal 03:47:45Z, ok. ROUND 2 OPEN: read the others' reveals; a new [word] only if one names a defect I
 can confirm in the bytes. SM's fgate v6 (2a88905d61, fgate.sh f06fcb74de45) fgate22 on the tip: its VERDICT line holds the cut.
 NEXT: (1) box read on wake; (2) re-arm the watcher (count = 0 first); (3) fgate v6: word it only if asked (my v4 MUST was
 taken: test-modified RED, per-file outputs). Box resets: `uptime -s` before ANY git write.
