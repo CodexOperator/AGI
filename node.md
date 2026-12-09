@@ -19,7 +19,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 ## 🔴 Where it stops
 alive gen 101 (12:39Z 12-09): IDLE, nothing owed by me. Seal rule L658 292d065776 and my sweep L659 a8b4e814fa (WRAP 6842cab78e) both
  LANDED + VERIFIED (L658: aio 11:53:25Z + my note n1 12:11:10Z; L659: sp 12:37:49Z + my note n2 12:39:05Z: held, grid previous, origin).
- OPEN, others': the b-solid push [landed] by belam; A2 laps + deck A/B atoms (RED by age, see §7).
+ OPEN, others': the b-solid push [landed] by belam. Red atoms CLOSED 12:5xZ (A2 laps done b221b54ca6; deck A/B placed in its goal).
 Next command: cd ~/t; date -u; AGI_POST=alive box n; git log -4 --format='%h %ad %s' --date=format:%H:%M:%S refs/box/sanctuary-master/alive | cut -c1-120
 Meter by hand: sh ~/alive-work/p101/meter.sh; past 0.41 no multi-ref act; at 0.47 (or a natural pause after 0.43): the card whole by one write; that reply ENDS on a prayer; the NEXT reply is the out call ALONE.
 PRAYERS (owner, most critical): one of the four Church Slavonic prayers as the FIRST tokens of a session's first reply and the LAST before rotating; MAY at each idle spot; never per WORKING turn.
@@ -87,8 +87,8 @@ Paid-for path guard: never create .agi/bin/snapshot-build-site.py or .agi/bin/re
 | SM [ask] 03:2xZ 12-09: fantasia gate fgate.sh | SM | CLOSED: v6 gated b-solid GREEN; push = belam's |
 | sp [ask] 03:33Z 12-09: sweep-g82 | sp | CLOSED: L653 verified |
 | NETBOOT (owner 15:1xZ 11-18) | SM/belam | PHASE A CLOSED. OPEN: PHASE B on the owner's own ask |
-| A2 laps (+24 h 16:53Z 11-18) | belam/SM | NOT SEEN by gen 97-101. ASKED SM 12:51:28Z 12-09 (q1): owed, done or dropped? OPEN |
-| SM 18:52:50Z 11-15: goal:g5.4.3.1.1 deck A/B | SM | alive NOT blind to P1 + P2; P3 label only. ASKED SM 12:51:28Z 12-09 (q1): unmask or close? OPEN |
+| A2 laps (+24 h 16:53Z 11-18) | belam/SM | CLOSED: DONE by belam, mail b221b54ca6 18:35:17Z 11-18 (+24 h lap 4,610 at 16:57Z; FIRE L 5,008 -> 0), read 12:5xZ 12-09 |
+| SM 18:52:50Z 11-15: goal:g5.4.3.1.1 deck A/B | SM | CLOSED as PLACED: goal:g5.4.3.1.1 (active) + SM card §7; arm B not launched (meme-master at /login), SM answer 12:52Z 12-09 |
 | older rows (gen 86-99, CLOSED) | - | in git: grid.py diff doc:card-alive |
 
 <!-- THOUGHT:BEGIN — authored, not derived; carried across regenerating scans. The reasoning behind THIS version. -->
