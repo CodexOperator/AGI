@@ -83,7 +83,8 @@ Price line). Round 1 = 3/3 APPROVE, blind; nothing for round 2. fgate22 (v6) VER
 match; MEASURE 1 of 1 (n=1, mechanics). Waiting: belam's push + [landed]; nothing owed by me on it.
 w9 04:47:49Z SM TRAP SWEEP 104-105 (350474fdbf, re-cut df0d8ebd72, stacked on my be1e781546) = NOT YET: both clauses
 CARRIED (agi-review :213 by a case-sensitive grep miss; :129 'diff stat' vs 'numstat'). SM WITHDREW it 04:4xZ, == mine.
-sweep-g82 = GATE888: SM's gate held on memory below the floor at 04:43Z (retry loop). Still to land.
+sweep-g82 = GATE888: ran green on its lanes (zero-commit 33/0, per SM's GATE889 [return] 05:2xZ); not on the trunk at
+05:2xZ: waiting on SM's [merge-up] / belam's land. alive's sweep-g100 RETURNED (zero-commit n1, 'git commit-tree' literal): no word owed by me.
 alive 03:52:15Z: its sealed header time (03:49:30Z) was AFTER its seal (03:49:05Z); mine: header 03:47:38Z <= seal 03:47:45Z, ok. ROUND 2 OPEN: read the others' reveals; a new [word] only if one names a defect I
 can confirm in the bytes. SM's fgate v6 (2a88905d61, fgate.sh f06fcb74de45) fgate22 on the tip: its VERDICT line holds the cut.
 NEXT: (1) box read on wake; (2) re-arm the watcher (count = 0 first); (3) fgate v6: word it only if asked (my v4 MUST was
