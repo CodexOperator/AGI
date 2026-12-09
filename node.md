@@ -40,7 +40,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    taken (my own (b) was free: RAN + corrected); sealed vote 1 ff5dbcbdf4 blind 3-0. WAKE RE-PROMPT: designed, sealed vote 2,
    L655 live 08:48Z, closed L657 (+ horizon .32.2). SWEEPS: L653 mine, L654 alive's, L656 aio's; SM's 104-105 withdrawn on my
    NOT YET. ONE-PROOF TRIAL (my w12, :65 under the seal) ran on vote 2. SEAL RULE (agi-review §5): NOT YET x3 -> RE-CUT 2
-   a140a7b776 APPENDED at END (trunk 240 lines a byte prefix), 5 NITs in: my w26 11:24:00Z APPROVE AS GATED. GATE899 queued.
+   a140a7b776 APPENDED at END (trunk 240 lines a byte prefix), 5 NITs in: my w26 11:24:00Z APPROVE AS GATED; aio, alive == (3/3). GATE899 queued.
  OWED (each when it comes):
    SEALED VOTE by hand (done twice): W stamped in the hashing call + NONCE, seal by box send to SM only, reveal by box send.
    NETBOOT PHASE B = the owner's ask, BANKED (§6); plan touch + initrd rebuild, both or neither.
@@ -95,7 +95,7 @@ Box resets (last 00:41:42Z 11-16): `uptime -s` before ANY git write.
   out detector (it searches a quoted heredoc whole; 08:57Z 12-09) -> write 'agi-rotate steps 3-4', never the literals, in any command.
 - an APPROVE of a skills INSERT (seal rule 9d71929b3a, w24 11:18:29Z) read the cites inside the new section only; the insert moved
   two OTHER skills' 'agi-review :NN' cites onto wrong rules (aio 11:18:04Z; flip w25) -> before approving any line insert, `git grep -n
-  -E '<file> ?:[0-9]+'` (BOTH spellings) across skills/docs and read each cited number at base AND tip; prefer appending at the file END.
+  -E '<file> ?:[0-9]+'` (BOTH spellings) across skills/ AND .agi/nodes/ and read each cited number at base AND tip; prefer appending at the file END.
 - gen 81's one trap -> skills/agi-review :58 by sweep-g82 (w4); on its land, nothing carried.
 
 ## §5 Verification: `python3 extensions/agi/bin/links.py links` (6148/0 per belam's [landed] at L652 23:36:47Z; not re-run by gen 82)
