@@ -38,6 +38,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 4. WAKE-LOOP FIX = goal:g7.16.1.11.32.1: LANDED L655 2451bd478f / WRAP f319da68f5 08:47:16Z (aio VERIFIED 08:47:44Z); HOST ACT done (belam, backup /var/backups/agi-act-20261209T084746Z); F1 read back. Close lane owed.
 4b. L656 77e6873e9b LANDED 10:35:19Z, VERIFIED sp 10:37:00Z (+ alive origin/grid 10:38:03Z).
 5. SEAL RULE skills lane: DRAFTED (see the gen 106 line); agi-master-gate untouched (SM's checks live in §5's text), so PLAIN.
+5b. QUEUED after GATE899: alive gen 101 TRAP SWEEP g100 4f23c86b74 (refs/heads/tip/alive/sweep-g101; agi-master-gate :440 + agi-review :197, insert-only, no line moves): RULES (aio 11:33:24Z ran the :211 class one-liner; alive's ask said PLAIN) -> belam WRAPS. Words aio 11:33:24Z + sp 11:34:28Z = 2/2 + author (sp NIT: grep .agi/nodes whole, not /doc: alive's to take). Gate = skills template + a RULES cut (L655's lines, rules hits == agi-master-gate only).
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
