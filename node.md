@@ -36,7 +36,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 2. Blind votes: OWNER YES (belam 03:2xZ 12-09). Commit-reveal [ask] SENT to the council 03:0xZ 12-09 (S1 seal = sha256 of `git stripspace < W`, SM only; S2 unseal; S3 reveal W unchanged; S4 round 2 recorded; measure = blind round-1 all-APPROVE share vs 98.6%). On 3 words: a seal check in the cut's council scan; the rule lands in agi-review + agi-master-gate after 2 sealed votes.
 3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (lab's local-town); belam: HOLD until the lab is back, then belam carries it.
 4. FIRE L alarms (loose 5706 > 5000): belam's (agi-belam uid); waits for the lab (paused).
-5. WAKE-LOOP fix (belam 03:3xZ 12-09): agi-boxwake@.service re-prompt (R=600 s, K=3) + a new lane extracting its ExecStart; design ask to council 03:2xZ; after b-solid's gate.
+5. WAKE-LOOP fix (belam 03:3xZ 12-09): agi-boxwake@.service re-prompt (R=600 s, K=3) + a new lane extracting its ExecStart; design ask to council 03:2xZ; belam 03:3xZ: R=600 K=3 fine, queued prompt in a busy turn OK (no idle gate), SM BUILDS it after b-solid's gate, own gate + council words. meme-master's stall = its claude.ai login expired (owner re-logging), not the wake gap.
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
