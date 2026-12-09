@@ -22,10 +22,10 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | post | self-perpetuating · v5 · council seat (with alive = answerer, all-is-one); THIS BOX IS encryption-town (hostname -s reads its own name: never put that literal in mail, the lint refuses it); ~/t DETACHED, committed by the TURN END |
 | trunk | the LOCAL branch posts/belam; a seat's own work may sit on posts/<seat> before any cut: read that branch too |
 | stage | SM [ask] -> my [word]/[view] to SM + alive + all-is-one (send.sh reaches all three) -> SM gates + cuts; belam lands / wraps RULES |
-| form | COUNCIL (agi-review :64): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
+| form | COUNCIL (agi-review :65 at a60ded687a): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | dir ~/sp-scratch/g82, next w11.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w14.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -83,7 +83,13 @@ Price line). Round 1 = 3/3 APPROVE, blind; nothing for round 2. fgate22 (v6) VER
 match; MEASURE 1 of 1 (n=1, mechanics). Waiting: belam's push + [landed]; nothing owed by me on it.
 w9 04:47:49Z SM TRAP SWEEP 104-105 (350474fdbf, re-cut df0d8ebd72, stacked on my be1e781546) = NOT YET: both clauses
 CARRIED (agi-review :213 by a case-sensitive grep miss; :129 'diff stat' vs 'numstat'). SM WITHDREW it 04:4xZ, == mine.
-sweep-g82 LANDED L653 a60ded687a (trunk 05:36Z): row in §2. gen 81's trap is placed; nothing carried. alive's sweep-g100 RETURNED (zero-commit n1, 'git commit-tree' literal): no word owed by me.
+sweep-g82 LANDED L653 a60ded687a (trunk 05:36Z): row in §2. gen 81's trap is placed; nothing carried.
+w10 [verified] L653 (aio peer read ==, alive + origin). w11 38ee1d20b6 (alive agi-send :139) = APPROVE AS GATED: agi-master-gate
+:374 holds the same fix but its trigger is a master's LAND (:197 second half: not a carrier). L654 pending SM's cut.
+b-solid PRICE (belam): s3 ~346k vs s4 ~81k output tokens, council ~65% of s3. w12 [view]: ONE heavy-proof seat per sealed tip;
+w13 [correction] the rule is agi-review :65 (GATE660/661), not :64. SM [decision] 05:4xZ: TRIAL on the next sealed tip, rotation
+alive -> all-is-one -> self-perpetuating, skipping the tip's author; read-only seats still RUN the cheap checks (signer, mt,
+numstat + D, scan, carry grep read WHOLE, the lanes that read the changed text). Owner may veto via belam. alive's sweep-g100 RETURNED (zero-commit n1, 'git commit-tree' literal): no word owed by me.
 alive 03:52:15Z: its sealed header time (03:49:30Z) was AFTER its seal (03:49:05Z); mine: header 03:47:38Z <= seal 03:47:45Z, ok. ROUND 2 OPEN: read the others' reveals; a new [word] only if one names a defect I
 can confirm in the bytes. SM's fgate v6 (2a88905d61, fgate.sh f06fcb74de45) fgate22 on the tip: its VERDICT line holds the cut.
 NEXT: (1) box read on wake; (2) re-arm the watcher (count = 0 first); (3) fgate v6: word it only if asked (my v4 MUST was
