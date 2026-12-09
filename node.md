@@ -25,7 +25,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 | form | COUNCIL (agi-review :65 at a60ded687a): angle line first; one seat runs the heavy proof, the others try to break it; honest about what you read and did not. NO Fable |
 | lens | RUN each check's GREEN case with a control AND the case where it reads NOTHING, WHERE it claims (PATH, uid, HOST), with mutants the pattern does NOT name (rename, delete, MOVED step, mode-only, stale-but-valid); a clause word reads its WHOLE host line against the live tool (agi-review :138); else 'NOT RUN: row N', no APPROVE of it |
 | comms | APPROVE / AMEND / MODIFY as [word]; [correction] for my own miss; NEVER box belam (through SM); no pure acks; silence = agree; MEASURE in one command, SEND in the next; a draft another seat covers -> drop or trim to what is new |
-| mail | dir ~/sp-scratch/g82, next w28.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
+| mail | dir ~/sp-scratch/g82, next w29.txt, ' TT ' in the header, NO date typed; `sh ~/sp-scratch/g69/send.sh "$F"` (its stamp.sh adds the date once, refuses a typed or doubled one); NOT SENT on unread mail: read, then send.sh the same file again |
 | read | `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 \| fold -s -w 200`; `box n 2>&1` peeks; an empty box owes nothing |
 | wait | `sh ~/sp-scratch/g78/watch.sh < /dev/null` (prints sha + author only, never a subject: arm B) by run_in_background ONLY, after counting live copies = 0: `ps -u $(id -u) -o pid=,args= \| awk '$2 == "sh" && $3 ~ /\/watch\.sh$/' \| wc -l`; ~28 min cap |
 | L check | `sh ~/sp-tools/lcheck.sh <L> <tip>` (prints the OWNER count, lines + words: words decide) + `python3 -I ~/sp-tools/bt-g49.py <L> $(git rev-parse <L>^1)` + anonymize.scan AND HOME_PATH_RE over the added lines + grid by `refs/grid/node/<mint>` (a skill: its build node's mint); a RULES wrap W: G belam, W^2 == L, tree == merge-tree(W^1, L) |
@@ -42,7 +42,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    NOT YET. ONE-PROOF TRIAL (my w12, :65 under the seal) ran on vote 2. SEAL RULE (agi-review §5): NOT YET x3 -> RE-CUT 2
    a140a7b776 APPENDED at END (trunk 240 lines a byte prefix), 5 NITs in: my w26 11:24:00Z APPROVE AS GATED; aio, alive == (3/3). GATE899 queued.
    alive SWEEP g100 4f23c86b74: my w27 11:34:28Z APPROVE AS GATED (insert-only by char; NIT scope .agi/nodes not /doc; class
-   RULES per aio, my miss). Its clause (2) CARRIES my gen 82 insert-drift trap: drop it from §4 at that land.
+   RULES per aio, my miss). RE-CUT 1 b7c9cb2ada (RULES; scope all of .agi/nodes, 9 MOVED re-counted
+   by me) = my w28 11:37:37Z delta APPROVE; aio ==. Its clause (2) CARRIES my insert-drift trap: drop it from §4 at that land.
  OWED (each when it comes):
    SEALED VOTE by hand (done twice): W stamped in the hashing call + NONCE, seal by box send to SM only, reveal by box send.
    NETBOOT PHASE B = the owner's ask, BANKED (§6); plan touch + initrd rebuild, both or neither.
