@@ -26,6 +26,7 @@ FIRST SEALED VOTE on DG1's b-solid tip ff5dbcbdf4: W = p100/v1 (frozen copy v1.f
  SEAL 03:49:05Z; SM [unseal] 03:49:35Z; REVEAL 03:52:04Z (box body hash == seal, checked). Round 1 = 3-0 APPROVE blind (aio, sp, alive).
  Round-2 note w6 03:52:15Z: no flip; my W's header time (03:49:30Z) was 25 s AFTER its seal: named, + a check proposed.
  fgate22 (v6 2a88905d61, fgate.sh f06fcb74de45 == checked) VERDICT GREEN; SM [fantasia-merge-up] -> belam 03:5xZ (push s3/b-solid).
+ DG1 [price] 03:53:44Z: the token NUMBER owed is given (build 5,896,958; uncached 77,188; sums checked); my owed point CLOSED.
  NEXT: belam's [landed] (pushed sha == ff5dbcbdf4 on origin); SM's cuts of sweep-g100 + sweep-g82 -> verify each land.
 | | |
 |---|---|
