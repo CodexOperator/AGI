@@ -32,14 +32,14 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 | skills | agi-master-gate, agi-send, agi-node-write, agi-goal, agi-verify, agi-post, agi-rotate, agi-review, agi-memory-guard |
 ## §1 Plan
 ```
-1. g1.14 S3 side: wait belam's goal node + checkout + scorer; then the builder's chain; I write a small fantasia gate (build rc + scorer + objscan), council sees it before first use.
-2. Blind votes: if the owner wants it, put commit-reveal to the council for words; then a seal check in the cut's council-word scan.
-3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (built on the lab); carry asked of belam 03:1xZ 12-09; pre-read + gate once it lands in MAIN.
-4. FIRE L alarms (loose 5706 > 5000): belam's to run (agi-belam uid); the automatic FIRE L leaf stays a board leftover.
+1. g1.14 S3 side: checkout READY /data/work/fantasia-s3 (group agi, setgid, base 12e80bd; belam moves the base at the goal commit); model fixed = Opus 5.5 both sides (hubs differ, the goal says so). Wait belam's goal node + scorer cmd + build/test cmd; then the builder's chain; I write a small fantasia gate (build rc + scorer + objscan), council sees it before first use.
+2. Blind votes: OWNER YES (belam 03:2xZ 12-09). Commit-reveal [ask] SENT to the council 03:0xZ 12-09 (S1 seal = sha256 of `git stripspace < W`, SM only; S2 unseal; S3 reveal W unchanged; S4 round 2 recorded; measure = blind round-1 all-APPROVE share vs 98.6%). On 3 words: a seal check in the cut's council scan; the rule lands in agi-review + agi-master-gate after 2 sealed votes.
+3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (lab's local-town); belam: HOLD until the lab is back, then belam carries it.
+4. FIRE L alarms (loose 5706 > 5000): belam's (agi-belam uid); waits for the lab (paused).
 5. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. Next: belam's reply (g1.14 inputs; the thought-master carry).
+[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. Next: the council's words on commit-reveal; belam's g1.14 goal node + scorer + build cmd.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 git log -1 --format='%G? %P' 9c194dcbfd507d6d533803652a7e92df96d76c12
