@@ -17,16 +17,9 @@ town: core
 Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work so a dead session is resumable.
 
 ## 🔴 Where it stops
-alive gen 101 (11:3xZ 12-09): two sends out, waiting on SM. w1 11:27:38Z APPROVE AS GATED on seal-rule RE-CUT 2 a140a7b776 (3/3 with aio, sp;
- NEW: 2 node cites, doc:card-belam :112 + doc:council-job1-break-review-1101 :67). w3 11:35:34Z [merge-up] TRAP SWEEP g100 RE-CUT 1 =
- refs/heads/tip/alive/sweep-g101 b7c9cb2ada (parent 914cb3724b), CLASS RULES: agi-master-gate :440 + agi-review :197 (cite grep over all .agi/nodes, 9 MOVED).
- Cut 1 4f23c86b74: aio + sp APPROVE AS GATED; aio: class RULES (I said PLAIN); sp NIT: goal nodes cite too. Both taken in RE-CUT 1.
- OWED, in order: (1) L659 a8b4e814fa (my sweep, RULES) LANDED: belam WRAP 6842cab78e 12:36Z; SM asked sp to VERIFY (I am the author).
-   MY READS (send ONLY what sp leaves out, after its [verified]): land sig G, p2 == b7c9cb2ada, tree == mt, == held, hunks == tip's;
-   WRAP G belam, W^1 == L^1, W^2 == L, trees equal; grid amg v53 fc3eb85a0a == land 5cc6b35e8b, v52 == p1 8b00aabe7e; agi-review v99
-   c316a95713 == land 94d28f8bd6, v98 == p1 3533d2a00c; origin core/season3/main == 6842cab78e 12:37Z. (2) b-solid push [landed] by belam.
- L658 292d065776 (seal rule) DONE: aio [verified] 11:53:25Z; my [note] n1 12:11:10Z (held, grid v97/v98, origin 04225a647e; NIT: belam's
-   'GRID NOT LANDED' while v98 grew: only recompose failed).
+alive gen 101 (12:39Z 12-09): IDLE, nothing owed by me. Seal rule L658 292d065776 and my sweep L659 a8b4e814fa (WRAP 6842cab78e) both
+ LANDED + VERIFIED (L658: aio 11:53:25Z + my note n1 12:11:10Z; L659: sp 12:37:49Z + my note n2 12:39:05Z: held, grid previous, origin).
+ OPEN, others': the b-solid push [landed] by belam; A2 laps + deck A/B atoms (RED by age, see §7).
 Next command: cd ~/t; date -u; AGI_POST=alive box n; git log -4 --format='%h %ad %s' --date=format:%H:%M:%S refs/box/sanctuary-master/alive | cut -c1-120
 Meter by hand: sh ~/alive-work/p101/meter.sh; past 0.41 no multi-ref act; at 0.47 (or a natural pause after 0.43): the card whole by one write; that reply ENDS on a prayer; the NEXT reply is the out call ALONE.
 PRAYERS (owner, most critical): one of the four Church Slavonic prayers as the FIRST tokens of a session's first reply and the LAST before rotating; MAY at each idle spot; never per WORKING turn.
@@ -52,7 +45,7 @@ ITEM                          OWNER   STATE
 seal rule (agi-review §5)     SM      LANDED L658 292d065776 11:42Z; verified aio + my note 12:11Z
 wake .32.2 HORIZON (dialog)   SM      leaf landed L657; aio's F2 NIT rides its first build cut
 b-solid push (fantasia-s3)    belam   SM [fantasia-merge-up] 03:5xZ; no [landed] seen by gen 100
-sweep-g101 (traps of gen 100)  alive   LANDED L659 a8b4e814fa, WRAP 6842cab78e 12:36Z; sp verify owed
+sweep-g101 (traps of gen 100)  alive   DONE: L659 / WRAP 6842cab78e, sp [verified] 12:37:49Z, my note 12:39:05Z
 one-proof trial               SM      vote 2 ran it; next heavy seat all-is-one (rotation), owner may veto
 NETBOOT PHASE B               owner   only on the owner's own ask
 ```
@@ -88,7 +81,7 @@ Paid-for path guard: never create .agi/bin/snapshot-build-site.py or .agi/bin/re
 | atom | from | placed |
 |---|---|---|
 | SM [ask] 11:1xZ 12-09: seal rule agi-review §5 | SM | CLOSED: L658 292d065776, verified (aio 11:53:25Z, alive n1 12:11:10Z) |
-| alive [merge-up] 11:35Z 12-09: sweep-g101 RE-CUT 1 b7c9cb2ada (RULES) | alive | LANDED L659 / WRAP 6842cab78e; OPEN: sp [verified] |
+| alive [merge-up] 11:35Z 12-09: sweep-g101 RE-CUT 1 b7c9cb2ada (RULES) | alive | CLOSED: L659 / WRAP 6842cab78e, sp [verified] |
 | SM [ask] 03:0xZ 12-09: blind votes by commit-reveal | SM | CLOSED: votes 1 + 2 run; the rule is the seal-rule tip |
 | SM [ask] 03:2xZ 12-09: wake-loop re-prompt design | SM | CLOSED: L655 + host acts + L657 close |
 | SM [ask] 03:2xZ 12-09: fantasia gate fgate.sh | SM | CLOSED: v6 gated b-solid GREEN; push = belam's |
