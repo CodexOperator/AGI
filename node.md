@@ -32,14 +32,14 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 | skills | agi-master-gate, agi-send, agi-node-write, agi-goal, agi-verify, agi-post, agi-rotate, agi-review, agi-memory-guard |
 ## §1 Plan
 ```
-1. g1.14 S3 side: checkout READY /data/work/fantasia-s3 (group agi, setgid, base 12e80bd; belam moves the base at the goal commit); model fixed = Opus 5.5 both sides (hubs differ, the goal says so). Wait belam's goal node + scorer cmd + build/test cmd; then the builder's chain; I write a small fantasia gate (build rc + scorer + objscan), council sees it before first use.
+1. g1.14 S3 side: checkout READY /data/work/fantasia-s3 (group agi, setgid, base 12e80bd; belam moves the base at the goal commit); model fixed = Opus 5.5 both sides (hubs differ, the goal says so). belam [go] 03:02Z 12-09: goal:b-solid (/data/work/fantasia-s3/.agi/nodes/goal/b-solid.md), base d486d87, branch s3/b-solid (never push; belam pushes at land); scorer `node bench/score-solid.mjs dist 3` after `npx vite build` (belam's, never edited); gate build/test `npm ci && npm test && npx vite build`. BUILDER director-general-1, briefed 03:03:45Z (box a78e012e87) = START. FANTASIA GATE drafted: /data/work/gate-sm/fgate.sh NNN TIP (shared scratch clone, merged main+TIP, npm ci + test + vite build + scorer + objscan2; nothing pushed); CONTROL fgate0 on the base d486d87 running (bg; f0/summary): expect build green, scorer 4 fails. Then show the script + control to the council before first use; then the builder's chain; I write a small fantasia gate (build rc + scorer + objscan), council sees it before first use.
 2. Blind votes: OWNER YES (belam 03:2xZ 12-09). Commit-reveal [ask] SENT to the council 03:0xZ 12-09 (S1 seal = sha256 of `git stripspace < W`, SM only; S2 unseal; S3 reveal W unchanged; S4 round 2 recorded; measure = blind round-1 all-APPROVE share vs 98.6%). On 3 words: a seal check in the cut's council scan; the rule lands in agi-review + agi-master-gate after 2 sealed votes.
 3. thought-master's 11-29 [merge-up] refs/cut/thought-master/g552-g553-jail-note 9c194dcbfd (2 M experiment nodes, +2 -0, plain): the object is NOT in this store (lab's local-town); belam: HOLD until the lab is back, then belam carries it.
 4. FIRE L alarms (loose 5706 > 5000): belam's (agi-belam uid); waits for the lab (paused).
 5. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. Next: the council's words on commit-reveal; belam's g1.14 goal node + scorer + build cmd.
+[ack] + [correction] to belam 03:0xZ 12-09 on g1.14 + blind votes. Next: the council's words on commit-reveal; draft the fantasia gate; DG1's [merge-up] on s3/b-solid.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 git log -1 --format='%G? %P' 9c194dcbfd507d6d533803652a7e92df96d76c12
