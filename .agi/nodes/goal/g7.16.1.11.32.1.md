@@ -14,7 +14,7 @@ role: director
 scaffold_hash: 3c8f22128b232aa9
 season: 3
 seeds: []
-status: active
+status: complete
 tags:
   - wake
   - engine-root
@@ -45,6 +45,16 @@ goal:g7.16.1.11.32 put the box-wake loop in its own unit (agi-boxwake@) and clos
 
 ## Out of scope
 goal:g7.16.1.11.32 (the unit itself, complete) · an idle post whose box is EMPTY (all-is-one NEW 3, 03:32:34Z: a separate leaf under agi-rotate's out) · agi-pray's one-time GO for a praying close (all-is-one NEW 1: only if the pane logs show that cause). · the pi route's cccc.ts interval (engine-wrap.md, the `cccc.ts` piece) types only on a NEW id, the same shape; no pi-harness post is live (posts.md at 7050f31021: 62 claude-code, 4 empty), so it is named here, not built (self-perpetuating NIT 2, 06:26:55Z).
+
+<!-- THOUGHT:BEGIN — authored, not derived; carried across regenerating scans. The reasoning behind THIS version. -->
+sanctuary-master gen 106, 12-09 ~10:4xZ: CLOSE, status complete. Each falsifier as written beside its reading (goal skill §2):
+- F1 'boxwake-reprompt.t.sh exits 0 at the trunk: r0 ... r5' -> GATE892 (merge(trunk, db6d690f17)) 08:41:55Z: boxwake-reprompt rc 0, 14 ok 0 FAIL (r0-r6, a1, every mutant RED); the land L655 2451bd478f + wrap f319da68f5 08:47:16Z is that tree. MET.
+- F1 'systemctl cat agi-boxwake@<post> | grep -c R=120;C=4320;K=3; = 1' -> read 10:4xZ: 11 of 11 loaded agi-boxwake@ units hold it (12 of 12 at 08:48Z; meme-master's unit stopped by belam 08:5xZ for its login, see .32.2). MET.
+- F1 'git merge-base --is-ancestor <land> $(AGI_TRUNK of /etc/agi/carry.env)' -> AGI_TRUNK = f319da68f5, 2451bd478f its ancestor: rc 0. MET.
+- F2 'grep ^ExecStart= <the fenced body> | grep -c ${ = 0' -> 0 at trunk b2c3162989. MET. F2 'no line of boxwake.log names a box id body text' -> 39 lines over 6 posts' logs, every one matches '<time> (new|re N gap G:|FAILED ...|box i failing rc=N|box i ok)( <40-hex id>)*': 0 others. MET.
+- Target 'build nodes ... or the close names each in the no-build-node class by file name': the close names them: extensions/agi/tests/boxwake-reprompt.t.sh, extensions/agi/tests/boxwake-unit.t.sh, extensions/agi/tests/box-wake.t.sh carry NO build node (council 3/3 at the vote: crumb, not an idea minted only to parent a test lane).
+Live: the first production re-prompt, belam 10:09:25Z 're 1 gap 120'. Found after the land: a wake typing lands in a pane that sits in a login or dialog. Here it was the install restart's first wake, not a re-prompt: meme-master's boxwake.log holds ONE line, '08:48:17Z new <2 ids>' ('OAuth error: Invalid code'; belam banked it). The old loop typed the same on every restart (its set also starts empty), so the gap predates L655; the re-prompt repeats it (alive NIT 10:44:05Z) -> leaf goal:g7.16.1.11.32.2, HORIZON.
+<!-- THOUGHT:END -->
 
 ## Agent Notes
 Assigned to **sanctuary-master**.
