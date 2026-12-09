@@ -89,7 +89,7 @@ for kd in unit cccc;do case $kd in unit)N=u;;*)N=p;;esac
 reset;start ${N}3 $kd;arm;tick 8;ok "w3-$kd-no-mail-no-wake no mail for 2 s of polling: $(wakes ${N}3) wake(s) (want 0); the watcher is up (typed/wake file exists)" '[ "$(wakes ${N}3)" = 0 ]'
 # ---- w1: one message wakes ONCE, and not again while it stays unread
 snd belam alive "hello one";wk ${N}3 1;tick 3;w1a=$(wakes ${N}3);tick 6;w1b=$(wakes ${N}3)
-ok "w1-$kd-one-message-wakes-once belam -> alive (adjacent, level a()): ONE wake after the send ($w1a) and still one after 1.5 s more of polling ($w1b: an unread message never re-wakes); the unread count is $(unread alive) (want 1)" '[ "$w1a" = 1 ]&&[ "$w1b" = 1 ]&&[ "$(unread alive)" = 1 ]'
+ok "w1-$kd-one-message-wakes-once belam -> alive (adjacent, level a()): ONE wake after the send ($w1a) and still one after 1.5 s more of polling ($w1b: an unread message does not re-wake within 1.5 s; the unit's re-prompt after R = 600 s is boxwake-reprompt.t.sh's); the unread count is $(unread alive) (want 1)" '[ "$w1a" = 1 ]&&[ "$w1b" = 1 ]&&[ "$(unread alive)" = 1 ]'
 # ---- w2: a burst of 3 = ONE wake; count 3, then 0 after the read
 reset;start ${N}2 $kd;arm;frz;snd belam alive m1;snd belam alive m2;snd belam alive m3;thw;u3=$(unread alive);wk ${N}2 1;tick 8;w2=$(wakes ${N}2);rd alive;u0=$(unread alive)
 ok "w2-$kd-unread-count-and-burst three sends: the unread count is $u3 (want 3), ONE wake for the burst ($w2), and after box read the count is $u0 (want 0)" '[ "$u3" = 3 ]&&[ "$w2" = 1 ]&&[ "$u0" = 0 ]'
@@ -108,7 +108,7 @@ ok "w11s-$kd-a-same-sender-mail-after-a-read-wakes (F1/F3, the SAME sender) woke
 race(){ reset;start $1 $kd;arm;snd belam alive ${1}a;wk $1 1;tick 3;frz;rd alive;snd $2 alive ${1}b;thw;tick 8;rw=$(wakes $1);}
 mutate(){ case $kd in unit)UB0=$UBODY;UBODY=$(printf %s "$UB0"|sed "$1");[ "$UBODY" != "$UB0" ];;*)C0=$CCCC;sed "$2" $C0>$T/mut.mjs;CCCC=$T/mut.mjs;! cmp -s $C0 $T/mut.mjs;;esac||{ echo "FAIL inputs: the $kd mutant edit changed nothing";exit 99;};}
 unmutate(){ case $kd in unit)UBODY=$UB0;;*)CCCC=$C0;;esac;}
-mutate 's/\[ "\$w" \]&&printf/[ $(printf %s "$n"|grep -c "^.") -gt $(printf %s "$s"|grep -c "^[^0]") ]\&\&printf/' 's/\[\.\.\.n\]\.some(l=>!s\.has(l))/n.size>s.size/'
+mutate 's/if \[ "\$w" \];then ty/if [ $(printf %s "$n"|grep -c "^.") -gt $(printf %s "$s"|grep -c "^[^0]") ];then ty/' 's/\[\.\.\.n\]\.some(l=>!s\.has(l))/n.size>s.size/'
 race ${N}mc dg9;mc1=$rw;race ${N}md belam;mc2=$rw;unmutate
 ok "w11m-$kd-count-key-mutant-RED the wake keyed on a count (the trunk's shape) misses both races: $mc1 and $mc2 wake(s) (want 1 and 1: the mail after the read never wakes)" '[ "$mc1" = 1 ]&&[ "$mc2" = 1 ]'
 mutate 's/cut -d" " -f2/cut -d" " -f1/' 's/\.filter(l=>l&&l\[0\]!="\["))/.filter(l=>l\&\&l[0]!="[").map(l=>l.split(" ")[0]))/'
