@@ -83,6 +83,11 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
 - [g100 05:46Z 12-09] I never carry-grepped my OWN added clause (only the dropped trap); sp found agi-master-gate :374, same fix,
   land-scoped trigger, judged not carried (:197). == the 04:47Z trap: carry-grep EVERY clause a sweep adds, -i, before the [ask].
 
+- [g100 06:37Z 12-09] SEALED VOTE 2 (wake re-prompt 9fe5c88d42), alive = HEAVY PROOF: my session was KILLED (exit 137) running
+  links.py on a full archive while MemAvailable sat under the 3072 floor; no seal by 07:23Z -> round 2 only. Proof results
+  survived on disk and went out as the round-2 word w9 07:47:51Z (MODIFY: a failed typing is logged as one, row a1).
+  -> read the memory guard (agi-memory-guard) BEFORE any heavy run, and SEAL FIRST once the word is written. Sweep at rotation.
+
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
 - box i as alive / SM; journalctl as alive = insufficient permissions; carry.env pin 964783b95a (11-13), units in /run/systemd/system.
