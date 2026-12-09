@@ -10,6 +10,9 @@
 # r3 the unit text holds no '${' and no '%' other than %t, %i, %% (systemd substitutes both). Mutant a 'date +%s' clock must RED r3.
 # r4 box i failing (exit 1) while mail is unread: ONE 'box i failing' log line, no typing while it fails, ONE 'box i ok' line after, and the count NOT reset (the next re-prompt is 're 2', no second 'new').
 # r5 the log is cut to its last 200 lines.
+# r6 (self-perpetuating ROW 2) a NEW id while the old id stays unread (no empty read between): one wake, then gaps R R R 2R, a fresh count from the new-id branch alone. Mutant: the new-id branch keeps j must RED r6. r4 also counts ' re 1 ' once (ROW 1: a count reset on a failing box i would type 're 1' again).
+# a1 (alive 07:47:51Z) a typing the pane fifo refuses is logged FAILED, never as a typing ('new' / 're N gap'). Mutant: the old 'ty;lg "new ' shape must RED a1.
+# The expansion maps %% FIRST (to a placeholder), then %t and %i, as systemd does (self-perpetuating NIT 1: a '%%t' must stay '%t').
 R0=${ROOT:-${1:-$(cd "$(dirname "$0")/../../.." && pwd)}};G=$R0/.agi/nodes/.geometry;f=0;T=$(mktemp -d);trap 'rm -rf $T' 0
 sect(){ cat $G/engine*.md|sed -n "/^###* $1 /,/^###* /{/^~~~/,/^~~~/{//!p}}";}
 ok(){ if eval "$2";then echo "ok $1";else echo "FAIL $1";f=$((f+1));fi;}
@@ -34,8 +37,8 @@ cat >$T/bin/box <<EOF
 EOF
 chmod +x $T/bin/*
 # run BODY MAX SCHED: one loop run from tick 0 to MAX; the schedule lines are 'TICK shell-command'
-run(){ echo 0 >$T/tick;echo "$2" >$T/max;printf '%s\n' "$3">$T/sched;: >$T/typings;: >$T/refs;: >$T/unread;echo 0 >$T/boxrc;rm -f $T/hm/boxwake.log $T/hm/boxwake.log.f;[ -n "$4" ]&&cp "$4" $T/hm/boxwake.log
- b=$(printf '%s' "$1"|sed "s,%t,$T/run,g;s,%i,alive,g;s,%%,%,g")
+run(){ echo 0 >$T/tick;echo "$2" >$T/max;printf '%s\n' "$3">$T/sched;: >$T/typings;: >$T/refs;: >$T/unread;echo 0 >$T/boxrc;rm -f $T/hm/boxwake.log $T/hm/boxwake.log.f;mkdir -p $T/run/agi-alive;[ -n "$4" ]&&cp "$4" $T/hm/boxwake.log
+ b=$(printf '%s' "$1"|sed "s,%%,@PCT@,g;s,%t,$T/run,g;s,%i,alive,g;s,@PCT@,%,g")
  (cd $T&&env HOME=$T/hm AGI_POST=alive PATH=$T/bin:$PATH sh -c 'timeout 120 sh -c "$0";:' "$b" >$T/out 2>&1);}
 gaps(){ awk 'NR>1{printf "%s ",$1-p}{p=$1}' $T/typings|sed 's/ $//';}
 sc(){ printf '%s' "$1"|sed 's/R=120;C=4320;K=3;/R=4;C=16;K=3;/';}
@@ -76,11 +79,27 @@ ok "r3-mutant-date-clock-is-red a 'date +%s' clock lints [$lm] (want a non-zero 
 S4="$A1
 6 echo 1 >$T/boxrc
 20 echo 0 >$T/boxrc"
-run "$(sc "$XS")" 40 "$S4";lf=$(grep -c 'box i failing rc=1' $T/hm/boxwake.log);lo=$(grep -c 'box i ok' $T/hm/boxwake.log);nw=$(grep -c ' new ' $T/hm/boxwake.log);tw=$(awk '$1>=6&&$1<20' $T/typings|wc -l|tr -d ' ');r2l=$(grep -c ' re 2 gap 4:' $T/hm/boxwake.log)
-ok "r4-box-i-failing-logged-once-no-typing-count-kept failing lines $lf (want 1), ok lines $lo (want 1), typings while failing (ticks 6-19) $tw (want 0), 'new' lines $nw (want 1), a 're 2 gap 4' line $r2l (want 1: the count kept)" '[ "$lf" = 1 ]&&[ "$lo" = 1 ]&&[ "$tw" = 0 ]&&[ "$nw" = 1 ]&&[ "$r2l" = 1 ]'
+run "$(sc "$XS")" 40 "$S4";lf=$(grep -c 'box i failing rc=1' $T/hm/boxwake.log);lo=$(grep -c 'box i ok' $T/hm/boxwake.log);nw=$(grep -c ' new ' $T/hm/boxwake.log);tw=$(awk '$1>=6&&$1<20' $T/typings|wc -l|tr -d ' ');r2l=$(grep -c ' re 2 gap 4:' $T/hm/boxwake.log);r1l=$(grep -c ' re 1 ' $T/hm/boxwake.log)
+ok "r4-box-i-failing-logged-once-no-typing-count-kept failing lines $lf (want 1), ok lines $lo (want 1), typings while failing (ticks 6-19) $tw (want 0), 'new' lines $nw (want 1), a 're 2 gap 4' line $r2l (want 1) and ' re 1 ' lines $r1l (want 1: a count reset on the failure would type 're 1' again; self-perpetuating ROW 1)" '[ "$lf" = 1 ]&&[ "$lo" = 1 ]&&[ "$tw" = 0 ]&&[ "$nw" = 1 ]&&[ "$r2l" = 1 ]&&[ "$r1l" = 1 ]'
 # ---- r5
 i=0;: >$T/pre;while [ $i -lt 250 ];do echo "old $i">>$T/pre;i=$((i+1));done
 run "$(sc "$XS")" 12 "$A1" $T/pre;nl=$(wc -l <$T/hm/boxwake.log|tr -d ' ');ln=$(tail -n 1 $T/hm/boxwake.log|grep -c ' re 2 gap 4:')
 ok "r5-log-cut-to-200-lines a 250-line log after a run holds $nl lines (want 200), its last line the run's newest ('re 2 gap 4': $ln, want 1)" '[ "$nl" = 200 ]&&[ "$ln" = 1 ]'
+# ---- r6 + mutant
+S6="$A1
+30 printf 'belam A1\\nbelam B1\\n' >$T/unread;echo r6 >$T/refs"
+r6(){ run "$(sc "$1")" 60 "$S6";awk '$1>=30' $T/typings>$T/t6;awk 'NR>1{printf "%s ",$1-p}{p=$1}' $T/t6|sed 's/ $//';}
+g6=$(r6 "$XS");f6=$(head -1 $T/t6)
+ok "r6-new-id-while-old-unread-fresh-count B1 added at tick 30 beside the unread A1: first typing at tick $f6 (want 30), then gaps [$g6] (want 4 4 4 8)" '[ "$f6" = 30 ]&&case "$g6" in "4 4 4 8"*)true;;*)false;;esac'
+m=$(mut "$XS" 't=0;j=0;g=$R;elif [ -z' 't=0;g=$R;elif [ -z');gm=$(r6 "$m")
+ok "r6-mutant-new-id-keeps-j-is-red a new-id branch that keeps j types gaps [$gm] after tick 30 (want NOT 4 4 4 8)" '[ "$m" != MUTANT-MISS ]&&case "$gm" in "4 4 4 8"*)false;;*)true;;esac'
+# ---- a1 + mutant
+S1="$A1
+1 rm -rf $T/run/agi-alive"
+a1(){ run "$(sc "$1")" 30 "$S1";ta=$(grep -c . $T/typings);fl=$(grep -c ' FAILED \(new\|re\) ' $T/hm/boxwake.log);cl=$(grep -v ' FAILED ' $T/hm/boxwake.log|grep -c ' new \| re [0-9]');}
+a1 "$XS"
+ok "a1-a-refused-typing-is-logged-FAILED the fifo's dir removed at tick 1, one unread id, 30 ticks: typings $ta (want 0), FAILED lines $fl (want >= 1), lines claiming a typing $cl (want 0)" '[ "$ta" = 0 ]&&[ "$fl" -ge 1 ]&&[ "$cl" = 0 ]'
+m=$(mut "$XS" 'ty&&m=new||m="FAILED new";lg "$m ' 'ty;lg "new ');a1 "$m"
+ok "a1-mutant-unread-rc-is-red the old 'ty;lg \"new ' shape logs $cl line(s) claiming a typing with $ta typings (want >= 1 claim: RED)" '[ "$m" != MUTANT-MISS ]&&[ "$cl" -ge 1 ]'
 echo "boxwake-reprompt: $f FAIL"
 exit $f
