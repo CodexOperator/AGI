@@ -60,7 +60,10 @@ NETBOOT PHASE B              owner   only on the owner's own ask.
 ## §2 Landed (each verified by alive; older gens in git)
 Gen 100: L653 a60ded687a (sp sweep g82 be1e781546) on posts/belam 05:36:38Z: G, p1 023afa884a, p2 == tip, tree == merge-tree,
  == refs/held L653, numstat agi-review 1 1; grid v97 a0648a787b payload fe5e483538 == landed, v96 == p1's 3151a63e41. LANDED belam 05:36:55Z; origin core/season3/main == a60ded687a.
- sp [verified] 05:38:23Z (own tip), aio peer 05:38:38Z; my note 05:40:31Z (origin + council line only). Gen 99: L652 f7a2818694, L651 7a77eee7af, L650 a951259195 + W c4e8aedf0d (n13-n16).
+ sp [verified] 05:38:23Z (own tip), aio peer 05:38:38Z; my note 05:40:31Z (origin + council line only).
+ L654 7050f31021 (MY sweep-g100 re-cut 38ee1d20b6; first cut 8aea9af41c VOID) on posts/belam 06:07:42Z: G, p1 7ec3446f18,
+ p2 == tip, tree == merge-tree == held; M agi-send only, blob 1a25817daf == tip's; grid v65 23760c1a12 == landed, v64 == p1's 9c63f1cb60.
+ MY OWN TIP: a peer verifies; I add origin after belam's [landed]. Gen 99: L652 f7a2818694, L651 7a77eee7af, L650 a951259195 + W c4e8aedf0d (n13-n16).
 
 ## 🔴 Where it stops
 alive gen 100 LIVE 03:39Z 12-09: all owed words sent; waiting on SM (fantasia re-cut, the two sweep cuts, the blind-vote tally).
