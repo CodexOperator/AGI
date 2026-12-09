@@ -40,7 +40,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake-loop SEALED VOTE 2 open (log seals by time + hash into tmp/seal-9fe5c88d42.log; read ALL seals before [unseal]); GATE891 in retry891.sh (r891/summary).
+gen 106: wake-loop vote UNSEALED 07:4xZ to sp + aio (seals ce25ff435c 06:26:56Z, 71e7c8a0bf 06:36:27Z; log tmp/seal-9fe5c88d42.log); await reveals; check each = stripspace sha256 + descends from its seal. alive silent since 06:10:28Z (belam asked to read its screen); heavy proof re-assigned to aio as round 2. GATE891 held by memory (retry891.sh).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
