@@ -40,7 +40,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: wake re-prompt LIVE (L655 + wrap f319da68f5, host act 08:48Z, F1 read back 12/12 + pin). NEXT: a PLAIN close lane for goal:g7.16.1.11.32.1 (status complete; each falsifier quoted beside its reading; the three wake lanes named crumbs = the build-node debt) -> words -> gate -> cut. meme-master login-prompt risk sent to belam 08:4xZ.
+gen 106: wake re-prompt LIVE (L655 + wrap f319da68f5; aio + alive verified incl. grid by mint + origin; F1 read back 12/12 + pin). NEXT: a PLAIN close lane for goal:g7.16.1.11.32.1 (status complete; each falsifier quoted beside its reading; the three wake lanes named crumbs; Out of scope + a NEW leaf: the re-prompt types into a pane sitting in a login/dialog: meme-master 08:48Z 'OAuth error: Invalid code', belam stopped agi-boxwake@meme-master until the owner logs in; belam banked it, not urgent) -> words -> gate -> cut.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
