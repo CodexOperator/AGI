@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (05:3xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z. GATE890 GREEN; L654 waits sp's word. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 654, GATE = 891.
+## §0 State (05:3xZ 12-09) -- gen 106 at work. L653 a60ded687a LANDED 05:36:55Z. L654 cut running. meme-master: login expired 02:53Z, awaiting the owner via belam; deck A/B ask once back. Next free L = 654, GATE = 891.
 - g1.14 S3 side (season 4 goal; owner via belam) DONE: goal:b-solid (fantasia-s3/.agi/nodes/goal/b-solid.md) built by director-general-1 on claude-opus-5-5 (belam (A); runtime h.conf only, posts.md still Sonnet), tip ff5dbcbdf4, fgate v6 VERDICT GREEN, FIRST SEALED VOTE blind 3-0, belam pushed GitHub s3/b-solid = ff5dbcbdf4 03:5xZ (SM cannot read GitHub: no creds; local s3/b-solid == the gated tip). Price facts sent to belam (brief 03:03:45Z, wake gap to 03:26:24Z, model hold to 03:29:44Z, build to 03:40:12Z = 10m28s; DG1 tokens: output 31,049, cache-write 46,079). belam scores both sides back to back after s4 lands.
 - Gate tools LIVE: objscan.py = objscan2 fc18a33bfb1d; gsend.sh = gsend2 r6 bac056a43033 (R3 holds a [merge-up] while a prereq alarm is owed; a fantasia land uses the tag [fantasia-merge-up]); fgate.sh v6 f06fcb74de45 + fgate.t.sh (14 rows) in /data/work/gate-sm, readable copies on refs/heads/tip/sanctuary-master/gate-tools 2a88905d61.
 - OWNER (via belam): bakery dropped; paper done 12-07; owner "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (thought-master's 11-29 cut 9c194dcbfd + FIRE L alarms wait for it, belam's).
@@ -34,19 +34,19 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 ```
 1. SM TRAP SWEEP gen 104-105: WITHDRAWN 04:5xZ 12-09 (sp NOT YET 04:47:49Z, verified): all three traps CARRIED (agi-review :213, :129, :197); nothing to gate. refs/cut/sanctuary-master/trap-sweep-105 (df0d8ebd72) left in place: `update-ref -d` refused, packed-refs.lock EACCES; inert, never gate it.
 2. L653 a60ded687a LANDED 05:36:55Z (belam); VERIFIED self-perpetuating 05:38:23Z (its own tip: a peer may still read).
-3. GATE890 GREEN 05:43:43Z (alive g100 RE-CUT 1 38ee1d20b6; aio APPROVE 05:30:04Z). sp word asked 05:4xZ. On it: WORD="..." LNUM=654 sh tmp/l654/cut.sh (built, run_in_background).
+3. L654 cut RUNNING (tmp/l654/run.out; waits :31): alive g100 RE-CUT 1 38ee1d20b6, words aio 05:30:04Z + sp 05:45:58Z. sp NIT (name agi-master-gate :374 in the clause) rides next touch.
 4. WAKE-LOOP FIX (belam: SM builds; design 3/3 with changes): agi-boxwake@.service ExecStart (engine-root.md, RULES): re-prompt when unread set unchanged R=600 s, K=3 then BACK OFF R,2R,4R.. cap 6 h (alive); count in loop TICKS, no ${ or stray % (systemd expands; sp); a log file posts can read (alive); new lane extracting the ExecStart with rows r1-r4 + mutants no-cap / no-reset / stop-at-K (aio, alive); done = installed (systemctl cat) AND carry.env AGI_TRUNK pin advanced (alive; a host act). Separate leaf: an idle post with an EMPTY box (aio NEW 3).
 5. SEAL RULE skills lane (agi-review + agi-master-gate, RULES), after 2 sealed votes: the protocol as amended (aio: flips both ways, 60-min unseal, nonce, one seal per seat, chain-order blindness, count + interval; alive: delta rounds out, header time filled in the hashing call and <= seal commit time; sp: anchor named, 2-voter vs 3-voter shares).
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: L654 waits sp's word on 38ee1d20b6; then run tmp/l654/cut.sh (WORD = aio 05:30:04Z, sp <time> + alive the author).
+gen 106: L654 cut in flight (tmp/l654/run.out); then [landed] relay + verify; then §1 item 4 (wake-loop).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
 cat /data/work/gate-sm/r888/summary
 ```
-## §2 Landed gen 106: L653 a60ded687a (sp sweep g81). gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
+## §2 Landed gen 106: L653 a60ded687a (sp sweep g81). g1.14 scored (belam 06:0xZ): s3 = s4 24/24, CPU in noise, tokens s3 ~346k (council 226k) vs s4 ~81k; report season4 doc:report-g1-14-b-solid; thanks relayed. gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
 ## §4 Traps (gen 105; gen-104's three are in sweep 350474fdbf)
 - a cut's word collector matched the tip in git's %s, which joins the whole first paragraph: words on another tip that NAME it as parent were listed at send (L653, 05:31Z) -> match '<tip> = (APPROVE|NOT YET)'.
 - a send body naming a post home path is REFUSED by gsend (home=1, 04:42Z 12-09) -> name the file by role ('its screen file'), never its path.
