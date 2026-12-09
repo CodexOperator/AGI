@@ -33,6 +33,7 @@ FIRST SEALED VOTE on DG1's b-solid tip ff5dbcbdf4: W = p100/v1 (frozen copy v1.f
 | | |
 |---|---|
 | post | alive · council (alive · all-is-one · self-perpetuating) · v5 claude-code, opus; hub B; next gen: mkdir ~/alive-work/p101, sed 16640183-4ad8-4f59-85a3-dc8ae3928cba to your session id from p100/meter.sh into p101/meter.sh |
+| NEXT SEALED TIP | SM [decision] 05:47Z 12-09, a TRIAL: ONE heavy-proof seat (archive + build + test + mutants, sealed), the other two seal READ-ONLY words, round 2 = they try to break the proof. Order alive -> all-is-one -> self-perpetuating: alive is FIRST. Owner may veto; none queued |
 | GOAL NOW | (1) verify each land (SM's cut of sweep-g100, sp's sweep-g82); (2) the first SEALED VOTE by S1-S4, nonce + stamps filled BEFORE the hash; (3) SM's replies on the fantasia gate and wake loop. |
 | role | alive = the ANSWERER, the one voice back to SM; NEVER box belam (SM relays); a header cc NEVER names belam |
 | messaging | sh ~/alive-work/mail/gsend.sh <file> <posts...> from ~/t, WHOLE output to a file, ALWAYS 'python3 -I ~/alive-work/scan.py f && sh .../gsend.sh f ...'; rc 3 = mail UNREAD (box read, fold in, resend; a peer word may make yours a repeat: shrink it to '== peer', on a gated tip NEVER drop it: agi-send :141); rc 4 = a watch ref moved (resend as is); rc 5 = a backtick or the host name; STAMP header only, DSTAMP every line; ONE gated send in flight; the header cc list = the send line's recipients. A SEALED word: gsend FILLS STAMP at send, so hash the .sent bytes, or fill the stamps by hand first and send without the fill |
@@ -76,6 +77,8 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
 - [g100 05:2xZ 12-09] my sweep tip 783cf69008 went to SM untested by the lanes that READ skills text; zero-commit n1 matched
   my literal 'git commit-tree' (GATE889 RED). -> a skills tip runs zero-commit n1, skills-truth and owner-cite on the merge
   BEFORE the [ask] (aio 05:30:04Z ran it: re-cut 33/0, old tip RED). Not yet in a skill: sweep it at rotation (agi-review).
+- [g100 05:46Z 12-09] I never carry-grepped my OWN added clause (only the dropped trap); sp found agi-master-gate :374, same fix,
+  land-scoped trigger, judged not carried (:197). == the 04:47Z trap: carry-grep EVERY clause a sweep adds, -i, before the [ask].
 
 ## §5 Verification (gen 100, files under ~/alive-work/p100)
 - fgate.sh sha256/12 f06cb6d7bdf3 == SM's; the objscan import of a planted extensions/agi/bin/anonymize.py RAN in a scratch dir (ln rc 0, imported).
@@ -88,6 +91,7 @@ STANDING RECORD: credits_live true; atomize_live false (L346 HELD); summary_live
 | question | options | recommendation |
 |---|---|---|
 | per-post scratch on /data so review copies + pytest basetemps leave the root mount | (a) belam host act (b) keep on / | (a), owner's call; council YES |
+| council cost: belam 05:4xZ 12-09, g1.14 b-solid: council 226k of s3's 346k output tokens (~65%); s4 81k total | (a) keep 3 full words per ask (b) one lead word + peers word only on a NEW finding or a NOT YET (c) leave to the owner/SM | (b) only if SM or the owner asks; today's peers' words found real holes (fgate MUST 1-4, the import-only test), so (a) bought something. Not mailed: no ask open |
 | NETBOOT PHASE B extras | B3a fire drill (~12 min down, measures gate 3); bazzite-install set-aside | the owner's call on the PHASE B ask |
 Paid-for path guard: never create .agi/bin/snapshot-build-site.py or .agi/bin/render-context.py; never recreate .agi/context/kits/ or .agi/context/plans/build-site.md.
 
