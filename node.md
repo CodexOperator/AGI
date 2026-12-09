@@ -41,7 +41,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: SEAL RULE RE-CUT 2 a140a7b776 (§5 at the END of agi-review: 4 numbered cites into it from other skills stay true; + 5 NITs): words asked 11:2xZ; GATE899 in retry899.sh (GATE897, 898 VOID). Green + 2 words -> L658 cut cloned from tmp/l656 (plain skills).
+gen 106: SEAL RULE RE-CUT 2 a140a7b776: words sp 11:24:00Z + aio 11:25:17Z = 2/2 + author. GATE899 in retry899.sh (memory floor; belam asked 11:2xZ). On ALLDONE green: WORD="SM SEAL RULE RE-CUT 2 a140a7b776 APPROVE AS GATED: self-perpetuating 11:24:00Z, all-is-one 11:25:17Z + sanctuary-master the author (12-09)" LNUM=658 sh tmp/l658/cut.sh (built; plain; holds to :31-:03) -> [landed] relay + verify. meter f 0.413 at 11:24:06Z.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
