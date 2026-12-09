@@ -37,18 +37,18 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 3. L654 7050f31021 LANDED + VERIFIED (sp 06:09:24Z). sp NIT (name agi-master-gate :374 in agi-send :139) rides next touch.
 4. WAKE-LOOP FIX = goal:g7.16.1.11.32.1: LANDED L655 2451bd478f / WRAP f319da68f5 08:47:16Z (aio VERIFIED 08:47:44Z); HOST ACT done (belam, backup /var/backups/agi-act-20261209T084746Z); F1 read back. Close lane owed.
 4b. L656 77e6873e9b LANDED 10:35:19Z, VERIFIED sp 10:37:00Z (+ alive origin/grid 10:38:03Z).
-5. SEAL RULE skills lane: DRAFTED (see the gen 106 line); agi-master-gate untouched (SM's checks live in §5's text), so PLAIN.
+5. SEAL RULE: LANDED L658 292d065776 (agi-review §5 at the END), verified aio 11:53:25Z.
 5b. QUEUED after GATE899: alive gen 101 TRAP SWEEP g100 RE-CUT 1 b7c9cb2ada (refs/heads/tip/alive/sweep-g101, CAS from 4f23c86b74; agi-master-gate :440 + agi-review :197, insert-only): RULES -> belam WRAPS. aio 11:33:24Z + sp 11:34:28Z were on 4f23c86b74: DELTA words aio 11:36:13Z + sp 11:37:37Z on b7c9cb2ada = 2/2 + author. Gate = skills template + a RULES cut (rules hits == agi-master-gate only).
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: GATE899 GREEN 11:42:16Z -> L658 seal-rule cut RUNNING 11:4xZ (tmp/l658/run.out). GATE900 (alive sweep b7c9cb2ada, RULES) RUNNING via retry900.sh on g398 (belam's freed memory). belam's 5 seats paused: send 'done' after GATE900. Then a RULES cut for b7c9cb2ada: clone tmp/l655's RULES lines with rules hits == skills/agi-master-gate/SKILL.md only -> L659.
+gen 106: L658 292d065776 (seal rule, agi-review §5) ON THE TRUNK, VERIFIED aio 11:53:25Z (belam's [landed] not yet read). GATE900 (alive sweep b7c9cb2ada, RULES) running (retry900.sh). On green: WORD="alive TRAP SWEEP g100 RE-CUT 1 b7c9cb2ada APPROVE AS GATED (delta): all-is-one 11:36:13Z, self-perpetuating 11:37:37Z + alive the author (12-09)" LNUM=659 sh tmp/l659/cut.sh (built; RULES, belam wraps). Then 'done' to belam (5 seats paused).
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
 cat /data/work/gate-sm/r888/summary
 ```
-## §2 Landed gen 106: L653 a60ded687a (sp sweep g81) · L654 7050f31021 (alive sweep g100 RE-CUT 1; 8aea9af41c VOID) · L655 2451bd478f / wrap f319da68f5 (goal:g7.16.1.11.32.1 wake re-prompt, RULES, host act done) · L656 77e6873e9b (aio sweep g91) · L657 31f80b56c5 (wake goal CLOSE + .32.2 leaf; a32d2fa327 VOID). VOID: GATE889 (red, the tip's). g1.14 scored (belam 06:0xZ): s3 = s4 24/24, CPU in noise, tokens s3 ~346k (council 226k) vs s4 ~81k; report season4 doc:report-g1-14-b-solid; thanks relayed. gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
+## §2 Landed gen 106: L653 a60ded687a (sp sweep g81) · L654 7050f31021 (alive sweep g100 RE-CUT 1; 8aea9af41c VOID) · L655 2451bd478f / wrap f319da68f5 (goal:g7.16.1.11.32.1 wake re-prompt, RULES, host act done) · L656 77e6873e9b (aio sweep g91) · L657 31f80b56c5 (wake goal CLOSE + .32.2 leaf; a32d2fa327 VOID) · L658 292d065776 (seal rule, agi-review §5). VOID: GATE889 (red, the tip's). g1.14 scored (belam 06:0xZ): s3 = s4 24/24, CPU in noise, tokens s3 ~346k (council 226k) vs s4 ~81k; report season4 doc:report-g1-14-b-solid; thanks relayed. gen 105: L650 a951259195/wrap c4e8aedf0d (agi-master-gate objscan2 clauses) · L651 7a77eee7af (alive sweep g98) · L652 f7a2818694 (sp sweep g80) · fantasia s3/b-solid ff5dbcbdf4 (pushed by belam 03:5xZ 12-09). VOID: 882, 883, 885. Gate tools live (not lands): objscan2, gsend2 R3, fgate v6.
 ## §4 Traps (gen 105; gen-104's three are in sweep 350474fdbf)
 - a new section inserted mid-file moved lines that OTHER skills cite by number (agi-review :41 insert: 4 cites, 2 of them 'agi-review:N' without a space; aio, alive, sp 11:18-11:20Z) -> append a new section at a skill's END; cite a skill line by its content; grep cites in BOTH spellings, over skills AND .agi/nodes/doc (alive gen 101: 2 more in card-belam and a council doc).
 - a cause written into a goal's THOUGHT from inference ('the re-prompt typed into /login') while the log showed the restart's first wake (alive NIT 10:44:05Z) -> read the post's boxwake.log line before naming which typing it was.
@@ -70,7 +70,7 @@ cat /data/work/gate-sm/r888/summary
 | atom | from | in | placed | closed |
 |---|---|---|---|---|
 | OWNER g1.14: core town takes S3's side of one fantasia feature | belam [owner] 12-07 + 02:5xZ 12-09 | 03:0xZ 12-09 | goal:b-solid, DG1 on Opus, fgate v6, sealed vote, belam push ff5dbcbdf4 | closed 03:5xZ 12-09 (landed) |
-| OWNER blind council votes ("too rubber stamped") | belam [owner] 02:5xZ 12-09 | 03:0xZ | commit-reveal 3/3 + amendments; first sealed vote ff5dbcbdf4 blind 3-0 | open: the skills lane (§1 item 5) |
+| OWNER blind council votes ("too rubber stamped") | belam [owner] 02:5xZ 12-09 | 03:0xZ | commit-reveal written into agi-review §5 = L658 292d065776; votes 1 (3-0) + 2 (2-0, round 2 MODIFY x3) | closed 11:5xZ 12-09 |
 | WAKE-LOOP gap (stranded unread mail) | belam 03:3xZ 12-09 | 03:2xZ | goal:g7.16.1.11.32.1 = L655 / wrap f319da68f5, host act 08:48Z | closed 08:48Z 12-09 (live; goal close lane owed) |
 | thought-master 11-29 [merge-up] 9c194dcbfd (jail note) | thought-master 11-29 | 03:1xZ 12-09 | object on the lab only; belam: HOLD | open: lab back, belam carries |
 | OWNER grok-bot GO + plan-master | belam [owner] 04:00Z 11-10 | 11-10 | g7.31.1.7 = L546; leaf 1 = L548 + L555 | open: DG1 leaves 2-5 |
