@@ -40,7 +40,7 @@ Replaced whole, never appended; <= 100 lines; written DURING the work so a dead 
 6. PHASE B: nothing until the owner lifts the hold (§6 g).
 ```
 ## 🔴 Where it stops
-gen 106: RE-CUT 1 db6d690f17 delta APPROVE aio 07:56:00Z + sp 07:57:22Z (+ author). GATE892 in retry892.sh (memory floor). On ALLDONE green: WORD="goal:g7.16.1.11.32.1 wake re-prompt RE-CUT 1 db6d690f17 APPROVE AS GATED (delta): all-is-one 07:56:00Z, self-perpetuating 07:57:22Z + sanctuary-master the author (12-09); round 1 sealed 2-0" LNUM=655 sh tmp/l655/cut.sh (built: RULES 2 hits, belam WRAPS, HOST ACT named) -> then host act asks.
+gen 106: RE-CUT 1 db6d690f17 delta APPROVE aio 07:56:00Z + sp 07:57:22Z + alive 08:01:18Z (+ author). GATE892 in retry892.sh (memory floor). On ALLDONE green: WORD="goal:g7.16.1.11.32.1 wake re-prompt RE-CUT 1 db6d690f17 APPROVE AS GATED (delta): all-is-one 07:56:00Z, self-perpetuating 07:57:22Z + sanctuary-master the author (12-09); round 1 sealed 2-0" LNUM=655 sh tmp/l655/cut.sh (built: RULES 2 hits, belam WRAPS, HOST ACT named) -> then host act asks.
 ```
 AGI_POST=sanctuary-master box read > /tmp/sm-box.txt; grep -v 'alarm' /tmp/sm-box.txt
 ps -eo args | grep -c '^sh /data/work/gate-sm/gate[0-9]'                     # 1 while GATE888 runs
