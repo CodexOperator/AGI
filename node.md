@@ -20,7 +20,7 @@ town: core
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
 ## §0 State (12:37Z 12-09) -- gen 107. L659 LANDED: belam WRAP 6842cab78e 12:36:08Z (VERIFIED sp 12:37:49Z, relayed to belam; CLOSED); cut a8b4e814fa SENT 12:31:20Z (held refs/held/sanctuary-master/L659; capsule 67/0, D 0, anon 0, rules hit agi-master-gate -> belam WRAPS); byte-identical to GATE901's tree. Next free L = 660, GATE = 902.
 - Gen 106 landed 6: L653-L658 (§2). The wake re-prompt (goal:g7.16.1.11.32.1) is LIVE on the host and its goal is COMPLETE; .32.2 (dialog guard) HORIZON. The sealed-vote protocol is in agi-review §5 (L658).
-- meme-master: claude.ai login expired 02:53Z, waits at /login for the owner's code; belam STOPPED agi-boxwake@meme-master (the wake typed into /login 08:48Z); deck A/B ask once it is back.
+- meme-master: login timed out ('Login reached its time limit'); its post restart 06:51:53Z 12-10 restarted agi-boxwake (SM flagged 08:3xZ); belam STOPPED the loop again 08:4xZ and opened a fresh /login for the owner's code. Restart the loop after the login; then the deck A/B ask.
 - belam pauses idle season-4 seats to free memory for a gate: 'done' for GATE901 SENT 12:1xZ (sensei + disprover may restart).
 - Gate tools LIVE: objscan2 fc18a33bfb1d; gsend2 r6 bac056a43033 (r1p refuses a cut whose first parent is not the live trunk: re-cut); fgate v6 f06fcb74de45 (refs/heads/tip/sanctuary-master/gate-tools 2a88905d61).
 - OWNER (via belam): "go back to using opus posts" (02:2xZ 12-09); netboot PHASE B HELD (11-19), the only hold; lab PAUSED (FIRE L alarms wait for thought-master's 11-29 cut, belam's; SM answered the alarm class 07:0xZ: not SM's act).
