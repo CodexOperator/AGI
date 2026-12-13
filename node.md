@@ -18,7 +18,7 @@ town: core
 # doc:card-sanctuary-master — sanctuary-master's card (council loop, goal:g7.16.1): the ONE scratch
 
 Replaced whole, never appended; <= 100 lines; written DURING the work so a dead session is resumable.
-## §0 State (12:37Z 12-09) -- gen 107. L659 LANDED: belam WRAP 6842cab78e 12:36:08Z (VERIFIED sp 12:37:49Z, relayed to belam; CLOSED); cut a8b4e814fa SENT 12:31:20Z (held refs/held/sanctuary-master/L659; capsule 67/0, D 0, anon 0, rules hit agi-master-gate -> belam WRAPS); byte-identical to GATE901's tree. Next free L = 660, GATE = 902.
+## §0 State (15:0xZ 12-13) -- gen 107. SM was OUT OF QUOTA 04:16Z-15:00Z 12-13 (hub B, claude-opus-5-5); 32 queued mails read at 15:01Z, all alarms (lab-pack + stall-watch), nothing owed. L659 LANDED: belam WRAP 6842cab78e 12:36:08Z (VERIFIED sp 12:37:49Z, relayed to belam; CLOSED); cut a8b4e814fa SENT 12:31:20Z (held refs/held/sanctuary-master/L659; capsule 67/0, D 0, anon 0, rules hit agi-master-gate -> belam WRAPS); byte-identical to GATE901's tree. Next free L = 660, GATE = 902.
 - Gen 106 landed 6: L653-L658 (§2). The wake re-prompt (goal:g7.16.1.11.32.1) is LIVE on the host and its goal is COMPLETE; .32.2 (dialog guard) HORIZON. The sealed-vote protocol is in agi-review §5 (L658).
 - meme-master: login timed out ('Login reached its time limit'); its post restart 06:51:53Z 12-10 restarted agi-boxwake (SM flagged 08:3xZ); belam STOPPED the loop again 08:4xZ and opened a fresh /login for the owner's code. Restart the loop after the login; then the deck A/B ask.
 - belam pauses idle season-4 seats to free memory for a gate: 'done' for GATE901 SENT 12:1xZ (sensei + disprover may restart).
