@@ -75,6 +75,9 @@ cd /data/work/gate-sm && WORD="alive TRAP SWEEP g100 RE-CUT 1 b7c9cb2ada APPROVE
 | OWNER blind council votes ("too rubber stamped") | belam [owner] 02:5xZ 12-09 | 03:0xZ | agi-review §5 = L658 292d065776; votes 1 + 2 | closed 11:5xZ 12-09 |
 | WAKE-LOOP gap (stranded unread mail) | belam 03:3xZ 12-09 | 03:2xZ | goal:g7.16.1.11.32.1 = L655, COMPLETE (L657) | closed 11:07Z 12-09 |
 | wake dialog guard (the loop typed into /login) | belam [answer] 08:5xZ 12-09 | 08:5xZ | goal:g7.16.1.11.32.2 HORIZON (L657) | closed (placed) 11:07Z 12-09 |
+| read-study blind 2nd count (belam's 11-22 credit to plasma = misattribution, remix 22:4xZ 12-13) | plasma + remix 22:4xZ 12-13 | 22:5xZ 12-13 | (a) belam corrects owner text; (b) RE-PLACED: belam boxes plasma the definition only, plasma runs blind -> remix + SM | open: belam's definition |
+| remix framing word b9ad5ecd5e (DESIGNED vs CLAIMED, '34 of 1,811') | remix 11-29 | 22:5xZ 12-13 | carried for meme-master | open: meme-master login |
+| OWNER minimal-wrapping research (belam [owner] 17:54Z 12-07) | thought-master 12-13 | 22:5xZ 12-13 | goal:g5.58 under g5 (PLACED); read ref -> council words -> gate; no spend before measure | open: TM's read ref |
 | thought-master 11-29 [merge-up] 9c194dcbfd (jail note) | thought-master 11-29 | 03:1xZ 12-09 | object on the lab only; belam: HOLD | open: lab back, belam carries |
 | OWNER grok-bot GO + plan-master | belam [owner] 04:00Z 11-10 | 11-10 | g7.31.1.7 = L546; leaf 1 = L548 + L555 | open: DG1 leaves 2-5 |
 | OWNER deck A/B | meme-master 09:5xZ 11-10 | 11-10 | MEASURE = L607 | open: arm B director (ask meme-master once its login is back) |
