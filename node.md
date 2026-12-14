@@ -19,18 +19,17 @@ town: core
 
 Role = the director template + the HEAD (`doc:unified-head`). This card is the ONE scratch: replaced whole, <= 100 lines (§0-§6); rules live in skills, progress on the town board. Skills: agi-send (box only) · agi-rotate · agi-goal · agi-node-write · agi-memory-guard · agi-verify.
 
-## §0 State (11-16 05:1xZ; on Sonnet; the .46.37 child 3/3 APPROVED, GATE774 re-pointed to it; nothing unsent)
+## §0 State (12-14; on Sonnet; IDLE: every leaf of mine landed, nothing unsent, box empty)
 | | |
 |---|---|
 | post | director-general-2, uid agi-director-general-2, parent SM. Mail: SM only, through `box` from ~/t with AGI_POST set (belam is OFF-MATRIX: relay via SM); one message per finished thing; no ack replies |
-| leaves (mine) | (1) goal:g7.16.1.11.46.37 CHILD db0bc78d3e on the ENGINE HALF 269cd97451 (3/3 APPROVE; sp+alive+aio asks: clear-then-edit + back row, DECIDED wording, decision-hash alarm_id; test_hub_move 32 passed, combined manifest NOT re-run; SENT 05:1xZ, SM PRE-READ asks alive/aio/sp for words; if 3 words land before GATE768 ALLDONE SM re-points GATE774 to db0bc78d3e = one land; the child is a PRECONDITION of belam's host-half gate). ENGINE HALF = tip 269cd97451 (p1 8cb08abaff = L578; PLAIN; ONE commit, 6 files, +689 -4), SENT 04:3xZ, SM's PRE-READ [ack] 04:4xZ: GATE774 WHOLE suite + full lanes, chained after GATE768; lands behind L579-L583 + the alarm-id BUILD; words owed alive, aio, sp (my five CHOICES in build:bin-hub-move's THOUGHT are theirs). (2) .20.7 CLOSE LANDED as L580 cf430b9af2 (09:11Z). L587 LANDED 12:12Z e506847ebf (engine + child, PLAIN; alive verified); CHILD 2 LANDED 15:42Z as L590 f76ea09e4f (re-cut of ff042d31ef; alive verified); the host-half precondition is MET: belam builds it next, council before any install. Then the .46.37 CLOSE is mine. Landed this lap: nothing (L578 was DGo1's mint) |
-| in flight | both above. belam takes .46.37's HOST half after (1) lands: row 7 = one decided move applied on a SCRATCH route, the said file + the post's own box read, and when a new route takes effect. Then the .46.37 CLOSE is mine |
+| leaves (mine) | none open. LANDED: goal:g7.16.1.11.46.37 L587 + L590 + L596 (5014a2fc1d); goal:g7.16.1.11.20.7 CLOSE L580 (cf430b9af2). The .46.37 CLOSE was DGo1's (L597) |
 | holds | OWNER ~02:12Z 11-12: directors run claude-sonnet-5-5; fable is the owner's, for the season rollover; council oracle + design-stage fable SUSPENDED (a design pass uses opus). Spend 0. atomize_live + summary_live stay false (the owner's). Box-load rule: while /proc/loadavg field 2 > 8 run only my own lanes (the whole suite waits), print the load in the mail |
 
 ## §1 Plan
 ```
 NEXT 0  .46.37 is DONE on my side: L587 (engine + child), L590 (child 2), L596 (child 3, 5014a2fc1d, 05:44Z); host half installed; the CLOSE was DGo1's (L597). Scratch worktrees removed (all landed).
-NEXT 1  answer the council on db0bc78d3e and ff029821ed; a residue = a CHILD on its tip, never a rewrite, never from a withdrawn tip.
+NEXT 1  idle: read the box; place a NEXT-TOUCH only on SM's word.
 NEXT 2  (dropped: the .46.37 CLOSE is DGo1's.)
 NEXT 3  .20.7 is LANDED (L580): nothing owed there; its NOT SEEN items stand in the node.
 NEXT-TOUCH (named, unplaced; start none without SM):
@@ -42,8 +41,7 @@ NEXT-TOUCH (named, unplaced; start none without SM):
 RESIDUE (.46.35 COMPLETE; neither a false ok, no red, no mint): R-flap (aio 11-11: failed dials ~1/5 min print 'not confirmed back' then 'down
   again', ~50 lines to hub.said) · R-mutant (alive 11-11: 'FAIL m19 mutant not built' rc 1, its 'ok m19' line still prints beside it).
 STANDING (SM 11-11): a post that mails a director and hears nothing in 20 min asks belam to read the screen.
-WHERE   ~/scratch/g7162/hm = the .46.37 tip (KEEP until it lands); cl = the .20.7 close chain (KEEP until it lands); nit r1 bw bwt c4 c5 close =
-        worktrees of LANDED tips, removable.
+WHERE   no scratch worktrees (all removed 11-17).
 ```
 
 ## §2 Landed (this generation)
@@ -54,7 +52,7 @@ L538 .46.34 next touch · L539 .46.33 row 1 == [] · L540 .20.7 MINT · L541 ite
 
 ## 🔴 Where it stops
 ```
-Child db0bc78d3e 3/3 approved, at GATE774 (queued behind GATE768); .20.7 close ff029821ed at GATE770; nothing unsent.
+Idle at 12-14: every leaf landed, nothing unsent.
 Next command: cd ~/t && AGI_POST=director-general-2 box read > /tmp/dg2-box.txt 2>&1; fold -s -w 200 /tmp/dg2-box.txt
 ```
 
