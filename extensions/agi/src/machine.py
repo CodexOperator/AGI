@@ -22,7 +22,7 @@ raise the score against a baseline: a claim that vanished counts as pending unti
 Stdlib only and self-contained up to load(): CodexOperator/AGI carries this file unchanged (season4/matrix-meld,
 extensions/agi/src/machine.py). Keep the two identical."""
 from __future__ import annotations
-import json, os, re
+import itertools, json, os, re
 
 SOLID, KIND = 0.6, {"device": 1.0, "simulator": 0.8, "test": 0.8, "run": 0.8}
 CODE_EXT = (".swift", ".kt", ".java", ".m", ".h", ".ts", ".tsx", ".js", ".jsx", ".mjs", ".py", ".go", ".rs", ".rb", ".c", ".cc", ".cpp", ".cs", ".sql", ".sh")
@@ -224,6 +224,30 @@ def contradicts(cons, dims, derived) -> bool:
     return False
 
 
+LIMIT = 200_000                                    # combinations looked at per question
+
+
+def ways(chart, reads, where=None):
+    """Every way the modes `reads` can be within the constraints (and where). -> (list of {mode: value}, complete?)"""
+    cons = [*chart.cons, where] if where is not None else chart.cons
+    keys, out, n = [k for k in chart.dims if k in reads], [], 0
+    for vs in itertools.product(*(chart.dims[k] for k in keys)):
+        n += 1
+        if n > LIMIT:
+            return out, False
+        env = dict(zip(keys, vs))
+        full = {**chart.derived, **env}
+        if any(ev(c, full) is False for c in cons):
+            continue
+        dims = {**chart.dims, **{k: [v] for k, v in env.items()}}   # can the other modes be filled in?
+        try:
+            if counterexample(("lit", False), cons, dims, chart.derived, keys) is not None:
+                out.append(env)
+        except TooBig:
+            return out, False
+    return out, True
+
+
 # ---------- citations: does the code a chart names still exist? ----------
 REF = re.compile(r"[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*")
 
@@ -417,6 +441,35 @@ def seen_modes(chart, runs):
     return shown, list(bad.values())
 
 
+def observed(chart, runs, reads):
+    """How much of what a rule reads the runs' {"modes"} lines looked at. A line often logs only some of the modes: it is
+    sure when one allowed combination fits it, else every one that fits is a maybe. None when no line touches the rule."""
+    lines = [o["modes"] for run in runs for o in run.get("modes") or [] if o.get("chart") in (None, chart.name)]
+    lines = [m for m in lines if set(m) & reads]
+    if not lines:
+        return None
+    every, whole = ways(chart, reads)
+    if not every:
+        return None
+    full, sure, maybe = [{**chart.derived, **e} for e in every], set(), set()
+    for m in {json.dumps({k: v for k, v in m.items() if k in reads}, sort_keys=True) for m in lines}:
+        got = json.loads(m)
+        fit = [i for i, f in enumerate(full) if all(ev(("name", k), f) == v for k, v in got.items())]
+        (sure if len(fit) == 1 else maybe).update(fit)
+    maybe -= sure
+    never = [e for i, e in enumerate(every) if i not in sure and i not in maybe]
+    keys = list(every[0])
+    angles = {}
+    for k in keys:
+        met = {json.dumps(every[i][k]) for i in sure | maybe}
+        miss = [v for v in chart.dims[k] if json.dumps(v) not in met and any(e[k] == v for e in every)]
+        if miss:
+            angles[k] = miss
+    return {"allowed": len(every), "sure": len(sure), "maybe": len(maybe), "never": len(never), "complete": whole,
+            "never_values": angles, "never_example": never[0] if never else None,
+            "not_logged": [k for k in keys if not any(k in m for m in lines)]}
+
+
 def check(chart: Chart, code=None, runs=()) -> dict:
     """-> {"chart", "claims", "states", "reached", "problems", "stale"}"""
     n, out, conf, stale, problems = chart.name, [], {}, [], list(chart.problems)
@@ -542,7 +595,11 @@ def check(chart: Chart, code=None, runs=()) -> dict:
             legs = [("the rule", ground(code, x["source"], own=own))]
         stale += [(i, g) for _, l in legs for g in l[2]]
         w, (c, why, _) = min(legs, key=lambda l: l[1][0])
-        out.append(claim(i, "invariant", lean(c), c, f"holds in every allowed combination; {w}: {why}"))
+        cl = claim(i, "invariant", lean(c), c, f"holds in every allowed combination; {w}: {why}")
+        look = observed(chart, runs, deps(e, chart.derived))
+        if look:
+            cl["observed"] = look                                   # shows the gap; it does not raise the confidence
+        out.append(cl)
     out += bad_runs + bad_modes
     reached, total = 0, 0
     for m in chart.ms:
@@ -671,6 +728,10 @@ def todo(r, top=8) -> list:
     return out[:top]
 
 
+def word(v):
+    return v if isinstance(v, str) else json.dumps(v)
+
+
 def fmt(r, top=8) -> str:
     def line(s):
         return f"{s['score']:5.1f}  coverage {s['coverage']:.2f}  evidence {s['evidence']:.2f}  reach " + ("  - " if s["reach"] is None else f"{s['reach']:.2f}")
@@ -693,6 +754,19 @@ def fmt(r, top=8) -> str:
                    + (f"  {len(c['stale'])} stale" if c["stale"] else "") + (f"  {len(c['problems'])} problem(s)" if c["problems"] else ""))
     probs = [p for c in r["charts"] for p in c["problems"]] + r["seams"] + [f"a run names machine {m}, which is in no chart here" for m in r["unheard"]]
     out += [f"  problem: {p}" for p in probs[:top]] + ([f"  ... {len(probs) - top} more problem(s) in --json"] if len(probs) > top else [])
+    looked = sorted((x for x in r["claims"] if x.get("observed")), key=lambda x: x["observed"]["sure"] / x["observed"]["allowed"])
+    if looked:
+        out.append("SEEN IN RUNS (allowed ways the modes a rule reads can be; it held in all that were seen)")
+    for x in looked[:top]:
+        o = x["observed"]
+        out.append(f"  {x['id']}: {o['sure']} of {o['allowed']} for sure" + (f", {o['maybe']} maybe" if o["maybe"] else "") + f", {o['never']} never"
+                   + ("" if o["complete"] else " (INCOMPLETE: too many ways to list)"))
+        if o["never_values"]:
+            out.append("      never seen: " + "; ".join(f"{k}={' or '.join(word(v) for v in vs)}" for k, vs in o["never_values"].items()))
+        elif o["never_example"]:
+            out.append("      never seen, e.g.: " + ", ".join(f"{k}={word(v)}" for k, v in o["never_example"].items()))
+        if o["not_logged"]:
+            out.append(f"      no run logs {', '.join(o['not_logged'])}")
     t = todo(r, top)
     if t:
         out += ["NEXT"] + ["  " + x for x in t]
