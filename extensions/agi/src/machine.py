@@ -908,6 +908,8 @@ def fmt(r, top=8) -> str:
     good = {k: sum(x["why"].startswith(("holds", "replays")) for x in v) for k, v in held.items()}
     out.append(f"  the design itself: {good['invariant']} of {len(held['invariant'])} rules hold in every allowed combination, "
                f"{good['trace']} of {len(held['trace'])} traces replay (that says nothing about the code yet)")
+    out += [f"    not counted: {x['id']}: {x['why']}" for x in held["invariant"] + held["trace"]
+            if not x["why"].startswith(("holds", "replays")) and x["verdict"] != "disproved"][:top]      # the disproved ones are under NEXT
     if r.get("was"):
         out.append(f"  baseline was {r['was']['score']}; {r['dropped']} claim(s) vanished without a reason and count as pending")
     if "implicit" in r:
