@@ -45,9 +45,22 @@ A rule over modes is checked against every allowed combination, so it needs no e
 transition it takes. Still needed: a run at all (a chart never proves code), timing, rendering, and anything no chart
 names. Existing tests are kept; the standing ruling is to move when they run, not to delete them (doc:brainstorm-unify §31).
 
+A run log may also carry the combination of modes the code was in (`{"modes": {...}}`): one the chart forbids, a rule it
+breaks or a derived value the code had otherwise is a claim disproved.
+
+## Perpetual posts, flexible work
+A post's row (`grow`, `roots`, `parent`) is its home and stays as it is. `bin/assign.py` lends the post to a task on top: a
+signed, dated record in `.agi/comms/assignments/`, as wide as the issuer's own row allows and never wider, judged again at
+every read. With no task named the row decides, as before; with a task named only the live loan decides. Choice made here,
+for the owner to overrule: the bound is the issuer's ceiling, not the post's home, because a loan that can only narrow
+would leave a post stuck under one goal.
+
+`assign.py who ROOT TYPE` lists the standing posts that fit, the free ones first. `assign.py check` answers the grow
+gate's question. The live gate does not ask it yet.
+
 ## Not built
-Pushing one chart's derived rule into another chart that uses the name as a mode (the checker reports a name whose values
-differ, it does not compose the rules). Per-task `roots` on a post (doc:brainstorm-unify §2). Approval rings over the board.
+The grow gate (`agi-at`, `agi-turn`) reading assignments. Approval rings over the board. Joined charts live on the matrix
+side (`mx project`, `mx why` over several charts).
 
 ## The first machine: the evidence gate itself
 ```json sm-spec

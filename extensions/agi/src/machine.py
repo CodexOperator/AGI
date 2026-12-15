@@ -154,16 +154,20 @@ class TooBig(Exception):
     pass
 
 
-def counterexample(expr, constraints, dims, derived):
-    """An assignment of the modes that keeps every constraint and breaks expr, or None. TooBig when the search is cut."""
-    def deps(n):
-        out, todo = set(), list(names(n))
-        while todo:
-            x = todo.pop()
-            if x not in out:
-                out.add(x); todo += names(derived[x]) if x in derived else []
-        return out
-    need, left = deps(expr), [(c, deps(c)) for c in constraints]
+def deps(n, derived):
+    """Every name an expression reads, through the derived values."""
+    out, todo = set(), list(names(n))
+    while todo:
+        x = todo.pop()
+        if x not in out:
+            out.add(x); todo += names(derived[x]) if x in derived else []
+    return out
+
+
+def counterexample(expr, constraints, dims, derived, seed=()):
+    """An assignment of the modes that keeps every constraint and breaks expr, or None. TooBig when the search is cut.
+    Only constraints connected to what expr (or seed, more names) reads are looked at."""
+    need, left = deps(expr, derived) | set(seed), [(c, deps(c, derived)) for c in constraints]
     use = []
     while True:                                     # only constraints that touch what the rule reads can matter
         hit = [c for c in left if c[1] & need]
@@ -172,15 +176,22 @@ def counterexample(expr, constraints, dims, derived):
         left = [c for c in left if not c[1] & need]
         for c, d in hit:
             use.append(c); need |= d
-    direct = deps(expr)
+    direct = deps(expr, derived)
     order = sorted((d for d in need if d in dims), key=lambda d: (d not in direct, len(dims[d])))
     env, steps = dict(derived), [0]
+    touch = {d: [] for d in order}                  # a constraint can only turn false when a mode it reads gets a value
+    for c in use:
+        ds = [d for d in deps(c, derived) if d in touch]
+        for d in ds:
+            touch[d].append(c)
+        if ev(c, env) is False:
+            return None
 
     def go(i):
         steps[0] += 1
         if steps[0] > BUDGET:
             raise TooBig
-        if ev(expr, env) is True or any(ev(c, env) is False for c in use):
+        if ev(expr, env) is True or (i and any(ev(c, env) is False for c in touch[order[i - 1]])):
             return None
         if i == len(order):
             return {d: env[d] for d in order}
@@ -192,6 +203,25 @@ def counterexample(expr, constraints, dims, derived):
         env.pop(order[i])
         return None
     return go(0)
+
+
+def contradicts(cons, dims, derived) -> bool:
+    """True when no combination at all meets the constraints. Constraints that share no mode are looked at apart."""
+    left = [deps(c, derived) for c in cons]
+    while left:
+        group = left.pop()
+        while True:
+            hit = [d for d in left if d & group]
+            if not hit:
+                break
+            left = [d for d in left if not d & group]
+            group = group.union(*hit)
+        try:
+            if counterexample(("lit", False), cons, dims, derived, group) is None and (group or any(ev(c, derived) is False for c in cons)):
+                return True
+        except TooBig:
+            pass
+    return False
 
 
 # ---------- citations: does the code a chart names still exist? ----------
@@ -342,6 +372,51 @@ def replay(m, steps, start=None):
     return at, None, used
 
 
+def seen_modes(chart, runs):
+    """The {"modes": {...}} lines of the runs against the chart. -> ({derived name: confidence}, disproved claims).
+    A combination the constraints forbid, a rule it breaks and a derived value the code computed otherwise are each a
+    claim disproved. A derived value the runs showed true and false (any two values), always as the chart computes it, is
+    evidence for that derivation; a rule seen to hold a few times proves nothing new, so it gets no credit."""
+    shown, vals, bad, n = {}, {}, {}, chart.name
+
+    def wrong(what, text, run, line):
+        c = bad.setdefault(what, claim(f"{n}/{what}", "run", "disproved", 0, "", seen=0, first=f"{run['id']} line {line}"))
+        c["seen"] += 1; c["evidence"] = list(dict.fromkeys([*c["evidence"], run["id"]]))
+        c["why"] = f"{text} (seen {c['seen']}x, first at {c['first']})"
+    for run in runs:
+        for o in run.get("modes") or []:
+            if o.get("chart") and o["chart"] != n:
+                continue
+            got = o["modes"]
+            if not o.get("chart") and not set(got) & (set(chart.dims) | set(chart.derived)):
+                continue
+            env = {**chart.derived, **{k: v for k, v in got.items() if k in chart.dims}}
+            say = ", ".join(f"{k}={json.dumps(v)}" for k, v in got.items())
+            for k, v in got.items():
+                if k in chart.dims and v not in chart.dims[k]:
+                    wrong(f"mode {k}={json.dumps(v)}", f"the code was in a value the chart does not list: {say}", run, o["line"])
+                elif k in chart.derived:
+                    c = ev(("name", k), env)
+                    if c is not None and c != v:
+                        wrong(f"derived {k}", f"the chart computes {json.dumps(c)}, the code had {json.dumps(v)}: {say}", run, o["line"])
+                        vals[k] = None
+                    elif c is not None and vals.get(k, ()) is not None:
+                        vals.setdefault(k, {})[json.dumps(v)] = max(vals.get(k, {}).get(json.dumps(v), 0), KIND[run["kind"]])
+            for i, c in enumerate(chart.cons):
+                if ev(c, env) is False:
+                    wrong(f"constraint {i + 1}", f"the code was in a combination the chart says cannot be: {say}", run, o["line"])
+            for x in chart.rules:
+                try:
+                    if ev(parse(x["expr"]), env) is False:
+                        wrong(f"broken {x['id']}", f"the code broke this rule: {say}", run, o["line"])
+                except ValueError:
+                    pass
+    for k, v in vals.items():
+        if v and len(v) > 1:
+            shown[k] = min(sorted(v.values())[-2:])
+    return shown, list(bad.values())
+
+
 def check(chart: Chart, code=None, runs=()) -> dict:
     """-> {"chart", "claims", "states", "reached", "problems", "stale"}"""
     n, out, conf, stale, problems = chart.name, [], {}, [], list(chart.problems)
@@ -355,19 +430,34 @@ def check(chart: Chart, code=None, runs=()) -> dict:
             for m in chart.ms:
                 if m["name"] != mname and f"{n}/{m['name']}" != mname:
                     continue
-                at = {steps[0].get("from") or m.get("initial")}
+                at, states = {steps[0].get("from") or m.get("initial")}, set(m.get("states") or [])
                 for j, s in enumerate(steps):
                     hit = [t for t in trs(m) if t["from"] in at and t.get("event") == s["event"]
                            and (not s.get("to") or t["to"] == s["to"])]
                     if not hit:
-                        bad_runs.append(claim(f"{n}/{m['name']}:run {run['id']}", "run", "disproved", 0,
-                                              f"line {s['line']}: {s['event']} in {' or '.join(sorted(map(str, at)))}"
-                                              + (f" went to {s['to']}" if s.get("to") else "") + "; the chart has no such transition"))
-                        break
+                        here = " or ".join(sorted(map(str, at)))
+                        i = f"{n}/{m['name']}:run {here} -{s['event']}-> {s.get('to') or '?'}"
+                        old = next((b for b in bad_runs if b["id"] == i), None)
+                        if old is None:
+                            old = claim(i, "run", "disproved", 0, "", seen=0, first=f"{run['id']} line {s['line']}")
+                            bad_runs.append(old)
+                        old["seen"] += 1
+                        old["evidence"] = list(dict.fromkeys([*old["evidence"], run["id"]]))
+                        old["why"] = f"the code did this and the chart has no such transition (seen {old['seen']}x, first at {old['first']})"
+                        if s.get("to") not in states:
+                            break                                       # nobody knows where the machine is now
+                        at = {s["to"]}                                  # the log says where it went: carry on from there
+                        continue
                     if len(hit) == 1:                                   # two candidates show neither
                         t = tid(n, m, hit[0]); c0, e0 = seen.get(t, (0, []))
                         seen[t] = (max(c0, k), e0 + [run["id"]] if run["id"] not in e0 else e0)
                     at = {t["to"] for t in hit}
+    shown, bad_modes = seen_modes(chart, runs)
+    try:
+        if contradicts(chart.cons, chart.dims, chart.derived):
+            problems.append("the constraints contradict each other: no combination is allowed, so every rule holds for nothing")
+    except ValueError as e:
+        problems.append(f"constraints: {e}")
     for m in chart.ms:
         st, meta = list(m.get("states") or []), m.get("state_meta") or {}
         for t in trs(m):
@@ -447,13 +537,13 @@ def check(chart: Chart, code=None, runs=()) -> dict:
             show = {k: v for k, v in bad.items() if k in names(e) or any(k in names(chart.derived[w]) for w in reads)}
             out.append(claim(i, "invariant", "disproved", 0, "fails when " + ", ".join(f"{k}={json.dumps(v)}" for k, v in show.items())))
             continue
-        legs = [(w, ground(code, chart.facts.get(w), own=own)) for w in sorted(reads)] or [("the rule", ground(code, x.get("source"), note=x.get("note"), own=own))]
+        legs = [(w, (shown[w], "a run showed it both ways", []) if w in shown else ground(code, chart.facts.get(w), own=own)) for w in sorted(reads)] or [("the rule", ground(code, x.get("source"), note=x.get("note"), own=own))]
         if x.get("source"):
             legs = [("the rule", ground(code, x["source"], own=own))]
         stale += [(i, g) for _, l in legs for g in l[2]]
         w, (c, why, _) = min(legs, key=lambda l: l[1][0])
         out.append(claim(i, "invariant", lean(c), c, f"holds in every allowed combination; {w}: {why}"))
-    out += bad_runs
+    out += bad_runs + bad_modes
     reached, total = 0, 0
     for m in chart.ms:
         st = list(m.get("states") or [])
@@ -483,8 +573,9 @@ def score(claims, reached, states, extra=0) -> dict:
 def read_run(path, lines=None, run_id=None) -> dict:
     """A run log, JSONL. First line {"run": id, "kind": "device|simulator|test|run"}; then one line per event the code
     handled: {"machine", "event", "to"?, "from"?}. {"machine", "start": state} begins a new walk of that machine.
+    {"modes": {name: value, ...}, "chart"?} is a combination the code was in (modes, derived values, or both).
     lines = the log's own lines when it is not a file (path then only names it); run_id replaces the id written in it."""
-    walks, cur, head = [], {}, None
+    walks, cur, head, modes = [], {}, None, []
     if lines is None:
         with open(path) as f:
             lines = f.readlines()
@@ -501,6 +592,8 @@ def read_run(path, lines=None, run_id=None) -> dict:
             if not d.get("run") or d.get("kind") not in KIND:
                 raise ValueError(f"{path}: the first line must be {{\"run\": id, \"kind\": one of {', '.join(KIND)}}}")
             head = d; continue
+        if isinstance(d.get("modes"), dict):
+            modes.append({"modes": d["modes"], "chart": d.get("chart"), "line": n}); continue
         m = d.get("machine")
         if not m or not (d.get("event") or d.get("start")):
             raise ValueError(f"{path} line {n}: needs \"machine\" and \"event\" (or \"start\")")
@@ -516,7 +609,7 @@ def read_run(path, lines=None, run_id=None) -> dict:
         steps.append(step)
     if head is None:
         raise ValueError(f"{path}: empty run log")
-    return {"id": run_id or str(head["run"]), "kind": head["kind"], "walks": walks}
+    return {"id": run_id or str(head["run"]), "kind": head["kind"], "walks": walks, "modes": modes}
 
 
 def gate(charts, code=None, runs=(), baseline=None, implicit=False) -> dict:
