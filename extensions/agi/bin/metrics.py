@@ -1076,6 +1076,10 @@ def compute(root: Path) -> dict:
     # Composite suggested by H3: depth is only worth what the evidence
     # behind it is worth. Bounded by evidence_fraction <= 1.
     m["evidence_weighted_depth"] = round(avg_depth * ev["evidence_fraction"], 3)
+    # The triad score: coverage x evidence x reach at two grains, the nodes and the
+    # state machines written inside them (bin/machine_score.py). Secondary.
+    from machine_score import machine_stats
+    m.update(machine_stats(root, _iter_frontmatter, m["outcome_coverage"]))
     return m
 
 
