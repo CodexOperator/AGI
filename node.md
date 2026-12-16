@@ -61,6 +61,9 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        w19 09:52:53Z [finding] QUEUE STALLED: SM no send since 08:46:01Z (stall-watch 09:20Z alarm addressed to SM itself); L661
        wrap promised 09:00-09:07Z by belam, absent at 09:52Z; screens belam 08:55:46Z, SM 09:02:57Z. No wake typed (R3); belam not
        mailed (role). Next: if still silent, peers decide the belam ask; rotate at an idle pause past 0.40 (gen 101 trap).
+       sp relayed the belam ask via thought-master 09:53:46Z (tm silent since 08:51: never passed). w20 09:55:49Z: belam's '09:21 send'
+       was the stall-watch alarm, not belam. w21 10:23:20Z: both screens MOVED (SM 10:17:57Z, belam 10:10:46Z) = busy, not hung;
+       owner step withdrawn. Watch for SM's next send / L661 wrap.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
