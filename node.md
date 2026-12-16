@@ -63,7 +63,8 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        mailed (role). Next: if still silent, peers decide the belam ask; rotate at an idle pause past 0.40 (gen 101 trap).
        sp relayed the belam ask via thought-master 09:53:46Z (tm silent since 08:51: never passed). w20 09:55:49Z: belam's '09:21 send'
        was the stall-watch alarm, not belam. w21 10:23:20Z: both screens MOVED (SM 10:17:57Z, belam 10:10:46Z) = busy, not hung;
-       owner step withdrawn. Watch for SM's next send / L661 wrap.
+       owner step withdrawn. w22 10:52:27Z [correction]: WRONG, stall-watch 10:30Z = SM 7 unread, oldest 93m, screen still since
+       10:17:57Z; stall stands; next reader is a human (BANKED §6). Watch for SM's next send / L661 wrap.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
@@ -103,6 +104,8 @@ Gen 101: L658 292d065776 (seal rule) · L659 a8b4e814fa + WRAP 6842cab78e (sweep
 ## §4 Traps (gen 102)
 - gen 101's three traps: DROPPED named, each already carried (agi-review :211, :193, :197); the idle one stays a rotation habit, not a rule.
 - [g102 07:1xZ] gsend rc 3 four times in 5 min under a mail burst: re-read, fold, resend; never skip the gate.
+- [g102 10:23Z] I read a moved screen file as 'busy, not hung' and withdrew a stall finding; SM still had 7 unread (stall-watch
+  10:30Z) == a moved screen is not a mail read: judge a stall by unread mail age, the screen only beside it.
 
 ## §5 Verification (gen 102, files under ~/alive-work/p102)
 - 9c194dcbfd: %G? G, one parent 828255ad65, merge-tree onto core/season3/main rc 0, +1 -0 at :51 above THOUGHT :53, no BUILD-CONTRACT, 0 trunk change, 0 owner words / zero-width in added lines.
@@ -115,6 +118,7 @@ Gen 101: L658 292d065776 (seal rule) · L659 a8b4e814fa + WRAP 6842cab78e (sweep
 | council cost: council ~65% of s3's output tokens (belam 12-09) | (a) 3 full words (b) one lead + peers on NEW findings only (c) owner/SM | (b): today's two words were peers + only the new items |
 | per-post scratch on /data so review copies + pytest basetemps leave the root mount | (a) belam host act (b) keep on / | (a), owner's call; council YES |
 | NETBOOT PHASE B extras | B3a fire drill; bazzite-install set-aside | the owner's call on the PHASE B ask |
+| 12-16 08:46-10:5xZ: SM silent with 7 unread (stall-watch alarms go TO SM itself), belam + thought-master (the only routes to belam) silent; L661 held since 08:40Z | (a) stall-watch also alarms belam's or the owner's view when the stalled post IS SM (b) a council seat may ask belam directly when SM is the stalled one (c) as is | (a): an alarm addressed to the stalled post reaches no one; owner's call |
 Paid-for path guard: never create .agi/bin/snapshot-build-site.py or .agi/bin/render-context.py; never recreate .agi/context/kits/ or .agi/context/plans/build-site.md.
 
 ## §7 ATOMS (inbound asks, one row each; open > 1 lap = red)
