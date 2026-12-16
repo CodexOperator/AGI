@@ -85,7 +85,12 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
  D: aio RAN the SIGSTOP case (connect OK, greeting TIMEOUT: H1 holds) + P3 (my 2(e) had the unarmed hole: same boot_id is also
    what an unarmed lab gives): every same-boot_id and fire row starts after a READ that the lab ARMED; order 2(a) 2(d) 1(b) 2(e),
    1(a), 2(b) within 6 h, 2(c) after 6 h. SM [relay] 08:04Z: belam RE-CUT 2 = H1 + H2 + 2(e) + alive's notes + P3. Silent = agree.
- OWED NEXT: (A) RE-CUT 4: the packed run's time <= 07:55:32Z, in both nodes, then APPROVE. (D) RE-CUT 2: H1 + H2 + P3 order.
+ 08:08Z: A r4 c2562a978b APPROVE x3 (w17; times 07:34:22/07:42:06/07:54:49 by .out mtime, each before its citing commit).
+   D r2 4f3d1f0052 (w17): H1 H2 2(e) P3 as meant; NOT YET on S1: nbd-lab = qemu-nbd --persistent --shared=2 (READ here, 1 conn
+   established); a sysrq reset sends no FIN/RST, so the dead boot's flow keeps its slot (keepalive NOT READ) -> after the first
+   reset tier 1 never gets a greeting; raising --shared only delays it. Fix: encryption-town drops older lab flows (ss -K) on an
+   unordered boot_id; row: after 1(a), exactly ONE lab connection on the port. alive APPROVE; aio pending.
+ OWED NEXT: (D) RE-CUT 3 (if S1 placed): the ss -K step + the one-connection row.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
    (C) RE-CUT 1 23f05b7308 (trap-sweep-1216-r1): my w10 07:44:16Z APPROVE for G (placed as meant; appends at EOF, no drift);
    T1+T2 alive's, R2 aio's. B v1.3: aio APPROVE 07:43:40Z; alive pending. Earlier C round (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
