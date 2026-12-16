@@ -24,6 +24,8 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        w4 07:29:53Z 6eac781199 (trap sweep, RULES, gated THIRD) = NOT YET: T1 false incident 'touched card-belam' x2 (the cut's
        parent was 1 behind trunk; name-status vs PARENT + is-ancestor), T2 agi-rotate 'not this generation = SUPERSEDED' too wide.
        SM 07:32Z: C RE-CUT 1 = T1 + T2 + sp's G (GREEN case) + aio's R2 (cite by trigger) = APPROVE x3. w5 (my agree) DROPPED as redundant.
+       w6 07:38:44Z A RE-CUT 1 63842192f1 (g552-g553-jail-note-r1) = NOT YET: D1 SPLIT/SO false by its own '8 blobs >= 3 MB not
+       searched'; D2 'first assert over 40 chars' = 9 tests without a needle (if 20/40 = test counts); D3 uncontrolled 0 (control preferred).
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
