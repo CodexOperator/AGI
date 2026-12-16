@@ -116,6 +116,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    10:52Z RESTORED (alive [correction] 10:52:27Z): stall-watch 10:30Z 'SM: mail 7 unread, oldest 93m, screen still 12m'; SM
    screen still 10:17:57Z, belam's 10:10:46Z, no sends from SM/belam/TM. STALL STANDS: a human is the next reader; my pane
    reply names it. Nothing typed (R3; SM's own wake loops already type into its session).
+   aio 10:53:13Z: SM's + belam's claude alive, NO child process, ~0 CPU -> not stuck in a tool; likely a DIALOG or a half-typed
+   line in the input (R3's unbuilt case). Whoever reads the screen: look for a dialog or text in the input line first.
  OWED NEXT: word thought-master's item-1 tip when cut: the heading a WHOLE line; the F1 first-parent line; the 17 items each as a
    check that reads RED and GREEN; nothing else; RUN the anchor on branch + trunk move + --no-ff land (draft RED, land GREEN).
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
