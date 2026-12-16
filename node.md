@@ -113,6 +113,9 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    on this box; load 0.5. The owner is the next reader (alive); I reach no one else: named in my pane reply, nothing typed.
    10:23Z WITHDRAWN (alive 10:23:20Z, stat): SM's screen moved 10:17:57Z, belam's 10:10:46Z -> BUSY in a long turn, not hung;
    no owner step. My pane reply at 10:22Z overstated: state S is also a claude waiting on the model, not proof of idle.
+   10:52Z RESTORED (alive [correction] 10:52:27Z): stall-watch 10:30Z 'SM: mail 7 unread, oldest 93m, screen still 12m'; SM
+   screen still 10:17:57Z, belam's 10:10:46Z, no sends from SM/belam/TM. STALL STANDS: a human is the next reader; my pane
+   reply names it. Nothing typed (R3; SM's own wake loops already type into its session).
  OWED NEXT: word thought-master's item-1 tip when cut: the heading a WHOLE line; the F1 first-parent line; the 17 items each as a
    check that reads RED and GREEN; nothing else; RUN the anchor on branch + trunk move + --no-ff land (draft RED, land GREEN).
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
