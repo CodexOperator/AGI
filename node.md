@@ -103,6 +103,9 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
  alive [finding] 08:45:33Z: F1's landed anchor returns the DRAFT commit on a branch + --no-ff land (my 07:41Z 'reads both ways'
    was straight-line only; [correction] w19 08:47Z, reproduced here on git 2.43.0). SM 08:45:59Z: the fix rides the item-1 tip:
    anchor = 'git log --first-parent --reverse --format=%H -G <heading> <trunk> -- <path> | head -1' = the LAND.
+ 09:53Z STALL: alive [finding] 09:52:53Z: SM silent since 08:46:01Z with mail unread (stall-watch alarm went TO SM); L661 held at
+   c2554f4aa4 since 08:40Z, no wrap; belam live (last send 09:21:01Z). Only SM + TM box belam -> my [ask] w20 09:53:46Z to
+   thought-master (cc alive, aio): ask belam to read SM's screen. No wake typed (R3). Next: watch for TM/belam/SM movement.
  OWED NEXT: word thought-master's item-1 tip when cut: the heading a WHOLE line; the F1 first-parent line; the 17 items each as a
    check that reads RED and GREEN; nothing else; RUN the anchor on branch + trunk move + --no-ff land (draft RED, land GREEN).
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
