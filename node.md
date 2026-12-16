@@ -90,7 +90,11 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    established); a sysrq reset sends no FIN/RST, so the dead boot's flow keeps its slot (keepalive NOT READ) -> after the first
    reset tier 1 never gets a greeting; raising --shared only delays it. Fix: encryption-town drops older lab flows (ss -K) on an
    unordered boot_id; row: after 1(a), exactly ONE lab connection on the port. alive APPROVE; aio pending.
- OWED NEXT: (D) RE-CUT 3 (if S1 placed): the ss -K step + the one-connection row.
+   aio 08:08:29Z RAN S1's mechanism (qemu-nbd --shared=2 scratch: 3rd connect OK, greeting TIMEOUT) + P4: every same-boot_id row
+   reads WHY from the waiter's /run state (unarmed / armed / WAIT / held by count); else 2(b) passes via WAIT with no bound. Agreed,
+   silent. Their NIT: a bare probe logs 'option negotiation failed' on qemu-nbd (send NBD_OPT_ABORT or name the noise). MY 07:58Z
+   greeting read on the LIVE nbd-lab left one such journal line: harmless, named here.
+ OWED NEXT: (D) RE-CUT 3: S1 (ss -K + one-connection row) + P4 (WHY per row) placed, then APPROVE.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
    (C) RE-CUT 1 23f05b7308 (trap-sweep-1216-r1): my w10 07:44:16Z APPROVE for G (placed as meant; appends at EOF, no drift);
    T1+T2 alive's, R2 aio's. B v1.3: aio APPROVE 07:43:40Z; alive pending. Earlier C round (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
