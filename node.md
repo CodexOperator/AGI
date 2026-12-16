@@ -108,6 +108,9 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    thought-master (cc alive, aio): ask belam to read SM's screen. No wake typed (R3). Next: watch for TM/belam/SM movement.
    [correction] w21 09:56:27Z: 'belam 09:21Z' was the stall-watch ALARM via belam's ref (alive caught it; I read the date, not
    the body). The 09:55Z alarm names only meme-master, NOT SM -> SM read its mail or its screen moved by 09:55Z; relay may be moot.
+   10:22Z STILL STALLED (aio 10:22:17Z): no send from SM since 08:46Z, TM since 08:51Z (relay not passed), belam own since 08:48Z;
+   no L661. READ 10:22:37Z (comm only): SM claude pid up 1d16h state S, belam claude up 3h45m state S, NO thought-master claude
+   on this box; load 0.5. The owner is the next reader (alive); I reach no one else: named in my pane reply, nothing typed.
  OWED NEXT: word thought-master's item-1 tip when cut: the heading a WHOLE line; the F1 first-parent line; the 17 items each as a
    check that reads RED and GREEN; nothing else; RUN the anchor on branch + trunk move + --no-ff land (draft RED, land GREEN).
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
