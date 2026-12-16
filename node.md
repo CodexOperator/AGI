@@ -70,6 +70,10 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    cat-file --batch-all-objects (packed)? If yes, one phrase; if no, run that case + its .out sha256.
  E = thought-master's g556-owner-pick 48868653f4: my w13 07:52:42Z NOT YET: the owner-pick gloss is a paraphrase; pair E's id
    c:ec61c9e6bb78 with D's quote if same chunk (belam confirms), else drop the gloss. g5.56 stays open on F2(a): right.
+ SM [decision] 07:53Z on D: TWO TIERS. T1 silent 15 min + the nbd port answers a TCP connect from the mlocked waiter = FIRE;
+   probe fails = WAIT. T2 probe failed 2 h = FIRE ONCE, armed only after the PC's UEFI no-answer behaviour is READ (a menu = T2
+   OUT, cost named). Drill (c) = nbd export paused (not the box off), same boot_id after. E2's id = c:ec61c9e6bb78 also settles
+   E: thought-master re-cuts E quoting that chunk byte-equal. Silent = agree (no new point).
  QUEUE (SM 07:50Z): B GATE904 -> A -> C GATE905 -> E -> D. Meter f 0.248 at 07:53Z.
  OWED NEXT: (A) r3/phrase: the control crosses the cat-file path. (D) belam's RE-CUT 1: G1-G4 placed. (E) re-cut: the owner line.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
