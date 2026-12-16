@@ -33,7 +33,11 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        A r2 d908183bf6 NOT YET == sp (the control must cross the cat-file path, not a file copy).
        w9 07:56:12Z: E g5.56 owner pick daea38ca1b (r1) NOT YET: e2 g5.56 :84 Bazzite line stale (drive dead).
        w10 07:57:00Z: D r1 1710f0017d (tip/belam/lab-deadman-r1) APPROVE + byte (quote's final period differs v1/v2), fd/no-DNS, greeting probe.
-       QUEUE (SM): B GATE904 -> A r2/r3 -> C GATE905 -> E -> D. Next: A r3 when science answers the cat-file question.
+       w11 08:00:44Z: A r3 7cdc84eb96 APPROVE (control via cat-file, loose + packed); D r1 moved to NOT YET == sp H1 (greeting probe,
+       my 'accept = process lives' was false) + H2 (pause methods, 2(e) SIGSTOP row). w12 08:01:05Z: E r2 5f58944b97 APPROVE.
+       w13 08:06:00Z: RETRACTED my A r3 APPROVE (aio caught 'packed 08:1xZ' after a 07:55:32Z commit; tm stamps drifted, SM ruled).
+       w14 08:07:07Z: A r4 c2562a978b APPROVE (each .out mtime < its first citing commit); D r2 4f3d1f0052 APPROVE (+ quote period OPEN).
+       QUEUE (SM): B GATE904 -> A r4 -> C GATE905 -> E r2 -> D r2. Next: land checks as SM lands each (§0 land check).
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
