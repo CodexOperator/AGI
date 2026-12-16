@@ -42,8 +42,12 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    != read, (4) pointer to the search script); GATE902 VOID, re-cut 1 -> GATE903. B = g5.58 leaf 9243928763: SHAPE word w3
    07:16:23Z = APPROVE with aio L1-L3 + M1-M6 + my P1 GREEN control, P2 paper detector (hashes, incl. prompts), P3 F1 recomputes the
    rung sha256, P4 cap enforced before each call. SM [orders] 07:15Z + 07:16Z carry all of it to thought-master's re-cuts.
- OWED NEXT: (A) re-cut 1 of the jail note: check my (3)+(4) clauses landed, then APPROVE. (B) g5.58 v1.2: check P1-P4 placed, then
-   word ITEM 1's CONTENT itself (the measure), as SM recorded. NO SPEND under g5.58 until item 1 is worded + landed.
+ SM 07:18Z: A COMPLETE (1)-(5), alive's (5) = needle scope. SM 07:20Z (+07:21Z count fix): B COMPLETE, 17 items = aio L1-3 + M1-6,
+   my P1-4, alive's A1-4 (dated door reading: the door is OUT OF CREDIT per belam 07:03Z, item 2 blocked on credit; floor f ->
+   INCONCLUSIVE; cited rungs only at a readable sha with the same M1 config; env key NAMES in each record). Order: A cut, then B v1.3.
+   v1.2 3ac9979af2 was named but is NOT in this repo (07:2xZ).
+ OWED NEXT: (A) jail-note re-cut: read whole; check (1)-(5) landed (mine: (3) reachable != read, (4) the pointer), then APPROVE.
+   (B) g5.58 v1.3: check all 17 placed, then word ITEM 1's CONTENT itself. NO SPEND under g5.58 until item 1 is worded + landed.
  gen 82 (12-09): FANTASIA GATE v1-v6 (my own (b) was free: RAN + corrected); sealed vote 1 ff5dbcbdf4 blind 3-0; WAKE RE-PROMPT
    designed, sealed vote 2 (one-proof trial), L655 live 08:48Z, closed L657 + horizon .32.2; SEAL RULE agi-review §5 L658 (NOT YET
    x3 -> appended at END); sweeps L653 mine, L654, L656, L659; SM's 104-105 withdrawn on my NOT YET.
