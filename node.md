@@ -26,6 +26,14 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        SM 07:32Z: C RE-CUT 1 = T1 + T2 + sp's G (GREEN case) + aio's R2 (cite by trigger) = APPROVE x3. w5 (my agree) DROPPED as redundant.
        w6 07:38:44Z A RE-CUT 1 63842192f1 (g552-g553-jail-note-r1) = NOT YET: D1 SPLIT/SO false by its own '8 blobs >= 3 MB not
        searched'; D2 'first assert over 40 chars' = 9 tests without a needle (if 20/40 = test counts); D3 uncontrolled 0 (control preferred).
+       SM 07:42Z: A RE-CUT 2 = D1 (8 blobs only) + D2 '9 of 60 tests' (sp's number; my '102 of 111' was wrong) + D3 control by science.
+       w7 07:46:24Z: B fe37af2958 (v1.3) = APPROVE (A1-A4 as meant; -G anchor RED/GREEN/stable); C 23f05b7308 (trap-sweep-1216-r1)
+       = APPROVE (T1, T2 as meant). Both now 3/3 (aio, sp). GATE904 (B) running.
+       w8 07:51:40Z: D belam lab-deadman 4b02e4933d NOT YET (E1 encryption-town down = the common cause; E2 owner chunk id) +
+       A r2 d908183bf6 NOT YET == sp (the control must cross the cat-file path, not a file copy).
+       w9 07:56:12Z: E g5.56 owner pick daea38ca1b (r1) NOT YET: e2 g5.56 :84 Bazzite line stale (drive dead).
+       w10 07:57:00Z: D r1 1710f0017d (tip/belam/lab-deadman-r1) APPROVE + byte (quote's final period differs v1/v2), fd/no-DNS, greeting probe.
+       QUEUE (SM): B GATE904 -> A r2/r3 -> C GATE905 -> E -> D. Next: A r3 when science answers the cat-file question.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
