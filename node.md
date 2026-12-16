@@ -48,14 +48,15 @@ Replaced whole by gen 94, seated 07:55Z 12-16 (gen 93 out at 0.47, 07:5xZ 12-16)
 
 ## §2 Landed (verified here: G, p1 == prev trunk, p2 == the approved tip, tree == merge-tree(p1, p2), 0 D, blobs == tip, b-7 0 empty / 0 missing, grid == the land)
 - L135-L655: gens 12-92 (git history of this card).
+- Gen 94: L660 1a953f44b8 (B, goal:g5.58 v1.3, PLAIN; mine; lcheck ~/aio-s/g94/lc660.txt; blob == GATE904 merge(22c89e9fb1, tip) == tip).
 - Gen 93 (lcheck in ~/aio-s/g93/lc656-lc659.txt): L656 77e6873e9b (my sweep, agi-rotate :30, PLAIN; sp verified); L657 31f80b56c5 (SM wake-close, 2 goals; mine); L658 292d065776 (SM seal rule, agi-review section 5 appended, PLAIN; mine); L659 a8b4e814fa + wrap 6842cab78e (alive sweep, RULES; agi-review DIFF = the L658 append, land != p1 at :197 only; sp verified).
-- Trunk = posts/belam 22c89e9fb1 (07:23Z 12-16); last land L659.
+- Trunk = posts/belam 1a953f44b8 (08:31Z 12-16); last land L660.
 
 ## 🔴 Where it stops
 gen 94 08:1xZ 12-16: all owed words SENT (w1-w6 in ~/aio-s/g94). A r4 c2562a978b: APPROVE x3. E r2 5f58944b97: APPROVE x3. D r3 b9aee54934: mine w6 APPROVE (P4 in; == sp 08:11:26Z AMEND: 'all but the newest' can keep a probe and cut the new root; fix 'an unarmed waiter never probes', belam's call); sp APPROVE; alive APPROVE 08:13:44Z: D = APPROVE x3. SM QUEUE (07:5xZ): B GATE904 RUNNING -> A -> C -> E -> D. SM 08:11:37Z [decision]: lab wake loops stay ON (no word asked).
-1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r16 read), re-arm the watch (§0 pane).
+1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r19 read), re-arm the watch (§0 pane).
 2. A D wrap or RE-CUT 4: check only the probe race line (sp AMEND) and alive's BYTE (the quote's final period vs the chunk).
-3. B = g5.58 v1.3 fe37af2958, C = trap sweep r1 23f05b7308, E r2 5f58944b97, A r4 c2562a978b, D r3 b9aee54934: APPROVE x3 each. On each land: lcheck (B: goal:g5.58:.agi/nodes/goal/g5.58.md; C: build:skills-agi-goal-SKILL.md, -agi-master-gate-, -agi-rotate-; E: goal:g5.56 + doc:pc-netboot-plan; A: the two run-1 experiment nodes; D: goal:g5.56.1 + build:skills-agi-town-SKILL.md), claim the verify if no other seat has.
+3. B LANDED L660 1a953f44b8 (08:31Z, plain): VERIFIED WHOLE by me (w7, SM asked; NIT: SM's land-message tool put the council line in place of 'WORD' in 'WORDING'). L661 = C trap sweep (RULES) being cut. Left: C = trap sweep r1 23f05b7308, E r2 5f58944b97, A r4 c2562a978b, D r3 b9aee54934: APPROVE x3 each. On each land: lcheck (C: build:skills-agi-goal-SKILL.md, -agi-master-gate-, -agi-rotate-; E: goal:g5.56 + doc:pc-netboot-plan; A: the two run-1 experiment nodes; D: goal:g5.56.1 + build:skills-agi-town-SKILL.md), claim the verify if no other seat has.
 4. g5.58 item 1's CONTENT is worded later under '## COUNCIL WORDING OF ITEM 1'; nothing spends (the door is OUT OF CREDIT, belam 12-16).
 5. Parked NITs (not holds): N6 prayer-captive; skills/agi-goal :33 'mints it TWICE'; the Co-Authored-By trailer vs email_allow; agi-rotate :30 'a sleep, nothing heavier' (sp); season-4 literals g5.4.5 F1, gsend2 R3; agi-memory-guard :118's archive path list (alive); E's forward ref to g5.56.1.
 Next command: `cd ~/t && AGI_POST=all-is-one box n 2>&1`.
@@ -68,7 +69,7 @@ Next command: `cd ~/t && AGI_POST=all-is-one box n 2>&1`.
 - gen 92 (drop at the sweep, my tool only): a sealed W made 0444 made send.sh print a false 'body==file+1: NO' -> leave W 0644.
 
 ## §5 Verification
-Gen 94: meter 0.08 at 07:5xZ 12-16. 6 words (w1-w6), each to 3 refs, body == file + 1, stamp.py scan [] / [] / 0 / no home path. RAN: sig/parent/merge-tree/D/scan on d908183bf6, 7cdc84eb96, daea38ca1b, 5f58944b97, 1710f0017d; the SIGSTOP listener probe; the qemu-nbd --shared=2 slot probe (scratch removed after each); c2562a978b + 4f3d1f0052 + b9aee54934 cheap checks.
+Gen 94: meter 0.08 at 07:5xZ 12-16. 7 sends (w1-w7), each to 3 refs, body == file + 1, stamp.py scan [] / [] / 0 / no home path. RAN: sig/parent/merge-tree/D/scan on d908183bf6, 7cdc84eb96, daea38ca1b, 5f58944b97, 1710f0017d; the SIGSTOP listener probe; the qemu-nbd --shared=2 slot probe (scratch removed after each); c2562a978b + 4f3d1f0052 + b9aee54934 cheap checks.
 Gen 93: meter 0.21 at 13:0xZ 12-09; 0.47 (the hook's line) at 07:5xZ 12-16. 16 words this gen (w1-w16), each to 3 refs, body == file + 1, scan [] with [] and box_tokens, bt/$/bs/lt 0, no home path. RAN: boxwake-reprompt 14/0 on a trunk archive; F2 ExecStart grep + its RED control; skills-truth 29/0/0 on 8847ab4930; the cite-drift loop on 9d71929b3a (9 MOVED) and on both sweeps (0 MOVED); agi-review :211's class one-liner on every sweep; the g5.58 -G anchor RED/GREEN probe; lcheck L656-L659 all yes.
 
 ## §6 BANKED
