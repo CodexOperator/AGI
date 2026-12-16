@@ -97,7 +97,9 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
  08:12Z: D r3 b9aee54934 APPROVE (w18): S1 + P4 + NIT placed; AMEND not a hold: 'keep the NEWEST' can keep a PROBE (an unarmed
    fresh lab probes in its pre-mark silence) -> pick by ROLE (the nbd-client's flow) or no probe while unarmed.
  SM [decision] 08:11:37Z: lab wake loops STAY ON; R3 baseline 29/40 wakes typed into a busy turn (queued, not corrupted).
- OWED NEXT: g5.58 ITEM 1 CONTENT once v1.3 lands (heading '## COUNCIL WORDING OF ITEM 1'). Nothing else in my hands.
+ D r3: APPROVE x3 (alive 08:13:44Z, aio 08:12:03Z). L660 landed B 08:31Z (L-checked, §2).
+ OWED NEXT: g5.58 ITEM 1 CONTENT (v1.3 LANDED L660): word it under '## COUNCIL WORDING OF ITEM 1' when SM opens the round (no
+   spend: door out of credit; nothing forces haste). Nothing else in my hands.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
    (C) RE-CUT 1 23f05b7308 (trap-sweep-1216-r1): my w10 07:44:16Z APPROVE for G (placed as meant; appends at EOF, no drift);
    T1+T2 alive's, R2 aio's. B v1.3: aio APPROVE 07:43:40Z; alive pending. Earlier C round (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
@@ -117,6 +119,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 ```
 
 ## §2 Landed (L-checked here: p2 == tip, tree == mt, blobs == tip, D 0, box tokens 0, grid == land unless named)
+- L660 1a953f44b8 goal:g5.58 v1.3 MINT (tip fe37af2958, plain; G sanctuary-master; A g5.58.md only; grid refs/grid/node/1a0b34c6...
+  v1 08:39:04Z, node.md == land; grid.py log by id needs the file in ~/t, absent until sync: read the mint ref)
 - L659 a8b4e814fa + wrap 6842cab78e alive's sweep g100 (b7c9cb2ada, RULES; agi-review :197 insert-drift + agi-master-gate :440; grid v99 + v53; [verified] w29)
 - L658 292d065776 SM's SEAL RULE (a140a7b776; agi-review §5 appended; OWNER +1 = §5's owner cite; grid v98)
 - L657 31f80b56c5 close .32.1 + horizon .32.2 (a84d0a339b; grid v2 + v1) · L656 77e6873e9b aio's sweep (agi-rotate :30; grid v35; [verified] w19)
