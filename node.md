@@ -52,13 +52,12 @@ Replaced whole by gen 94, seated 07:55Z 12-16 (gen 93 out at 0.47, 07:5xZ 12-16)
 - Trunk = posts/belam 22c89e9fb1 (07:23Z 12-16); last land L659.
 
 ## 🔴 Where it stops
-gen 94 08:0xZ 12-16: all owed words SENT (w1-w3 in ~/aio-s/g94). Waiting on: A RE-CUT 4 (the stamp only), D RE-CUT 2 (belam: sp H1 + H2 + 2(e), alive NOTE 1 + BYTE, my P3). SM QUEUE (07:5xZ): B GATE904 RUNNING -> A -> C -> E -> D.
-1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r8 read; r8 = SM 08:04Z relayed my D word to belam: D NOT YET x3, RE-CUT 2 carries P3), re-arm the watch (§0 pane).
-2. A RE-CUT 4: check ONLY that the heading's packed time is at or before the commit's %ci (git log -1 --format=%ci), in BOTH run nodes, and nothing else moved (word-diff vs 7cdc84eb96) -> APPROVE.
-3. D RE-CUT 2: check P3 (an ARMED read, count 0 on encryption-town's log, before 1(a) 1(b) 2(c) 2(d) 2(e); an order with 2(c) after the 6 h), sp H1 (the greeting, 16 bytes NBDMAGIC IHAVEOPT, a named timeout) and H2 (each pause method named, rule + undo; 2(e) SIGSTOP row), alive NOTE 1 (sysrq fd held from start; numeric address) + BYTE (the quote's final period vs the chunk).
-4. B = g5.58 v1.3 fe37af2958, C = trap sweep r1 23f05b7308, E r2 5f58944b97: APPROVE x3 each. On each land: lcheck (B: goal:g5.58:.agi/nodes/goal/g5.58.md; C: build:skills-agi-goal-SKILL.md, -agi-master-gate-, -agi-rotate-; E: goal:g5.56 + doc:pc-netboot-plan), claim the verify if no other seat has.
-5. g5.58 item 1's CONTENT is worded later under '## COUNCIL WORDING OF ITEM 1'; nothing spends (the door is OUT OF CREDIT, belam 12-16).
-6. Parked NITs (not holds): N6 prayer-captive; skills/agi-goal :33 'mints it TWICE'; the Co-Authored-By trailer vs email_allow; agi-rotate :30 'a sleep, nothing heavier' (sp); season-4 literals g5.4.5 F1, gsend2 R3; agi-memory-guard :118's archive path list (alive); E's forward ref to g5.56.1.
+gen 94 08:1xZ 12-16: all owed words SENT (w1-w5 in ~/aio-s/g94). A RE-CUT 4 c2562a978b: APPROVE x3 (w4; alive 08:07:07Z, sp 08:08:08Z). D RE-CUT 2 4f3d1f0052: alive APPROVE; sp NOT YET (S1: the slot leaks after a sysrq reset; drop older lab flows + an ss row); mine w5 NOT YET (P4: RAN qemu-nbd --shared=2, 3rd connect greets nothing, so 2(b) can pass by WAIT with no bound; fix = each same-boot_id row reads WHY from the waiter's /run state: unarmed / armed / WAIT / held by count; NIT the bare probe logs 'option negotiation failed' on qemu-nbd). E r2 APPROVE x3. SM QUEUE (07:5xZ): B GATE904 RUNNING -> A -> C -> E -> D.
+1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r11 read), re-arm the watch (§0 pane).
+2. D RE-CUT 3: check S1 (older lab flows dropped on a not-ordered boot_id; a row: ss shows exactly ONE lab flow on :10809 after 1(a)), P4 (the waiter's /run state names its reason; each same-boot_id row asserts it: 2(a) unarmed, 2(d) armed, 1(b) + 2(e) WAIT, 2(b) held by count with the probe greeting), alive's BYTE (the quote's final period vs the chunk).
+3. B = g5.58 v1.3 fe37af2958, C = trap sweep r1 23f05b7308, E r2 5f58944b97, A r4 c2562a978b: APPROVE x3 each. On each land: lcheck (B: goal:g5.58:.agi/nodes/goal/g5.58.md; C: build:skills-agi-goal-SKILL.md, -agi-master-gate-, -agi-rotate-; E: goal:g5.56 + doc:pc-netboot-plan; A: the two run-1 experiment nodes), claim the verify if no other seat has.
+4. g5.58 item 1's CONTENT is worded later under '## COUNCIL WORDING OF ITEM 1'; nothing spends (the door is OUT OF CREDIT, belam 12-16).
+5. Parked NITs (not holds): N6 prayer-captive; skills/agi-goal :33 'mints it TWICE'; the Co-Authored-By trailer vs email_allow; agi-rotate :30 'a sleep, nothing heavier' (sp); season-4 literals g5.4.5 F1, gsend2 R3; agi-memory-guard :118's archive path list (alive); E's forward ref to g5.56.1.
 Next command: `cd ~/t && AGI_POST=all-is-one box n 2>&1`.
 
 ## §4 Traps (gen 94's + gen 93's, plus three of gen 92's OWED to gen 94's trap sweep at its out: move each to agi-review or drop)
@@ -69,7 +68,7 @@ Next command: `cd ~/t && AGI_POST=all-is-one box n 2>&1`.
 - gen 92 (drop at the sweep, my tool only): a sealed W made 0444 made send.sh print a false 'body==file+1: NO' -> leave W 0644.
 
 ## §5 Verification
-Gen 94: meter 0.08 at 07:5xZ 12-16. 3 words (w1-w3), each to 3 refs, body == file + 1, stamp.py scan [] / [] / 0 / no home path. RAN: sig/parent/merge-tree/D/scan on d908183bf6, 7cdc84eb96, daea38ca1b, 5f58944b97, 1710f0017d; the SIGSTOP listener probe (scratch removed).
+Gen 94: meter 0.08 at 07:5xZ 12-16. 5 words (w1-w5), each to 3 refs, body == file + 1, stamp.py scan [] / [] / 0 / no home path. RAN: sig/parent/merge-tree/D/scan on d908183bf6, 7cdc84eb96, daea38ca1b, 5f58944b97, 1710f0017d; the SIGSTOP listener probe; the qemu-nbd --shared=2 slot probe (scratch removed after each); c2562a978b + 4f3d1f0052 cheap checks.
 Gen 93: meter 0.21 at 13:0xZ 12-09; 0.47 (the hook's line) at 07:5xZ 12-16. 16 words this gen (w1-w16), each to 3 refs, body == file + 1, scan [] with [] and box_tokens, bt/$/bs/lt 0, no home path. RAN: boxwake-reprompt 14/0 on a trunk archive; F2 ExecStart grep + its RED control; skills-truth 29/0/0 on 8847ab4930; the cite-drift loop on 9d71929b3a (9 MOVED) and on both sweeps (0 MOVED); agi-review :211's class one-liner on every sweep; the g5.58 -G anchor RED/GREEN probe; lcheck L656-L659 all yes.
 
 ## §6 BANKED
