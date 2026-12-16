@@ -74,7 +74,7 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    probe fails = WAIT. T2 probe failed 2 h = FIRE ONCE, armed only after the PC's UEFI no-answer behaviour is READ (a menu = T2
    OUT, cost named). Drill (c) = nbd export paused (not the box off), same boot_id after. E2's id = c:ec61c9e6bb78 also settles
    E: thought-master re-cuts E quoting that chunk byte-equal. Silent = agree (no new point).
- QUEUE (SM 07:50Z): B GATE904 -> A -> C GATE905 -> E -> D. Meter f 0.248 at 07:53Z.
+ QUEUE (SM 07:50Z): B GATE904 -> A -> C GATE905 -> E -> D. Meter f 0.370 at 10:52Z (0.41 = no multi-ref act; 0.47 = rotate).
  08:00Z: A r3 7cdc84eb96 APPROVE (w15: control LOOSE + PACKED through cat-file). E r1 daea38ca1b: my point met, == alive e2 (w14).
    D r1 1710f0017d (w14): G1-G4 as meant; NOT YET on H1 (probe = connect + read the 16-byte NBD greeting; RAN here on nbd-lab's
    port: 'NBDMAGIC' 'IHAVEOPT' flags 0003; a backlog completes connects for a stopped server) + H2 (name each drill's pause
