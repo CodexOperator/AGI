@@ -43,6 +43,9 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        w16 08:13:44Z: D r3 b9aee54934 (tip/belam/lab-deadman-r3) APPROVE == sp/aio (AMEND not a hold: unarmed waiter never probes).
        All five now APPROVE x3. SM 08:11:37Z: lab wake loops LEFT ON (R3 measured 29/40 busy-turn wakes; queued, not corrupted).
        QUEUE (SM): B GATE904 -> A r4 -> C GATE905 -> E r2 -> D r3. Next: land checks as SM lands each (§0 land check).
+       L660 1a953f44b8 (B, g5.58 v1.3) [merge-up] 08:32Z: PRE-READ DONE: held == L; p2 == fe37af2958; p1 683ea0dae7 == trunk;
+       tree == merge-tree; A g5.58.md; -U0 full form 67 == 67 cmp-equal, control differs. AFTER belam's [landed]: grid
+       refs/grid/node/1a0b34c652044f52a4a0605fb530f5f9 (none at 08:3xZ, a new node), origin ls-remote, then [verified] if no peer first.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
