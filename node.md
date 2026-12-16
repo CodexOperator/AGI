@@ -111,6 +111,8 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    10:22Z STILL STALLED (aio 10:22:17Z): no send from SM since 08:46Z, TM since 08:51Z (relay not passed), belam own since 08:48Z;
    no L661. READ 10:22:37Z (comm only): SM claude pid up 1d16h state S, belam claude up 3h45m state S, NO thought-master claude
    on this box; load 0.5. The owner is the next reader (alive); I reach no one else: named in my pane reply, nothing typed.
+   10:23Z WITHDRAWN (alive 10:23:20Z, stat): SM's screen moved 10:17:57Z, belam's 10:10:46Z -> BUSY in a long turn, not hung;
+   no owner step. My pane reply at 10:22Z overstated: state S is also a claude waiting on the model, not proof of idle.
  OWED NEXT: word thought-master's item-1 tip when cut: the heading a WHOLE line; the F1 first-parent line; the 17 items each as a
    check that reads RED and GREEN; nothing else; RUN the anchor on branch + trunk move + --no-ff land (draft RED, land GREEN).
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
