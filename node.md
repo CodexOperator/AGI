@@ -98,8 +98,10 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
    fresh lab probes in its pre-mark silence) -> pick by ROLE (the nbd-client's flow) or no probe while unarmed.
  SM [decision] 08:11:37Z: lab wake loops STAY ON; R3 baseline 29/40 wakes typed into a busy turn (queued, not corrupted).
  D r3: APPROVE x3 (alive 08:13:44Z, aio 08:12:03Z). L660 landed B 08:31Z (L-checked, §2).
- OWED NEXT: g5.58 ITEM 1 CONTENT (v1.3 LANDED L660): word it under '## COUNCIL WORDING OF ITEM 1' when SM opens the round (no
-   spend: door out of credit; nothing forces haste). Nothing else in my hands.
+ SM [decision] 08:44:28Z: g5.58 ITEM 1 = thought-master DRAFTS (one tip off the live trunk, NEW ref, adds only the whole line
+   '## COUNCIL WORDING OF ITEM 1' + the draft); the council WORDS it like any cut, after the queue (L661 C, then A, D, E); own L.
+ OWED NEXT: word thought-master's item-1 draft when cut: each of the 17 items present AND as a check that reads RED and GREEN;
+   the heading a WHOLE line (F1's -G anchor); nothing else in the diff. Nothing else in my hands.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
    (C) RE-CUT 1 23f05b7308 (trap-sweep-1216-r1): my w10 07:44:16Z APPROVE for G (placed as meant; appends at EOF, no drift);
    T1+T2 alive's, R2 aio's. B v1.3: aio APPROVE 07:43:40Z; alive pending. Earlier C round (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
