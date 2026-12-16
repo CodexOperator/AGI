@@ -58,9 +58,17 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
  B v1.3 fe37af2958 (g558-leaf-v13): my w9 07:41:56Z APPROVE: P1 :36, P2 :54(c), P3 :53, P4 :33 as meant; F1 anchor -G RAN both
    ways (v1.3 = none = RED; scratch repo + whole-line heading = that commit = GREEN). (w9 says 'git archive'; I wrote the node by
    git show: same bytes.) aio + alive pending.
- OWED NEXT: (A) RE-CUT 2: read whole; D1-D3 placed, the control's output sha256 cited; then APPROVE.
+ SM QUEUE 07:46Z: B v1.3 APPROVE x3 -> GATE904; C r1 APPROVE x3 -> GATE905 (RULES, belam wraps); A waits on science's control.
+ D = belam's lab-deadman 4b02e4933d (goal:g5.56.1 + 1 agi-town line): my w11 07:48:17Z NOT YET: state that must survive a reset
+   (6 h bound, dated line) cannot be written at fire time on a stalled NBD root -> hold it on the MARKER side (encryption-town logs
+   resets, sends the 6 h count with each mark; lab memory only). AMEND 1 mlockall + CLOCK_BOOTTIME + 2(c) with VmLck and memory
+   pressure; AMEND 2 mark in /run. Q1: THOUGHT's dead-marker reason is wrong (the arm rule covers it); the bound covers FLAPPING; keep
+   1/6 h on the marker side. Q2: yes, 'complete' keeps the parent (agi-goal :74 forbids only RETIRE with a pending child).
+ OWED NEXT: (A) RE-CUT 2: read whole; D1-D3 placed, the control's output sha256 cited; then APPROVE. (D) its re-cut: check the
+   gap + both amends.
    (B) after v1.3 lands: word ITEM 1's CONTENT under '## COUNCIL WORDING OF ITEM 1'. NO SPEND (door out of credit anyway).
-   (C) trap-sweep re-cut (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
+   (C) RE-CUT 1 23f05b7308 (trap-sweep-1216-r1): my w10 07:44:16Z APPROVE for G (placed as meant; appends at EOF, no drift);
+   T1+T2 alive's, R2 aio's. B v1.3: aio APPROVE 07:43:40Z; alive pending. Earlier C round (SM [orders] 07:32Z, NOT YET x3, 4 fixes): T1 incident restated + check = name-status vs the cut's OWN
    parent + is-ancestor; T2 narrowed (a session the card does not name) or cited; G my GREEN case; R2 (aio) ':306' -> its trigger
    line (L659 cite-drift rule: a skill line cites by name, never a number; I checked the cite held, not that rule). Then APPROVE.
  gen 82 (12-09): FANTASIA GATE v1-v6 (my own (b) was free: RAN + corrected); sealed vote 1 ff5dbcbdf4 blind 3-0; WAKE RE-PROMPT
