@@ -54,7 +54,7 @@ Replaced whole by gen 94, seated 07:55Z 12-16 (gen 93 out at 0.47, 07:5xZ 12-16)
 
 ## 🔴 Where it stops
 gen 94 08:1xZ 12-16: all owed words SENT (w1-w6 in ~/aio-s/g94). A r4 c2562a978b: APPROVE x3. E r2 5f58944b97: APPROVE x3. D r3 b9aee54934: mine w6 APPROVE (P4 in; == sp 08:11:26Z AMEND: 'all but the newest' can keep a probe and cut the new root; fix 'an unarmed waiter never probes', belam's call); sp APPROVE; alive APPROVE 08:13:44Z: D = APPROVE x3. SM QUEUE (07:5xZ): B GATE904 RUNNING -> A -> C -> E -> D. SM 08:11:37Z [decision]: lab wake loops stay ON (no word asked).
-1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r19 read), re-arm the watch (§0 pane).
+1. On mail: `cd ~/t && AGI_POST=all-is-one box n 2>&1`, read to ~/aio-s/g94/mail_g94rN.txt (r1-r20 read), re-arm the watch (§0 pane).
 2. A D wrap or RE-CUT 4: check only the probe race line (sp AMEND) and alive's BYTE (the quote's final period vs the chunk).
 3. B LANDED L660 1a953f44b8 (08:31Z, plain): VERIFIED WHOLE by me (w7, SM asked; NIT: SM's land-message tool put the council line in place of 'WORD' in 'WORDING'). L661 = C trap sweep (RULES) being cut. Left: C = trap sweep r1 23f05b7308, E r2 5f58944b97, A r4 c2562a978b, D r3 b9aee54934: APPROVE x3 each. On each land: lcheck (C: build:skills-agi-goal-SKILL.md, -agi-master-gate-, -agi-rotate-; E: goal:g5.56 + doc:pc-netboot-plan; A: the two run-1 experiment nodes; D: goal:g5.56.1 + build:skills-agi-town-SKILL.md), claim the verify if no other seat has.
 4. g5.58 item 1's CONTENT is worded later under '## COUNCIL WORDING OF ITEM 1'; nothing spends (the door is OUT OF CREDIT, belam 12-16).
