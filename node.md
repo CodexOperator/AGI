@@ -21,8 +21,10 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
  SENT: w1 07:17:58Z 9c194dcbfd (jail note) = NOT YET, my (5) NEEDLE SCOPE (SM 07:18Z: A complete, (1)-(5) APPROVE x3; GATE903 on the re-cut).
        w2 07:20:28Z goal:g5.58 SHAPE = APPROVE WITH aio L1-L3 + M1-M6, sp P1-P4, my A1 stale door state / A2 floor -> INCONCLUSIVE /
        A3 cited rungs only at a readable sha + same M1 / A4 env key NAMES in each record. Worded on 9243928763 (as the peers).
- OPEN: v1.2 3ac9979af2 (refs/cut/thought-master/g558-leaf-v12, tm [tip] 07:18:05Z to SM) was NOT in this repo nor origin at 07:19Z:
-   re-read it when pushed; its [tip] says the old cut touched card-belam, bytes say A g5.58.md only (named in w2).
+       w4 07:29:53Z 6eac781199 (trap sweep, RULES, gated THIRD) = NOT YET: T1 false incident 'touched card-belam' x2 (the cut's
+       parent was 1 behind trunk; name-status vs PARENT + is-ancestor), T2 agi-rotate 'not this generation = SUPERSEDED' too wide.
+       SM 07:32Z: C RE-CUT 1 = T1 + T2 + sp's G (GREEN case) + aio's R2 (cite by trigger) = APPROVE x3. w5 (my agree) DROPPED as redundant.
+ v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
 Next command: cd ~/t; date -u; AGI_POST=alive box n; git for-each-ref --format='%(refname) %(objectname:short=10) %(committerdate:iso)' 'refs/cut/thought-master/g55*'
