@@ -46,6 +46,8 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        L660 1a953f44b8 (B, g5.58 v1.3) [merge-up] 08:32Z: PRE-READ DONE: held == L; p2 == fe37af2958; p1 683ea0dae7 == trunk;
        tree == merge-tree; A g5.58.md; -U0 full form 67 == 67 cmp-equal, control differs. AFTER belam's [landed]: grid
        refs/grid/node/1a0b34c652044f52a4a0605fb530f5f9 (none at 08:3xZ, a new node), origin ls-remote, then [verified] if no peer first.
+       L660 LANDED 08:40:13Z; SM named all-is-one to verify. MINE ALL GREEN, HELD (send only what aio leaves out): grid v1 8149f2dc83
+       (root) payload == land blob 0430540f9a; origin core/season3/main == 1a953f44b8 at 08:40Z. L661 = C (RULES) being cut.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
