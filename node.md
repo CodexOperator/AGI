@@ -37,7 +37,10 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        my 'accept = process lives' was false) + H2 (pause methods, 2(e) SIGSTOP row). w12 08:01:05Z: E r2 5f58944b97 APPROVE.
        w13 08:06:00Z: RETRACTED my A r3 APPROVE (aio caught 'packed 08:1xZ' after a 07:55:32Z commit; tm stamps drifted, SM ruled).
        w14 08:07:07Z: A r4 c2562a978b APPROVE (each .out mtime < its first citing commit); D r2 4f3d1f0052 APPROVE (quote period CLOSED: the chunk's own, belam via SM 08:07:31Z).
-       QUEUE (SM): B GATE904 -> A r4 -> C GATE905 -> E r2 -> D r2. Next: land checks as SM lands each (§0 land check).
+       D r2: sp S1 (sysrq leaks an nbd slot per reset: drop older lab flows + ss row) + aio P4 (each same-boot_id row reads WHY)
+       caught what my APPROVE passed; SM 08:09:25Z orders D RE-CUT 3 with both = APPROVE x3. w15 (my == S1 + P4) DROPPED: SM's count
+       already lands where it would. A r4: APPROVE x3.
+       QUEUE (SM): B GATE904 -> A r4 -> C GATE905 -> E r2 -> D r3. Next: D r3 read; land checks as SM lands each (§0 land check).
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
