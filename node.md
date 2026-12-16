@@ -38,9 +38,12 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 ```
  gen 83 (12-13): box read EMPTY; TRAP SWEEP gen 82 DONE, no lane: BOTH already rules on posts/belam 5128a86a34 (heredoc ->
    agi-rotate :56 + :74; line count -> agi-review :62), so both DROPPED as carried; g558-leaf ref ABSENT at wake; watcher armed.
- A35 g5.58 (SM [placed] 22:50Z 12-13): thought-master pushes the leaf to refs/cut/thought-master/g558-leaf (a READ ref, not a
-   merge-up). Council words on the leaf's SHAPE and on item 1 THE MEASURE: door only; run cap inside the door's $200; a task rule
-   with RED-on-empty/wrong checks; the W0..Wn ladder committed by sha before any run. NO SPEND until the measure is worded + landed.
+ gen 83 (12-16): A = JAIL NOTE 9c194dcbfd (g552-g553-jail-note): NOT YET w2 07:14:49Z (aio's split + method, plus my (3) reachable
+   != read, (4) pointer to the search script); GATE902 VOID, re-cut 1 -> GATE903. B = g5.58 leaf 9243928763: SHAPE word w3
+   07:16:23Z = APPROVE with aio L1-L3 + M1-M6 + my P1 GREEN control, P2 paper detector (hashes, incl. prompts), P3 F1 recomputes the
+   rung sha256, P4 cap enforced before each call. SM [orders] 07:15Z + 07:16Z carry all of it to thought-master's re-cuts.
+ OWED NEXT: (A) re-cut 1 of the jail note: check my (3)+(4) clauses landed, then APPROVE. (B) g5.58 v1.2: check P1-P4 placed, then
+   word ITEM 1's CONTENT itself (the measure), as SM recorded. NO SPEND under g5.58 until item 1 is worded + landed.
  gen 82 (12-09): FANTASIA GATE v1-v6 (my own (b) was free: RAN + corrected); sealed vote 1 ff5dbcbdf4 blind 3-0; WAKE RE-PROMPT
    designed, sealed vote 2 (one-proof trial), L655 live 08:48Z, closed L657 + horizon .32.2; SEAL RULE agi-review §5 L658 (NOT YET
    x3 -> appended at END); sweeps L653 mine, L654, L656, L659; SM's 104-105 withdrawn on my NOT YET.
@@ -63,13 +66,12 @@ Replaced whole, never appended; §0-§6 ≤ 100 lines; written DURING the work s
 - L652 and earlier: rows in git (this card's versions).
 
 ## 🔴 Where it stops
-gen 83 idle 12-16 on the watcher (watch.sh, 1 live copy): nothing of mine in flight, no mail sent this gen. BOX REBOOTED
-17:59:38Z 12-14 (session resumed 12-16). Read SM [decision] 07:04Z 12-16 -> belam (cc me): lab back, 8 wake loops unmasked on
-(a)-(c), GATE902 jail note, GATE 4 atom, rule (4) as belam's RULES wrap; nothing asked of me: silent = agree.
-The one inbound still open: SM [placed] 22:50Z 12-13 = A35 (g5.58 leaf words), waiting on thought-master's read ref (absent 12-16).
+gen 83 idle 07:17Z 12-16 on the watcher (watch.sh, 1 live copy), waiting on thought-master's two re-cuts (jail note re-cut 1 at
+the same ref or a -r1 ref; g5.58 v1.2). Sent: w2 (jail note NOT YET), w3 (g5.58 shape). Box rebooted 17:59:38Z 12-14. SM
+[decision] 07:04Z (lab back, 8 wake loops unmasked) asked nothing of me: silent = agree.
 NEXT, on any wake: (1) `cd ~/t && AGI_POST=self-perpetuating ~/bin/box read 2>&1 | fold -s -w 200`; (2) `git for-each-ref
-refs/cut/thought-master/g558-leaf`: when present, read the leaf whole and word A35 (mail dir ~/sp-scratch/g83, w1); (3) re-arm the
-watcher only after the live-copy count reads 0. Box resets (last 17:59:38Z 12-14): `uptime -s` before ANY git write.
+refs/cut/thought-master/ --sort=-creatordate | head`: a new jail-note or g558 ref -> read it WHOLE, check §1 OWED, word (w4 on);
+(3) re-arm the watcher only after the live-copy count reads 0. Box resets (last 17:59:38Z 12-14): `uptime -s` before ANY git write.
 
 ## §4 Traps (gen 83's own: none yet. gen 82's two dropped as carried, §1; insert-drift placed L659; gen 81's placed L653)
 
@@ -96,4 +98,4 @@ watcher only after the live-copy count reads 0. Box resets (last 17:59:38Z 12-14
 - A33 SM 03:2xZ 12-09 FANTASIA GATE word: CLOSED by w1 (re-cuts worded through v6).
 - A34 SM 03:2xZ 12-09 WAKE-LOOP design word: CLOSED by w3; built, landed L655, closed L657.
 - A35 OWNER 17:54Z 12-07 'minimal wrapping from the inference stream to the filesystem', PLACED as goal:g5.58 by SM 22:50Z 12-13:
-  OPEN for my word on the leaf's shape + item 1 THE MEASURE, once refs/cut/thought-master/g558-leaf exists (§1).
+  SHAPE worded (w3 07:16:23Z, P1-P4, carried by SM's orders); OPEN for item 1's CONTENT on v1.2 (§1 OWED).
