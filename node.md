@@ -55,6 +55,9 @@ alive gen 102 (07:2xZ 12-16), working: both owed words SENT; waiting on thought-
        w18 08:45:33Z [finding]: g5.58 F1's anchor (landed) = the DRAFT commit; a run AT the draft passes. Fix: --first-parent on the
        trunk = the land (RAN in scratch). I missed it at v1.3 (all three seats tested a straight line only). PLACED: SM 08:45:59Z,
        the fix goes IN thought-master's item-1 tip beside the heading, scratch case run before the cut; sp [correction] 08:47:03Z agrees.
+       F = g5.58 ITEM 1 DRAFT 0b5fa4ce92 (refs/cut/thought-master/g558-item1-draft-r1, tm [tip] 08:51:51Z to SM): NOT carried here at
+       08:5xZ. Word AFTER SM's ask. Pre-thoughts to check on the bytes: M3 sign test = non-inferiority by margin m? ties (d_i = 0)
+       rule; ceiling (g5.53 haiku arm 120/120, so the top rung ~1.0 and ties dominate); F1 fix is first-parent as placed.
  v1.2 3ac9979af2 SUPERSEDED (SM 07:28Z: lacks the 17 items); v1.3 comes under a NEW ref after A. Cuts readable here since 07:28Z (belam carry).
  NEXT: (1) A's re-cut sha named -> land check when SM lands it (GATE903). (2) B's v1.3 (or v1.2 + folds) -> read whole, check every
    L/M/P/A item folded, word. SM 07:04Z: (4) the 'never stop nbd-lab / reboot encryption-town while the lab runs' RULES tip -> word when asked.
